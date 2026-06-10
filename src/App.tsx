@@ -1,7 +1,93 @@
+import { useState, useEffect, useMemo } from "react";
+import type { DecorData, Definition } from "./types";
+import { CategorySection } from "./components/CategorySection";
 import "./App.css";
 
+function filterDefinitions(definitions: Definition[], query: string): Definition[] {
+  if (!query.trim()) return definitions;
+  const q = query.toLowerCase();
+  return definitions.reduce<Definition[]>((acc, def) => {
+    const catMatch =
+      def.category.mandarinDisplayName.toLowerCase().includes(q) ||
+      def.category.displayName.toLowerCase().includes(q);
+    if (catMatch) {
+      acc.push(def);
+    } else {
+      const matched = def.variants.filter(
+        (v) =>
+          v.mandarinDisplayName.toLowerCase().includes(q) ||
+          v.displayName.toLowerCase().includes(q)
+      );
+      if (matched.length > 0) acc.push({ ...def, variants: matched });
+    }
+    return acc;
+  }, []);
+}
+
 function App() {
-  return <>123</>;
+  const [data, setData] = useState<DecorData | null>(null);
+  const [query, setQuery] = useState("");
+
+  useEffect(() => {
+    fetch("/data/decor.json")
+      .then((r) => r.json())
+      .then(setData);
+  }, []);
+
+  const filtered = useMemo(
+    () => (data ? filterDefinitions(data.definitions, query) : []),
+    [data, query]
+  );
+
+  return (
+    <div className="min-h-screen bg-cream-50 text-text-primary">
+      <header className="bg-green-700 px-6 py-5">
+        <h1 className="text-xl font-semibold text-green-50 tracking-wide">
+          Pikmin Decor Index
+        </h1>
+        <p className="text-green-400 text-sm mt-0.5">裝飾皮克敏圖鑑</p>
+      </header>
+
+      <div className="sticky top-0 z-10 bg-cream-50/90 backdrop-blur border-b border-green-200 px-6 py-3">
+        <div className="max-w-2xl mx-auto relative">
+          <svg
+            className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-text-muted pointer-events-none"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              strokeWidth={2}
+              d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+            />
+          </svg>
+          <input
+            type="text"
+            placeholder="搜尋地點或裝飾…"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            className="w-full pl-10 pr-4 py-2 rounded-lg border border-green-200 bg-white text-text-primary placeholder:text-text-muted text-sm focus:outline-none focus:border-green-500 transition-colors"
+          />
+        </div>
+      </div>
+
+      <main className="max-w-5xl mx-auto px-6 py-8 space-y-10">
+        {!data && (
+          <p className="text-text-muted text-center py-20 text-sm">載入中…</p>
+        )}
+        {data && filtered.length === 0 && (
+          <p className="text-text-muted text-center py-20 text-sm">
+            找不到「{query}」相關的裝飾
+          </p>
+        )}
+        {filtered.map((def) => (
+          <CategorySection key={def.category.id} definition={def} />
+        ))}
+      </main>
+    </div>
+  );
 }
 
 export default App;
