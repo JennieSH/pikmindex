@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Icon } from "@iconify/react";
-import type { Definition } from "../../types";
-import { NavSection } from "./NavSection";
+import type { Definition } from "@/types";
+import { NavSection } from "@/components/category/NavSection";
 
 type Tab = "regular" | "special";
 

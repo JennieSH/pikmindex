@@ -1,5 +1,5 @@
 import { Icon } from "@iconify/react";
-import type { Definition } from "../../types";
+import type { Definition } from "@/types";
 
 type Props = {
   label?: string;

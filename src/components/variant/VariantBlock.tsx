@@ -1,5 +1,5 @@
-import type { Variant } from "../../types";
-import { VariantCard } from "./VariantCard";
+import type { Variant } from "@/types";
+import { VariantCard } from "@/components/variant/VariantCard";
 
 export type ColoredCard = { variant: Variant; color: string };
 

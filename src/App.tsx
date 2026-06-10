@@ -1,8 +1,8 @@
 import { useState, useEffect, useMemo } from "react";
-import type { DecorData, Definition } from "./types";
-import { CategorySection } from "./components/category/CategorySection";
-import { CategoryNav } from "./components/category/CategoryNav";
-import { ScrollToTop } from "./components/ScrollToTop";
+import type { DecorData, Definition } from "@/types";
+import { CategorySection } from "@/components/category/CategorySection";
+import { CategoryNav } from "@/components/category/CategoryNav";
+import { ScrollToTop } from "@/components/ScrollToTop";
 import "./App.css";
 
 function filterDefinitions(definitions: Definition[], query: string): Definition[] {

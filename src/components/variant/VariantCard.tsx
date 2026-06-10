@@ -1,4 +1,4 @@
-import type { Variant } from "../../types";
+import type { Variant } from "@/types";
 
 const COLOR_DOT: Record<string, string> = {
   red: "bg-red",
