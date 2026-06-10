@@ -1,4 +1,4 @@
-import type { Variant } from "../types";
+import type { Variant } from "../../types";
 import { VariantCard } from "./VariantCard";
 
 export type ColoredCard = { variant: Variant; color: string };
@@ -22,7 +22,7 @@ export function VariantBlock({ label, cards }: Props) {
       </div>
 
       {label && (
-        <p className="text-xs font-semibold text-text-muted uppercase tracking-wide my-4 text-center">
+        <p className="text-sm font-bold text-text-muted uppercase tracking-wide my-4 text-center">
           {label}
         </p>
       )}

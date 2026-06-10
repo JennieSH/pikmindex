@@ -1,6 +1,7 @@
-import type { Definition, Variant } from "../types";
-import { VariantBlock } from "./VariantBlock";
-import type { ColoredCard } from "./VariantBlock";
+import { Icon } from "@iconify/react";
+import type { Definition, Variant } from "../../types";
+import { VariantBlock } from "../variant/VariantBlock";
+import type { ColoredCard } from "../variant/VariantBlock";
 
 function toColoredCards(
   variants: Variant[],
@@ -20,8 +21,12 @@ export function CategorySection({ definition }: { definition: Definition }) {
   const rareVariants = variants.filter((v) => v.id.includes("rare"));
 
   return (
-    <section>
-      <div className="flex items-baseline gap-2 mb-4 pb-2 border-b border-green-200">
+    <section id={category.id}>
+      <div className="flex items-center gap-3 mb-4 pb-2 border-b border-green-200">
+        <Icon
+          icon={category.icon || "noto:parachute"}
+          className="w-8 h-8 shrink-0 text-text-secondary"
+        />
         <h2 className="text-base font-semibold text-text-primary">
           {category.mandarinDisplayName}
         </h2>

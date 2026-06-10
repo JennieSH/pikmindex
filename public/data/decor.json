@@ -3788,6 +3788,29 @@
         "rock",
         "winged"
       ]
+    }, 
+    {
+      "category": {
+        "id": "golden-airplane",
+        "type": "special",
+        "icon": "noto:airplane",
+        "mandarinDisplayName": "金色飛機玩具",
+        "displayName": "Golden Toy Airplane"
+      },
+      "variants": [
+        {
+          "id": "golden_toy_airplane",
+          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/5/5b/Decor_Yellow_Golden_Toy_Airplane.png/100px-Decor_Yellow_Golden_Toy_Airplane.png",
+          "imageUrls": {
+            "yellow": "https://pikmin.wiki.gallery/images/thumb/5/5b/Decor_Yellow_Golden_Toy_Airplane.png/100px-Decor_Yellow_Golden_Toy_Airplane.png"
+          },
+          "mandarinDisplayName": "金色玩具飛機",
+          "displayName": "Golden Toy Airplane"
+        }
+      ],
+      "availablePikminColors": [
+        "yellow"
+      ]
     },
     {
       "category": {
@@ -3889,7 +3912,7 @@
       "category": {
         "id": "2026 Chocolate",
         "type": "special",
-        "icon": "noto:bento-box",
+        "icon": "noto:chocolate-bar",
         "mandarinDisplayName": "2026巧克力",
         "displayName": "2026 Chocolate"
       },
@@ -3926,7 +3949,7 @@
       "category": {
         "id": "彩色粉末-世界節慶",
         "type": "special",
-        "icon": "noto:bento-box",
+        "icon": "noto-v1:paintbrush",
         "mandarinDisplayName": "彩色粉末-世界節慶",
         "displayName": "Colored Powder - World Celebration"
       },
@@ -3963,7 +3986,7 @@
       "category": {
         "id": "荷蘭小木鞋",
         "type": "special",
-        "icon": "noto:bento-box",
+        "icon": "noto:mans-shoe",
         "mandarinDisplayName": "荷蘭小木鞋",
         "displayName": "Klompen Keychain"
       },
@@ -4000,7 +4023,7 @@
       "category": {
         "id": "任天堂遊戲卡匣",
         "type": "special",
-        "icon": "noto:bento-box",
+        "icon": "noto:video-game",
         "mandarinDisplayName": "任天堂遊戲卡匣",
         "displayName": "Game Pak"
       },
@@ -4037,7 +4060,7 @@
       "category": {
         "id": "花冠",
         "type": "special",
-        "icon": "noto:bento-box",
+        "icon": "noto:wilted-flower",
         "mandarinDisplayName": "花冠",
         "displayName": "Flower Crown"
       },
@@ -4068,29 +4091,6 @@
         "rock",
         "winged",
         "ice"
-      ]
-    },
-    {
-      "category": {
-        "id": "golden-airplane",
-        "type": "special",
-        "icon": "noto:airplane",
-        "mandarinDisplayName": "金色飛機玩具",
-        "displayName": "Golden Toy Airplane"
-      },
-      "variants": [
-        {
-          "id": "golden_toy_airplane",
-          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/5/5b/Decor_Yellow_Golden_Toy_Airplane.png/100px-Decor_Yellow_Golden_Toy_Airplane.png",
-          "imageUrls": {
-            "yellow": "https://pikmin.wiki.gallery/images/thumb/5/5b/Decor_Yellow_Golden_Toy_Airplane.png/100px-Decor_Yellow_Golden_Toy_Airplane.png"
-          },
-          "mandarinDisplayName": "金色玩具飛機",
-          "displayName": "Golden Toy Airplane"
-        }
-      ],
-      "availablePikminColors": [
-        "yellow"
       ]
     }
   ]
