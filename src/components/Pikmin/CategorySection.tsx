@@ -1,5 +1,5 @@
 import { Icon } from "@iconify/react";
-import type { Definition, Variant } from "@/types";
+import type { CollectionState, Definition, Variant } from "@/types";
 import { VariantBlock } from "@/components/Pikmin/VariantBlock";
 import type { ColoredCard } from "@/components/Pikmin/VariantBlock";
 
@@ -14,7 +14,13 @@ function toColoredCards(
   );
 }
 
-export function CategorySection({ definition }: { definition: Definition }) {
+type Props = {
+  definition: Definition;
+  collection: CollectionState;
+  onToggle: (categoryId: string, variantId: string, color: string, field: "collected" | "isElite") => void;
+};
+
+export function CategorySection({ definition, collection, onToggle }: Props) {
   const { category, variants, availablePikminColors } = definition;
 
   const normalVariants = variants.filter((v) => !v.id.includes("rare"));
@@ -38,6 +44,9 @@ export function CategorySection({ definition }: { definition: Definition }) {
             key={variant.id}
             label={variant.mandarinDisplayName}
             cards={toColoredCards([variant], availablePikminColors)}
+            categoryId={category.id}
+            collection={collection}
+            onToggle={onToggle}
           />
         ))}
         {normalVariants.map((variant) => (
@@ -45,6 +54,9 @@ export function CategorySection({ definition }: { definition: Definition }) {
             key={variant.id}
             label={variant.mandarinDisplayName}
             cards={toColoredCards([variant], availablePikminColors)}
+            categoryId={category.id}
+            collection={collection}
+            onToggle={onToggle}
           />
         ))}
       </div>

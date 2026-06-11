@@ -1,4 +1,4 @@
-import type { Variant } from "@/types";
+import type { CollectionState, Variant } from "@/types";
 import { VariantCard } from "@/components/Pikmin/VariantCard";
 
 export type ColoredCard = { variant: Variant; color: string };
@@ -6,9 +6,12 @@ export type ColoredCard = { variant: Variant; color: string };
 type Props = {
   label?: string;
   cards: ColoredCard[];
+  categoryId: string;
+  collection: CollectionState;
+  onToggle: (categoryId: string, variantId: string, color: string, field: "collected" | "isElite") => void;
 };
 
-export function VariantBlock({ label, cards }: Props) {
+export function VariantBlock({ label, cards, categoryId, collection, onToggle }: Props) {
   return (
     <div>
       <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-2">
@@ -17,6 +20,9 @@ export function VariantBlock({ label, cards }: Props) {
             key={`${variant.id}-${color}`}
             variant={variant}
             color={color}
+            categoryId={categoryId}
+            collection={collection}
+            onToggle={onToggle}
           />
         ))}
       </div>

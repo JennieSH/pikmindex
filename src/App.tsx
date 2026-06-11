@@ -4,12 +4,15 @@ import { CategoryNav } from "@/components/FloatingButton/CategoryNav";
 import { ScrollToTop } from "@/components/FloatingButton/ScrollToTop";
 import { CategorySection } from "@/components/Pikmin/CategorySection";
 import {
+  getStatus,
   initCollectionFromDefinitions,
+  loadCollection,
   saveCollection,
+  setStatus,
 } from "@/utils/collection";
 import { useEffect, useMemo, useState } from "react";
 
-import type { DecorData, Definition } from "@/types";
+import type { CollectionState, DecorData, Definition } from "@/types";
 function filterDefinitions(
   definitions: Definition[],
   query: string,
@@ -37,6 +40,7 @@ function filterDefinitions(
 function App() {
   const [data, setData] = useState<DecorData | null>(null);
   const [query, setQuery] = useState("");
+  const [collection, setCollection] = useState<CollectionState>(() => loadCollection());
 
   useEffect(() => {
     fetch("/data/decor.json")
@@ -45,8 +49,27 @@ function App() {
         setData(json);
         const state = initCollectionFromDefinitions(json.definitions);
         saveCollection(state);
+        setCollection(state);
       });
   }, []);
+
+  function handleToggle(
+    categoryId: string,
+    variantId: string,
+    color: string,
+    field: "collected" | "isElite",
+  ) {
+    setCollection((prev) => {
+      const current = getStatus(prev, categoryId, variantId, color);
+      const update: Partial<{ collected: boolean; isElite: boolean }> =
+        field === "collected" && current.collected
+          ? { collected: false, isElite: false }
+          : { [field]: !current[field] };
+      const next = setStatus(prev, categoryId, variantId, color, update);
+      saveCollection(next);
+      return next;
+    });
+  }
 
   const filtered = useMemo(
     () => (data ? filterDefinitions(data.definitions, query) : []),
@@ -97,7 +120,12 @@ function App() {
           </p>
         )}
         {filtered.map((def) => (
-          <CategorySection key={def.category.id} definition={def} />
+          <CategorySection
+            key={def.category.id}
+            definition={def}
+            collection={collection}
+            onToggle={handleToggle}
+          />
         ))}
       </main>
       <ScrollToTop />
