@@ -1,7 +1,7 @@
 import { Icon } from "@iconify/react";
 import type { Definition, Variant } from "@/types";
-import { VariantBlock } from "@/components/variant/VariantBlock";
-import type { ColoredCard } from "@/components/variant/VariantBlock";
+import { VariantBlock } from "@/components/Pikmin/VariantBlock";
+import type { ColoredCard } from "@/components/Pikmin/VariantBlock";
 
 function toColoredCards(
   variants: Variant[],

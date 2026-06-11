@@ -1,11 +1,14 @@
 import { useState, useEffect, useMemo } from "react";
 import type { DecorData, Definition } from "@/types";
-import { CategorySection } from "@/components/category/CategorySection";
-import { CategoryNav } from "@/components/category/CategoryNav";
-import { ScrollToTop } from "@/components/ScrollToTop";
+import { CategorySection } from "@/components/Pikmin/CategorySection";
+import { CategoryNav } from "@/components/FloatingButton/CategoryNav";
+import { ScrollToTop } from "@/components/FloatingButton/ScrollToTop";
 import "./App.css";
 
-function filterDefinitions(definitions: Definition[], query: string): Definition[] {
+function filterDefinitions(
+  definitions: Definition[],
+  query: string,
+): Definition[] {
   if (!query.trim()) return definitions;
   const q = query.toLowerCase();
   return definitions.reduce<Definition[]>((acc, def) => {
@@ -18,7 +21,7 @@ function filterDefinitions(definitions: Definition[], query: string): Definition
       const matched = def.variants.filter(
         (v) =>
           v.mandarinDisplayName.toLowerCase().includes(q) ||
-          v.displayName.toLowerCase().includes(q)
+          v.displayName.toLowerCase().includes(q),
       );
       if (matched.length > 0) acc.push({ ...def, variants: matched });
     }
@@ -38,7 +41,7 @@ function App() {
 
   const filtered = useMemo(
     () => (data ? filterDefinitions(data.definitions, query) : []),
-    [data, query]
+    [data, query],
   );
 
   return (

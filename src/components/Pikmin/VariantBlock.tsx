@@ -1,5 +1,5 @@
 import type { Variant } from "@/types";
-import { VariantCard } from "@/components/variant/VariantCard";
+import { VariantCard } from "@/components/Pikmin/VariantCard";
 
 export type ColoredCard = { variant: Variant; color: string };
 
