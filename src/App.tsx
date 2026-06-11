@@ -13,13 +13,49 @@ import {
 import { useEffect, useMemo, useState } from "react";
 
 import type { CollectionState, DecorData, Definition } from "@/types";
+
+const PIKMIN_COLORS = [
+  "red",
+  "yellow",
+  "blue",
+  "white",
+  "purple",
+  "rock",
+  "winged",
+  "ice",
+] as const;
+
+const COLOR_DOT: Record<string, string> = {
+  red: "bg-red",
+  yellow: "bg-yellow",
+  blue: "bg-blue",
+  white: "bg-pikmin-white",
+  purple: "bg-purple",
+  rock: "bg-rock",
+  winged: "bg-pink",
+  ice: "bg-ice",
+};
+
 function filterDefinitions(
   definitions: Definition[],
   query: string,
+  selectedColors: Set<string>,
 ): Definition[] {
-  if (!query.trim()) return definitions;
+  const defs =
+    selectedColors.size > 0
+      ? definitions
+          .map((def) => ({
+            ...def,
+            availablePikminColors: def.availablePikminColors.filter((c) =>
+              selectedColors.has(c),
+            ),
+          }))
+          .filter((def) => def.availablePikminColors.length > 0)
+      : definitions;
+
+  if (!query.trim()) return defs;
   const q = query.toLowerCase();
-  return definitions.reduce<Definition[]>((acc, def) => {
+  return defs.reduce<Definition[]>((acc, def) => {
     const catMatch =
       def.category.mandarinDisplayName.toLowerCase().includes(q) ||
       def.category.displayName.toLowerCase().includes(q);
@@ -40,7 +76,19 @@ function filterDefinitions(
 function App() {
   const [data, setData] = useState<DecorData | null>(null);
   const [query, setQuery] = useState("");
-  const [collection, setCollection] = useState<CollectionState>(() => loadCollection());
+  const [selectedColors, setSelectedColors] = useState<Set<string>>(new Set());
+  const [collection, setCollection] = useState<CollectionState>(() =>
+    loadCollection(),
+  );
+
+  function toggleColor(color: string) {
+    setSelectedColors((prev) => {
+      const next = new Set(prev);
+      if (next.has(color)) next.delete(color);
+      else next.add(color);
+      return next;
+    });
+  }
 
   useEffect(() => {
     fetch("/data/decor.json")
@@ -72,8 +120,9 @@ function App() {
   }
 
   const filtered = useMemo(
-    () => (data ? filterDefinitions(data.definitions, query) : []),
-    [data, query],
+    () =>
+      data ? filterDefinitions(data.definitions, query, selectedColors) : [],
+    [data, query, selectedColors],
   );
 
   return (
@@ -85,7 +134,7 @@ function App() {
         <p className="text-green-400 text-sm mt-0.5">裝飾皮克敏圖鑑</p>
       </header>
 
-      <div className="sticky top-0 z-10 bg-cream-50/90 backdrop-blur border-b border-green-200 px-6 py-3">
+      <div className="sticky top-0 z-10 bg-cream-50/90 backdrop-blur border-b border-green-200 px-6 py-3 space-y-2">
         <div className="max-w-2xl mx-auto relative">
           <svg
             className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-text-muted pointer-events-none"
@@ -108,6 +157,29 @@ function App() {
             className="w-full pl-10 pr-4 py-2 rounded-lg border border-green-200 bg-white text-text-primary placeholder:text-text-muted text-sm focus:outline-none focus:border-green-500 transition-colors"
           />
         </div>
+        <div className="max-w-2xl mx-auto flex items-center gap-3 px-3">
+          {PIKMIN_COLORS.map((color) => (
+            <button
+              key={color}
+              onClick={() => toggleColor(color)}
+              title={color}
+              className={`w-7 h-7 rounded-full transition-all shrink-0 border-3 border-white ${COLOR_DOT[color]}
+                ${
+                  selectedColors.has(color)
+                    ? "shadow-[0_3px_3px_1px_rgba(0,0,0,0.2)] scale-110 opacity-100"
+                    : "shadow-[0_2px_4px_0px_rgba(0,0,0,0.22)] opacity-50 hover:opacity-80"
+                }`}
+            />
+          ))}
+          {selectedColors.size > 0 && (
+            <button
+              onClick={() => setSelectedColors(new Set())}
+              className="hidden sm:inline ml-1 text-xs text-text-muted hover:text-text-primary transition-colors"
+            >
+              清除
+            </button>
+          )}
+        </div>
       </div>
 
       <main className="max-w-5xl mx-auto px-6 py-8 space-y-10">
@@ -129,7 +201,10 @@ function App() {
         ))}
       </main>
       <ScrollToTop />
-      <CategoryNav definitions={data?.definitions ?? []} collection={collection} />
+      <CategoryNav
+        definitions={data?.definitions ?? []}
+        collection={collection}
+      />
     </div>
   );
 }

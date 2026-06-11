@@ -7,7 +7,7 @@ const COLOR_DOT: Record<string, string> = {
   yellow: "bg-yellow",
   purple: "bg-purple",
   rock: "bg-rock",
-  white: "bg-white border border-green-200",
+  white: "bg-pikmin-white",
   ice: "bg-ice",
   winged: "bg-pink",
 };

@@ -49,8 +49,8 @@ export function NavSection({
               onClick={() => onSelect(category.id)}
               className={`flex flex-col items-center gap-1 p-2 rounded-xl transition-colors ${
                 complete
-                  ? "bg-mist-300 hover:bg-green-100"
-                  : "hover:bg-green-100"
+                  ? "bg-green-100 hover:bg-green-50"
+                  : "hover:bg-green-50"
               }`}
             >
               <div className="relative">
