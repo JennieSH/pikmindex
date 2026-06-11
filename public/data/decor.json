@@ -12,7 +12,7 @@
       },
       "variants": [
         {
-          "id": "chef_hat_rare",
+          "id": "chef-hat-rare",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/5/5e/Decor_Red_Chef_Hat_%28Rare%29.png/63px-Decor_Red_Chef_Hat_%28Rare%29.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/5/5e/Decor_Red_Chef_Hat_%28Rare%29.png/63px-Decor_Red_Chef_Hat_%28Rare%29.png",
@@ -28,7 +28,7 @@
           "displayName": "Chef Hat (Rare)"
         },
         {
-          "id": "chef_hat",
+          "id": "chef-hat",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/a/a7/Decor_Red_Chef_Hat.png/63px-Decor_Red_Chef_Hat.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/a/a7/Decor_Red_Chef_Hat.png/63px-Decor_Red_Chef_Hat.png",
@@ -65,7 +65,7 @@
       },
       "variants": [
         {
-          "id": "coffee_cup_rare",
+          "id": "coffee-cup-rare",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/5/54/Decor_Red_Coffee_Cup_%28Rare%29.png/98px-Decor_Red_Coffee_Cup_%28Rare%29.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/5/54/Decor_Red_Coffee_Cup_%28Rare%29.png/98px-Decor_Red_Coffee_Cup_%28Rare%29.png",
@@ -80,7 +80,7 @@
           "displayName": "Coffee Cup (Rare)"
         },
         {
-          "id": "coffee_cup",
+          "id": "coffee-cup",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/b/b9/Decor_Red_Coffee_Cup.png/100px-Decor_Red_Coffee_Cup.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/b/b9/Decor_Red_Coffee_Cup.png/100px-Decor_Red_Coffee_Cup.png",
@@ -165,7 +165,7 @@
       },
       "variants": [
         {
-          "id": "popcorn_snack",
+          "id": "popcorn-snack",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/d/d5/Decor_Red_Popcorn_Snack.png/80px-Decor_Red_Popcorn_Snack.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/d/d5/Decor_Red_Popcorn_Snack.png/80px-Decor_Red_Popcorn_Snack.png",
@@ -270,7 +270,7 @@
       },
       "variants": [
         {
-          "id": "stag_beetle",
+          "id": "stag-beetle",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/0/0b/Decor_Red_Stag_Beetle.png/100px-Decor_Red_Stag_Beetle.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/0/0b/Decor_Red_Stag_Beetle.png/100px-Decor_Red_Stag_Beetle.png",
@@ -323,7 +323,7 @@
       },
       "variants": [
         {
-          "id": "fishing_lure_rare",
+          "id": "fishing-lure-rare",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/d/df/Decor_Red_Fishing_Lure_%28Rare%29.png/100px-Decor_Red_Fishing_Lure_%28Rare%29.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/d/df/Decor_Red_Fishing_Lure_%28Rare%29.png/100px-Decor_Red_Fishing_Lure_%28Rare%29.png",
@@ -338,7 +338,7 @@
           "displayName": "Fishing Lure (Rare)"
         },
         {
-          "id": "fishing_lure",
+          "id": "fishing-lure",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/9/96/Decor_Red_Fishing_Lure.png/100px-Decor_Red_Fishing_Lure.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/9/96/Decor_Red_Fishing_Lure.png/100px-Decor_Red_Fishing_Lure.png",
@@ -408,7 +408,7 @@
       },
       "variants": [
         {
-          "id": "picture_frame",
+          "id": "picture-frame",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/9/9b/Decor_Red_Picture_Frame.png/100px-Decor_Red_Picture_Frame.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/9/9b/Decor_Red_Picture_Frame.png/100px-Decor_Red_Picture_Frame.png",
@@ -443,7 +443,7 @@
       },
       "variants": [
         {
-          "id": "toy_airplane",
+          "id": "toy-airplane",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/4/48/Decor_Red_Toy_Airplane.png/100px-Decor_Red_Toy_Airplane.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/4/48/Decor_Red_Toy_Airplane.png/100px-Decor_Red_Toy_Airplane.png",
@@ -478,7 +478,7 @@
       },
       "variants": [
         {
-          "id": "paper_train",
+          "id": "paper-train",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/5/5e/Decor_Red_Paper_Train.png/100px-Decor_Red_Paper_Train.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/5/5e/Decor_Red_Paper_Train.png/100px-Decor_Red_Paper_Train.png",
@@ -508,7 +508,7 @@
           "displayName": "Ticket"
         },
         {
-          "id": "gold_ticket",
+          "id": "gold-ticket",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/7/7a/Decor_Red_Gold_Ticket.png/100px-Decor_Red_Gold_Ticket.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/7/7a/Decor_Red_Gold_Ticket.png/100px-Decor_Red_Gold_Ticket.png"
@@ -564,11 +564,11 @@
     },
     {
       "category": {
-        "id": "burger",
+        "id": "burger-place",
         "type": "regular",
         "icon": "noto:hamburger",
         "mandarinDisplayName": "漢堡店",
-        "displayName": "Hamburger Shop"
+        "displayName": "Burger Place"
       },
       "variants": [
         {
@@ -599,15 +599,15 @@
     },
     {
       "category": {
-        "id": "convenience-store",
+        "id": "corner-store",
         "type": "regular",
         "icon": "noto:beverage-box",
         "mandarinDisplayName": "便利商店",
-        "displayName": "Convenience Store"
+        "displayName": "Corner Store"
       },
       "variants": [
         {
-          "id": "bottle_cap",
+          "id": "bottle-cap",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/3/32/Decor_Red_Bottle_Cap.png/94px-Decor_Red_Bottle_Cap.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/3/32/Decor_Red_Bottle_Cap.png/94px-Decor_Red_Bottle_Cap.png",
@@ -657,7 +657,7 @@
       },
       "variants": [
         {
-          "id": "banana_rare",
+          "id": "banana-rare",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/5/56/Decor_Red_Banana_%28Rare%29.png/100px-Decor_Red_Banana_%28Rare%29.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/5/56/Decor_Red_Banana_%28Rare%29.png/100px-Decor_Red_Banana_%28Rare%29.png",
@@ -722,7 +722,7 @@
       },
       "variants": [
         {
-          "id": "baguette_rare",
+          "id": "baguette-rare",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/1/13/Decor_Red_Baguette_%28Rare%29.png/100px-Decor_Red_Baguette_%28Rare%29.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/1/13/Decor_Red_Baguette_%28Rare%29.png/100px-Decor_Red_Baguette_%28Rare%29.png",
@@ -772,7 +772,7 @@
       },
       "variants": [
         {
-          "id": "scissors_rare",
+          "id": "scissors-rare",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/e/ef/Decor_Red_Scissors_%28Rare%29.png/100px-Decor_Red_Scissors_%28Rare%29.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/e/ef/Decor_Red_Scissors_%28Rare%29.png/100px-Decor_Red_Scissors_%28Rare%29.png",
@@ -822,7 +822,7 @@
       },
       "variants": [
         {
-          "id": "hair_tie",
+          "id": "hair-tie",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/9/9a/Decor_Red_Hair_Tie.png/150px-Decor_Red_Hair_Tie.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/9/9a/Decor_Red_Hair_Tie.png/150px-Decor_Red_Hair_Tie.png",
@@ -873,7 +873,7 @@
           "displayName": "Clover"
         },
         {
-          "id": "four-leaf_clover",
+          "id": "four-leaf-clover",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/e/e2/Decor_Red_Four-Leaf_Clover.png/100px-Decor_Red_Four-Leaf_Clover.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/e/e2/Decor_Red_Four-Leaf_Clover.png/100px-Decor_Red_Four-Leaf_Clover.png",
@@ -889,7 +889,7 @@
           "displayName": "Four-Leaf Clover"
         },
         {
-          "id": "clover_rare",
+          "id": "clover-rare",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/3/33/Decor_Red_Clover_%28Rare%29.png/150px-Decor_Red_Clover_%28Rare%29.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/5/5e/Decor_Red_Clover.png/100px-Decor_Red_Clover.png",
@@ -905,7 +905,7 @@
           "displayName": "Clover (Rare)"
         },
         {
-          "id": "four-leaf_clover_rare",
+          "id": "four-leaf-clover-rare",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/8/83/Decor_Red_Four-Leaf_Clover_%28Rare%29.png/150px-Decor_Red_Four-Leaf_Clover_%28Rare%29.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/8/83/Decor_Red_Four-Leaf_Clover_%28Rare%29.png/150px-Decor_Red_Four-Leaf_Clover_%28Rare%29.png",
@@ -934,15 +934,15 @@
     },
     {
       "category": {
-        "id": "library",
+        "id": "library-and-bookstore",
         "type": "regular",
         "icon": "noto:books",
         "mandarinDisplayName": "圖書館／書店",
-        "displayName": "Library"
+        "displayName": "Library & Bookstore"
       },
       "variants": [
         {
-          "id": "tiny_book",
+          "id": "tiny-book",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/7/78/Decor_Red_Tiny_Book.png/100px-Decor_Red_Tiny_Book.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/7/78/Decor_Red_Tiny_Book.png/100px-Decor_Red_Tiny_Book.png",
@@ -977,7 +977,7 @@
       },
       "variants": [
         {
-          "id": "sticker_1",
+          "id": "sticker-1",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/0/08/Decor_Red_Sticker_1.png/94px-Decor_Red_Sticker_1.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/0/08/Decor_Red_Sticker_1.png/94px-Decor_Red_Sticker_1.png",
@@ -993,7 +993,7 @@
           "displayName": "Sticker 1"
         },
         {
-          "id": "sticker_2",
+          "id": "sticker-2",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/e/ea/Decor_Red_Sticker_2.png/94px-Decor_Red_Sticker_2.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/e/ea/Decor_Red_Sticker_2.png/94px-Decor_Red_Sticker_2.png",
@@ -1009,7 +1009,7 @@
           "displayName": "Sticker 2"
         },
         {
-          "id": "sticker_3",
+          "id": "sticker-3",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/8/8f/Decor_Red_Sticker_3.png/94px-Decor_Red_Sticker_3.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/8/8f/Decor_Red_Sticker_3.png/94px-Decor_Red_Sticker_3.png",
@@ -1025,7 +1025,7 @@
           "displayName": "Sticker 3"
         },
         {
-          "id": "coin_rare",
+          "id": "coin-rare",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/d/d8/Decor_Red_Coin_%28Rare%29.png/94px-Decor_Red_Coin_%28Rare%29.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/d/d8/Decor_Red_Coin_%28Rare%29.png/94px-Decor_Red_Coin_%28Rare%29.png",
@@ -1113,7 +1113,7 @@
       },
       "variants": [
         {
-          "id": "mountain_pin_badge",
+          "id": "mountain-pin-badge",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/2/27/Decor_Red_Mountain_Pin_Badge.png/100px-Decor_Red_Mountain_Pin_Badge.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/2/27/Decor_Red_Mountain_Pin_Badge.png/100px-Decor_Red_Mountain_Pin_Badge.png",
@@ -1148,7 +1148,7 @@
       },
       "variants": [
         {
-          "id": "ball_keychain",
+          "id": "ball-keychain",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/7/71/Decor_Red_Ball_Keychain.png/100px-Decor_Red_Ball_Keychain.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/7/71/Decor_Red_Ball_Keychain.png/100px-Decor_Red_Ball_Keychain.png",
@@ -1183,7 +1183,7 @@
       },
       "variants": [
         {
-          "id": "leaf_hat_1",
+          "id": "leaf-hat-1",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/0/0b/Decor_Blue_Leaf_Hat_1.png/95px-Decor_Blue_Leaf_Hat_1.png",
           "imageUrls": {
             "blue": "https://pikmin.wiki.gallery/images/thumb/0/0b/Decor_Blue_Leaf_Hat_1.png/95px-Decor_Blue_Leaf_Hat_1.png"
@@ -1192,7 +1192,7 @@
           "displayName": "Leaf Hat 1"
         },
         {
-          "id": "leaf_hat_2",
+          "id": "leaf-hat-2",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/3/3e/Decor_Blue_Leaf_Hat_2.png/93px-Decor_Blue_Leaf_Hat_2.png",
           "imageUrls": {
             "blue": "https://pikmin.wiki.gallery/images/thumb/3/3e/Decor_Blue_Leaf_Hat_2.png/93px-Decor_Blue_Leaf_Hat_2.png"
@@ -1201,7 +1201,7 @@
           "displayName": "Leaf Hat 2"
         },
         {
-          "id": "leaf_hat_3",
+          "id": "leaf-hat-3",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/b/bc/Decor_Blue_Leaf_Hat_3.png/100px-Decor_Blue_Leaf_Hat_3.png",
           "imageUrls": {
             "blue": "https://pikmin.wiki.gallery/images/thumb/b/bc/Decor_Blue_Leaf_Hat_3.png/100px-Decor_Blue_Leaf_Hat_3.png"
@@ -1251,7 +1251,7 @@
       },
       "variants": [
         {
-          "id": "theme_park_ticket_1",
+          "id": "theme-park-ticket-1",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/0/0e/Decor_Red_Theme_Park_Ticket_1.png/100px-Decor_Red_Theme_Park_Ticket_1.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/0/0e/Decor_Red_Theme_Park_Ticket_1.png/100px-Decor_Red_Theme_Park_Ticket_1.png",
@@ -1262,7 +1262,7 @@
           "displayName": "Theme Park Ticket 1"
         },
         {
-          "id": "theme_park_ticket_2",
+          "id": "theme-park-ticket-2",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/8/88/Decor_Red_Theme_Park_Ticket_2.png/100px-Decor_Red_Theme_Park_Ticket_2.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/8/88/Decor_Red_Theme_Park_Ticket_2.png/100px-Decor_Red_Theme_Park_Ticket_2.png",
@@ -1289,7 +1289,7 @@
       },
       "variants": [
         {
-          "id": "bus_papercraft",
+          "id": "bus-papercraft",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/d/dd/Decor_Red_Bus_Papercraft.png/100px-Decor_Red_Bus_Papercraft.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/d/dd/Decor_Red_Bus_Papercraft.png/100px-Decor_Red_Bus_Papercraft.png",
@@ -1366,15 +1366,15 @@
     },
     {
       "category": {
-        "id": "ramen",
+        "id": "ramen-restaurant",
         "type": "regular",
         "icon": "noto:steaming-bowl",
         "mandarinDisplayName": "拉麵店",
-        "displayName": "Ramen Shop"
+        "displayName": "Ramen Restaurant"
       },
       "variants": [
         {
-          "id": "ramen_keychain",
+          "id": "ramen-keychain",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/b/b9/Decor_Red_Ramen_Keychain.png/100px-Decor_Red_Ramen_Keychain.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/b/b9/Decor_Red_Ramen_Keychain.png/100px-Decor_Red_Ramen_Keychain.png",
@@ -1409,7 +1409,7 @@
       },
       "variants": [
         {
-          "id": "bridge_pin_badge",
+          "id": "bridge-pin-badge",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/3/34/Decor_Red_Bridge_Pin_Badge.png/100px-Decor_Red_Bridge_Pin_Badge.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/3/34/Decor_Red_Bridge_Pin_Badge.png/100px-Decor_Red_Bridge_Pin_Badge.png",
@@ -1444,7 +1444,7 @@
       },
       "variants": [
         {
-          "id": "hotel_amenities",
+          "id": "hotel-amenities",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/5/5b/Decor_Red_Hotel_Amenities.png/100px-Decor_Red_Hotel_Amenities.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/5/5b/Decor_Red_Hotel_Amenities.png/100px-Decor_Red_Hotel_Amenities.png",
@@ -1471,11 +1471,11 @@
     },
     {
       "category": {
-        "id": "cosmetics",
+        "id": "makeup-store",
         "type": "regular",
         "icon": "noto:lipstick",
         "mandarinDisplayName": "化妝品商店",
-        "displayName": "Cosmetics Store"
+        "displayName": "Makeup Store"
       },
       "variants": [
         {
@@ -1506,15 +1506,15 @@
     },
     {
       "category": {
-        "id": "shrine",
+        "id": "shrines-and-temples",
         "type": "regular",
         "icon": "noto:shinto-shrine",
         "mandarinDisplayName": "神社",
-        "displayName": "Shrine"
+        "displayName": "Shrines and Temples"
       },
       "variants": [
         {
-          "id": "fortune_1",
+          "id": "fortune-1",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/4/4a/Decor_Red_Fortune_1.png/100px-Decor_Red_Fortune_1.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/4/4a/Decor_Red_Fortune_1.png/100px-Decor_Red_Fortune_1.png",
@@ -1529,7 +1529,7 @@
           "displayName": "Fortune 1"
         },
         {
-          "id": "fortune_2",
+          "id": "fortune-2",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/8/87/Decor_Red_Fortune_2.png/100px-Decor_Red_Fortune_2.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/8/87/Decor_Red_Fortune_2.png/100px-Decor_Red_Fortune_2.png",
@@ -1544,7 +1544,7 @@
           "displayName": "Fortune 2"
         },
         {
-          "id": "fortune_3",
+          "id": "fortune-3",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/b/ba/Decor_Red_Fortune_3.png/100px-Decor_Red_Fortune_3.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/b/ba/Decor_Red_Fortune_3.png/100px-Decor_Red_Fortune_3.png",
@@ -1559,7 +1559,7 @@
           "displayName": "Fortune 3"
         },
         {
-          "id": "fortune_4",
+          "id": "fortune-4",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/7/70/Decor_Red_Fortune_4.png/100px-Decor_Red_Fortune_4.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/7/70/Decor_Red_Fortune_4.png/100px-Decor_Red_Fortune_4.png",
@@ -1574,7 +1574,7 @@
           "displayName": "Fortune 4"
         },
         {
-          "id": "fortune_5",
+          "id": "fortune-5",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/2/2f/Decor_Red_Fortune_5.png/100px-Decor_Red_Fortune_5.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/2/2f/Decor_Red_Fortune_5.png/100px-Decor_Red_Fortune_5.png",
@@ -1605,11 +1605,11 @@
         "type": "regular",
         "icon": "noto:battery",
         "mandarinDisplayName": "電器行",
-        "displayName": "Electronics Store"
+        "displayName": "Appliances Store"
       },
       "variants": [
         {
-          "id": "battery_1",
+          "id": "battery-1",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/8/84/Decor_Yellow_Battery_1.png/100px-Decor_Yellow_Battery_1.png",
           "imageUrls": {
             "yellow": "https://pikmin.wiki.gallery/images/thumb/8/84/Decor_Yellow_Battery_1.png/100px-Decor_Yellow_Battery_1.png"
@@ -1618,7 +1618,7 @@
           "displayName": "Battery 1"
         },
         {
-          "id": "battery_2",
+          "id": "battery-2",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/6/61/Decor_Yellow_Battery_2.png/100px-Decor_Yellow_Battery_2.png",
           "imageUrls": {
             "yellow": "https://pikmin.wiki.gallery/images/thumb/6/61/Decor_Yellow_Battery_2.png/100px-Decor_Yellow_Battery_2.png"
@@ -1627,7 +1627,7 @@
           "displayName": "Battery 2"
         },
         {
-          "id": "battery_3",
+          "id": "battery-3",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/a/ae/Decor_Yellow_Battery_3.png/100px-Decor_Yellow_Battery_3.png",
           "imageUrls": {
             "yellow": "https://pikmin.wiki.gallery/images/thumb/a/ae/Decor_Yellow_Battery_3.png/100px-Decor_Yellow_Battery_3.png"
@@ -1636,7 +1636,7 @@
           "displayName": "Battery 3"
         },
         {
-          "id": "battery_4",
+          "id": "battery-4",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/c/cb/Decor_Yellow_Battery_4.png/100px-Decor_Yellow_Battery_4.png",
           "imageUrls": {
             "yellow": "https://pikmin.wiki.gallery/images/thumb/c/cb/Decor_Yellow_Battery_4.png/100px-Decor_Yellow_Battery_4.png"
@@ -1645,7 +1645,7 @@
           "displayName": "Battery 4"
         },
         {
-          "id": "battery_5",
+          "id": "battery-5",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/a/a8/Decor_Yellow_Battery_5.png/100px-Decor_Yellow_Battery_5.png",
           "imageUrls": {
             "yellow": "https://pikmin.wiki.gallery/images/thumb/a/a8/Decor_Yellow_Battery_5.png/100px-Decor_Yellow_Battery_5.png"
@@ -1654,7 +1654,7 @@
           "displayName": "Battery 5"
         },
         {
-          "id": "battery_6",
+          "id": "battery-6",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/5/50/Decor_Yellow_Battery_6.png/100px-Decor_Yellow_Battery_6.png",
           "imageUrls": {
             "yellow": "https://pikmin.wiki.gallery/images/thumb/5/50/Decor_Yellow_Battery_6.png/100px-Decor_Yellow_Battery_6.png"
@@ -1663,7 +1663,7 @@
           "displayName": "Battery 6"
         },
         {
-          "id": "battery_7",
+          "id": "battery-7",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/4/4c/Decor_Yellow_Fairy_Lights_1.png/150px-Decor_Yellow_Fairy_Lights_1.png",
           "imageUrls": {
             "yellow": "https://pikmin.wiki.gallery/images/thumb/4/4c/Decor_Yellow_Fairy_Lights_1.png/150px-Decor_Yellow_Fairy_Lights_1.png"
@@ -1672,7 +1672,7 @@
           "displayName": "Fairy Lights 1"
         },
         {
-          "id": "battery_8",
+          "id": "battery-8",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/0/04/Decor_Yellow_Fairy_Lights_2.png/150px-Decor_Yellow_Fairy_Lights_2.png",
           "imageUrls": {
             "yellow": "https://pikmin.wiki.gallery/images/thumb/0/04/Decor_Yellow_Fairy_Lights_2.png/150px-Decor_Yellow_Fairy_Lights_2.png"
@@ -1695,7 +1695,7 @@
       },
       "variants": [
         {
-          "id": "curry_bowl",
+          "id": "curry-bowl",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/9/99/Decor_Red_Curry_Bowl.png/92px-Decor_Red_Curry_Bowl.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/9/99/Decor_Red_Curry_Bowl.png/92px-Decor_Red_Curry_Bowl.png",
@@ -1722,11 +1722,11 @@
     },
     {
       "category": {
-        "id": "hardware",
+        "id": "diy-store",
         "type": "regular",
         "icon": "noto:hammer",
         "mandarinDisplayName": "五金行",
-        "displayName": "Hardware Store"
+        "displayName": "DIY Store"
       },
       "variants": [
         {
@@ -1757,15 +1757,15 @@
     },
     {
       "category": {
-        "id": "university",
+        "id": "university-and-college",
         "type": "regular",
         "icon": "noto:graduation-cap",
         "mandarinDisplayName": "大學&學院",
-        "displayName": "University"
+        "displayName": "University & College"
       },
       "variants": [
         {
-          "id": "college_crest_patch",
+          "id": "college-crest-patch",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/e/ee/Decor_Red_College_Crest_Patch.png/98px-Decor_Red_College_Crest_Patch.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/e/ee/Decor_Red_College_Crest_Patch.png/98px-Decor_Red_College_Crest_Patch.png",
@@ -1784,11 +1784,11 @@
     },
     {
       "category": {
-        "id": "taco",
+        "id": "mexican-restaurant",
         "type": "regular",
         "icon": "noto:taco",
         "mandarinDisplayName": "墨西哥餐廳",
-        "displayName": "Taco Restaurant"
+        "displayName": "Mexican Restaurant"
       },
       "variants": [
         {
@@ -1819,15 +1819,15 @@
     },
     {
       "category": {
-        "id": "laundromat",
+        "id": "laundromats-and-dry-cleaners",
         "type": "regular",
         "icon": "noto:t-shirt",
         "mandarinDisplayName": "自主洗衣店&乾洗店",
-        "displayName": "Laundromat"
+        "displayName": "Laundromats & Dry Cleaners"
       },
       "variants": [
         {
-          "id": "laundry_item",
+          "id": "laundry-item",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/1/12/Decor_Red_Laundry_Item.png/100px-Decor_Red_Laundry_Item.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/1/12/Decor_Red_Laundry_Item.png/100px-Decor_Red_Laundry_Item.png",
@@ -1899,7 +1899,7 @@
       },
       "variants": [
         {
-          "id": "mario_hat",
+          "id": "mario-hat",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/7/7d/Decor_Blue_Mario_Hat.png/100px-Decor_Blue_Mario_Hat.png",
           "imageUrls": {
             "blue": "https://pikmin.wiki.gallery/images/9/96/Decor_Blue_Super_Mario_Keychain.png",
@@ -1928,7 +1928,7 @@
       },
       "variants": [
         {
-          "id": "lunar_new_year_ornament_1",
+          "id": "lunar-new-year-ornament-1",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/b/b7/Decor_Red_Lunar_New_Year_Ornament_1.png/100px-Decor_Red_Lunar_New_Year_Ornament_1.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/b/b7/Decor_Red_Lunar_New_Year_Ornament_1.png/100px-Decor_Red_Lunar_New_Year_Ornament_1.png",
@@ -1943,7 +1943,7 @@
           "displayName": "Lunar New Year Ornament 1"
         },
         {
-          "id": "lunar_new_year_ornament_2",
+          "id": "lunar-new-year-ornament-2",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/9/9d/Decor_Red_Lunar_New_Year_Ornament_2.png/100px-Decor_Red_Lunar_New_Year_Ornament_2.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/9/9d/Decor_Red_Lunar_New_Year_Ornament_2.png/100px-Decor_Red_Lunar_New_Year_Ornament_2.png",
@@ -1978,7 +1978,7 @@
       },
       "variants": [
         {
-          "id": "chess_piece_1",
+          "id": "chess-piece-1",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/b/b6/Decor_Red_Chess_Piece_1.png/36px-Decor_Red_Chess_Piece_1.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/b/b6/Decor_Red_Chess_Piece_1.png/36px-Decor_Red_Chess_Piece_1.png",
@@ -1993,7 +1993,7 @@
           "displayName": "Chess Piece 1"
         },
         {
-          "id": "chess_piece_2",
+          "id": "chess-piece-2",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/2/2d/Decor_Red_Chess_Piece_2.png/36px-Decor_Red_Chess_Piece_2.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/2/2d/Decor_Red_Chess_Piece_2.png/36px-Decor_Red_Chess_Piece_2.png",
@@ -2063,7 +2063,7 @@
       },
       "variants": [
         {
-          "id": "flower_card_2",
+          "id": "flower-card-2",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/2/2b/Decor_Red_Flower_Card_2.png/94px-Decor_Red_Flower_Card_2.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/a/a1/Decor_Red_Flower_Card_8.png/150px-Decor_Red_Flower_Card_8.png",
@@ -2078,7 +2078,7 @@
           "displayName": "Flower Card 2"
         },
         {
-          "id": "flower_card_1",
+          "id": "flower-card-1",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/5/5a/Decor_Red_Flower_Card_1.png/94px-Decor_Red_Flower_Card_1.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/9/9a/Decor_Red_Flower_Card_7.png/150px-Decor_Red_Flower_Card_7.png",
@@ -2093,7 +2093,7 @@
           "displayName": "Flower Card 1"
         },
         {
-          "id": "flower_card_12",
+          "id": "flower-card-12",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/5/5a/Decor_Red_Flower_Card_1.png/94px-Decor_Red_Flower_Card_1.png",
           "imageUrls": {
             "rock": "https://pikmin.wiki.gallery/images/thumb/1/17/Decor_Rock_Flower_Card_1.png/150px-Decor_Rock_Flower_Card_1.png",
@@ -2103,7 +2103,7 @@
           "displayName": "Flower Card 12"
         },
         {
-          "id": "flower_card_6",
+          "id": "flower-card-6",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/0/06/Decor_Yellow_Flower_Card_6.png/94px-Decor_Yellow_Flower_Card_6.png",
           "imageUrls": {
             "yellow": "https://pikmin.wiki.gallery/images/thumb/0/06/Decor_Yellow_Flower_Card_6.png/150px-Decor_Yellow_Flower_Card_6.png",
@@ -2115,7 +2115,7 @@
           "displayName": "Flower Card 6"
         },
         {
-          "id": "flower_card_5",
+          "id": "flower-card-5",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/c/cb/Decor_Red_Flower_Card_5.png/100px-Decor_Red_Flower_Card_5.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/9/9e/Decor_Red_Flower_Card_6.png/150px-Decor_Red_Flower_Card_6.png",
@@ -2127,7 +2127,7 @@
           "displayName": "Flower Card 5"
         },
         {
-          "id": "flower_card_4",
+          "id": "flower-card-4",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/4/48/Decor_Red_Flower_Card_4.png/100px-Decor_Red_Flower_Card_4.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/4/48/Decor_Red_Flower_Card_4.png/150px-Decor_Red_Flower_Card_4.png",
@@ -2139,7 +2139,7 @@
           "displayName": "Flower Card 4"
         },
         {
-          "id": "flower_card_3",
+          "id": "flower-card-3",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/4/45/Decor_Red_Flower_Card_3.png/100px-Decor_Red_Flower_Card_3.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/4/45/Decor_Red_Flower_Card_3.png/150px-Decor_Red_Flower_Card_3.png",
@@ -2151,7 +2151,7 @@
           "displayName": "Flower Card 3"
         },
         {
-          "id": "flower_card_8",
+          "id": "flower-card-8",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/a/a1/Decor_Red_Flower_Card_8.png/94px-Decor_Red_Flower_Card_8.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/5/5a/Decor_Red_Flower_Card_1.png/150px-Decor_Red_Flower_Card_1.png",
@@ -2163,7 +2163,7 @@
           "displayName": "Flower Card 8"
         },
         {
-          "id": "flower_card_7",
+          "id": "flower-card-7",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/6/62/Decor_Yellow_Flower_Card_7.png/94px-Decor_Yellow_Flower_Card_7.png",
           "imageUrls": {
             "yellow": "https://pikmin.wiki.gallery/images/thumb/e/ea/Decor_Yellow_Flower_Card_2.png/150px-Decor_Yellow_Flower_Card_2.png",
@@ -2195,7 +2195,7 @@
       },
       "variants": [
         {
-          "id": "jack_o_lantern",
+          "id": "jack-o-lantern",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/d/d2/Decor_Red_Jack-o%27-Lantern.png/150px-Decor_Red_Jack-o%27-Lantern.png",
             "yellow": "https://pikmin.wiki.gallery/images/thumb/3/3e/Decor_Yellow_Jack-o%27-Lantern.png/142px-Decor_Yellow_Jack-o%27-Lantern.png",
@@ -2229,7 +2229,7 @@
       },
       "variants": [
         {
-          "id": "halloween_treat",
+          "id": "halloween-treat",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/4/4f/Decor_Red_Halloween_Treat.png/150px-Decor_Red_Halloween_Treat.png",
             "yellow": "https://pikmin.wiki.gallery/images/thumb/e/e7/Decor_Yellow_Halloween_Treat.png/150px-Decor_Yellow_Halloween_Treat.png",
@@ -2263,7 +2263,7 @@
       },
       "variants": [
         {
-          "id": "halloween_light",
+          "id": "halloween-light",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/2/25/Decor_Red_Halloween_Light.png/124px-Decor_Red_Halloween_Light.png",
             "yellow": "https://pikmin.wiki.gallery/images/thumb/8/84/Decor_Yellow_Halloween_Light.png/121px-Decor_Yellow_Halloween_Light.png",
@@ -2297,7 +2297,7 @@
       },
       "variants": [
         {
-          "id": "first_anniversary_snack",
+          "id": "first-anniversary-snack",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/f/f5/Decor_Red_First_Anniversary_Snack.png/150px-Decor_Red_First_Anniversary_Snack.png",
             "yellow": "https://pikmin.wiki.gallery/images/thumb/6/6f/Decor_Yellow_First_Anniversary_Snack.png/150px-Decor_Yellow_First_Anniversary_Snack.png",
@@ -2331,7 +2331,7 @@
       },
       "variants": [
         {
-          "id": "koppaite_space_suit",
+          "id": "koppaite-space-suit",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/c/c3/Decor_Red_Koppaite_Space_Suit.png/70px-Decor_Red_Koppaite_Space_Suit.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/c/c3/Decor_Red_Koppaite_Space_Suit.png/70px-Decor_Red_Koppaite_Space_Suit.png",
@@ -2392,7 +2392,7 @@
       },
       "variants": [
         {
-          "id": "2023_glasses",
+          "id": "2023-glasses",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/4/42/Decor_Red_2023_Glasses.png/150px-Decor_Red_2023_Glasses.png",
             "yellow": "https://pikmin.wiki.gallery/images/thumb/0/0e/Decor_Yellow_2023_Glasses.png/150px-Decor_Yellow_2023_Glasses.png",
@@ -2426,7 +2426,7 @@
       },
       "variants": [
         {
-          "id": "2024_glasses",
+          "id": "2024-glasses",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/1/1e/Decor_Red_2024_Glasses.png/150px-Decor_Red_2024_Glasses.png",
             "yellow": "https://pikmin.wiki.gallery/images/thumb/c/cb/Decor_Yellow_2024_Glasses.png/150px-Decor_Yellow_2024_Glasses.png",
@@ -2460,7 +2460,7 @@
       },
       "variants": [
         {
-          "id": "valentine_sticker",
+          "id": "valentine-sticker",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/3/38/Decor_Red_Valentine_Sticker.png/141px-Decor_Red_Valentine_Sticker.png",
             "yellow": "https://pikmin.wiki.gallery/images/thumb/8/86/Decor_Yellow_Valentine_Sticker.png/150px-Decor_Yellow_Valentine_Sticker.png",
@@ -2494,7 +2494,7 @@
       },
       "variants": [
         {
-          "id": "reverse_valentine_sticker",
+          "id": "reverse-valentine-sticker",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/a/a8/Decor_Red_Reverse_Valentine%27s_Day_Sticker.png/141px-Decor_Red_Reverse_Valentine%27s_Day_Sticker.png",
             "yellow": "https://pikmin.wiki.gallery/images/thumb/0/0b/Decor_Yellow_Reverse_Valentine%27s_Day_Sticker.png/150px-Decor_Yellow_Reverse_Valentine%27s_Day_Sticker.png",
@@ -2528,7 +2528,7 @@
       },
       "variants": [
         {
-          "id": "present_sticker_gold",
+          "id": "present-sticker-gold",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/8/85/Decor_Red_Present_Sticker_%28Gold%29.png/141px-Decor_Red_Present_Sticker_%28Gold%29.png",
             "yellow": "https://pikmin.wiki.gallery/images/thumb/3/35/Decor_Yellow_Present_Sticker_%28Gold%29.png/150px-Decor_Yellow_Present_Sticker_%28Gold%29.png",
@@ -2560,7 +2560,7 @@
       },
       "variants": [
         {
-          "id": "easter_egg",
+          "id": "easter-egg",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/5/56/Decor_Red_Easter_Egg.png/131px-Decor_Red_Easter_Egg.png",
             "yellow": "https://pikmin.wiki.gallery/images/thumb/7/71/Decor_Yellow_Easter_Egg.png/134px-Decor_Yellow_Easter_Egg.png",
@@ -2594,7 +2594,7 @@
       },
       "variants": [
         {
-          "id": "bunny_egg",
+          "id": "bunny-egg",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/4/4a/Decor_Red_Bunny_Egg.png/146px-Decor_Red_Bunny_Egg.png",
             "yellow": "https://pikmin.wiki.gallery/images/thumb/c/c8/Decor_Yellow_Bunny_Egg.png/149px-Decor_Yellow_Bunny_Egg.png",
@@ -2628,7 +2628,7 @@
       },
       "variants": [
         {
-          "id": "sneaker_keychain",
+          "id": "sneaker-keychain",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/1/12/Decor_Red_Sneaker_Keychain.png/150px-Decor_Red_Sneaker_Keychain.png",
             "yellow": "https://pikmin.wiki.gallery/images/thumb/d/d8/Decor_Yellow_Sneaker_Keychain.png/150px-Decor_Yellow_Sneaker_Keychain.png",
@@ -2662,7 +2662,7 @@
       },
       "variants": [
         {
-          "id": "pikmin_4_spaceship",
+          "id": "pikmin-4-spaceship",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/e/e1/Decor_Red_Pikmin_4_Spaceship.png/100px-Decor_Red_Pikmin_4_Spaceship.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/e/e1/Decor_Red_Pikmin_4_Spaceship.png/100px-Decor_Red_Pikmin_4_Spaceship.png",
@@ -2677,7 +2677,7 @@
           "displayName": "Pikmin 4 Spaceship"
         },
         {
-          "id": "pikmin_4_toy",
+          "id": "pikmin-4-toy",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/2/2d/Decor_Red_Pikmin_4_Toy.png/100px-Decor_Red_Pikmin_4_Toy.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/2/2d/Decor_Red_Pikmin_4_Toy.png/100px-Decor_Red_Pikmin_4_Toy.png",
@@ -2714,7 +2714,7 @@
       },
       "variants": [
         {
-          "id": "mahjong_tile_2",
+          "id": "mahjong-tile-2",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/d/de/Decor_Red_Mahjong_Tile_2.png/79px-Decor_Red_Mahjong_Tile_2.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/d/de/Decor_Red_Mahjong_Tile_2.png/79px-Decor_Red_Mahjong_Tile_2.png",
@@ -2729,7 +2729,7 @@
           "displayName": "Mahjong Tile 2 (東、南、西、北、發、中、白板)"
         },
         {
-          "id": "mahjong_tile_1",
+          "id": "mahjong-tile-1",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/b/bd/Decor_White_Mahjong_Tile_1.png/77px-Decor_White_Mahjong_Tile_1.png",
           "imageUrls": {
             "white": "https://pikmin.wiki.gallery/images/thumb/b/bd/Decor_White_Mahjong_Tile_1.png/77px-Decor_White_Mahjong_Tile_1.png",
@@ -2744,7 +2744,7 @@
           "displayName": "Mahjong Tile 1 (一萬、小鳥、一筒、五萬、九萬、九條、九筒)"
         },
         {
-          "id": "mahjong_tile_3",
+          "id": "mahjong-tile-3",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/d/dc/Decor_Yellow_Mahjong_Tile_3.png/86px-Decor_Yellow_Mahjong_Tile_3.png",
           "imageUrls": {
             "yellow": "https://pikmin.wiki.gallery/images/thumb/d/dc/Decor_Yellow_Mahjong_Tile_3.png/86px-Decor_Yellow_Mahjong_Tile_3.png",
@@ -2758,7 +2758,7 @@
           "displayName": "Mahjong Tile 3"
         },
         {
-          "id": "mahjong_tile_4",
+          "id": "mahjong-tile-4",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/7/74/Decor_Yellow_Mahjong_Tile_4.png/100px-Decor_Yellow_Mahjong_Tile_4.png",
           "imageUrls": {
             "yellow": "https://pikmin.wiki.gallery/images/thumb/7/74/Decor_Yellow_Mahjong_Tile_4.png/100px-Decor_Yellow_Mahjong_Tile_4.png",
@@ -2772,7 +2772,7 @@
           "displayName": "Mahjong Tile 4"
         },
         {
-          "id": "mahjong_tile_5",
+          "id": "mahjong-tile-5",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/6/60/Decor_White_Mahjong_Tile_5.png/96px-Decor_White_Mahjong_Tile_5.png",
           "imageUrls": {
             "white": "https://pikmin.wiki.gallery/images/thumb/6/60/Decor_White_Mahjong_Tile_5.png/96px-Decor_White_Mahjong_Tile_5.png"
@@ -2801,7 +2801,7 @@
       },
       "variants": [
         {
-          "id": "ice_cream_1",
+          "id": "ice-cream-1",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/1/1b/Decor_Red_Ice_Cream_1.png/100px-Decor_Red_Ice_Cream_1.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/1/1b/Decor_Red_Ice_Cream_1.png/100px-Decor_Red_Ice_Cream_1.png",
@@ -2817,7 +2817,7 @@
           "displayName": "Ice Cream: Classic"
         },
         {
-          "id": "ice_cream_2",
+          "id": "ice-cream-2",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/1/12/Decor_Red_Ice_Cream_2.png/100px-Decor_Red_Ice_Cream_2.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/1/12/Decor_Red_Ice_Cream_2.png/100px-Decor_Red_Ice_Cream_2.png",
@@ -2853,7 +2853,7 @@
       },
       "variants": [
         {
-          "id": "puzzle_2021 Fall Memories",
+          "id": "puzzle-2021 Fall Memories",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/c/c1/Decor_Red_Puzzle_1.png/100px-Decor_Red_Puzzle_1.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/c/c1/Decor_Red_Puzzle_1.png/100px-Decor_Red_Puzzle_1.png",
@@ -2868,7 +2868,7 @@
           "displayName": "Puzzle 2021 Fall Memories"
         },
         {
-          "id": "puzzle_2022 Summer Memories",
+          "id": "puzzle-2022 Summer Memories",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/c/c4/Decor_Red_Puzzle_2.png/100px-Decor_Red_Puzzle_2.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/c/c4/Decor_Red_Puzzle_2.png/100px-Decor_Red_Puzzle_2.png",
@@ -2883,7 +2883,7 @@
           "displayName": "Puzzle 2022 Summer Memories"
         },
         {
-          "id": "puzzle_2023 Summer Memories",
+          "id": "puzzle-2023 Summer Memories",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/0/05/Decor_Red_Puzzle_4.png/100px-Decor_Red_Puzzle_4.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/0/05/Decor_Red_Puzzle_4.png/100px-Decor_Red_Puzzle_4.png",
@@ -2898,7 +2898,7 @@
           "displayName": "Puzzle 2023 Summer Memories"
         },
         {
-          "id": "puzzle_2024 Fall Memories",
+          "id": "puzzle-2024 Fall Memories",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/0/06/Decor_Red_Puzzle_3.png/100px-Decor_Red_Puzzle_3.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/0/06/Decor_Red_Puzzle_3.png/100px-Decor_Red_Puzzle_3.png",
@@ -2933,7 +2933,7 @@
       },
       "variants": [
         {
-          "id": "spring_sticker",
+          "id": "spring-sticker",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/e/e8/Decor_Red_Spring_Sticker.png/94px-Decor_Red_Spring_Sticker.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/e/e8/Decor_Red_Spring_Sticker.png/94px-Decor_Red_Spring_Sticker.png",
@@ -2968,7 +2968,7 @@
       },
       "variants": [
         {
-          "id": "summer_sticker",
+          "id": "summer-sticker",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/f/f7/Decor_Red_Summer_Sticker.png/94px-Decor_Red_Summer_Sticker.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/f/f7/Decor_Red_Summer_Sticker.png/94px-Decor_Red_Summer_Sticker.png",
@@ -3003,7 +3003,7 @@
       },
       "variants": [
         {
-          "id": "fall_sticker",
+          "id": "fall-sticker",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/3/3e/Decor_Red_Fall_Sticker.png/94px-Decor_Red_Fall_Sticker.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/3/3e/Decor_Red_Fall_Sticker.png/94px-Decor_Red_Fall_Sticker.png",
@@ -3038,7 +3038,7 @@
       },
       "variants": [
         {
-          "id": "winter_sticker",
+          "id": "winter-sticker",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/3/3f/Decor_Red_Winter_Sticker.png/94px-Decor_Red_Winter_Sticker.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/3/3f/Decor_Red_Winter_Sticker.png/94px-Decor_Red_Winter_Sticker.png",
@@ -3073,7 +3073,7 @@
       },
       "variants": [
         {
-          "id": "playing_card_3",
+          "id": "playing-card-3",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/c/cf/Decor_Red_Playing_Card_3.png/100px-Decor_Red_Playing_Card_3.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/c/cf/Decor_Red_Playing_Card_3.png/100px-Decor_Red_Playing_Card_3.png",
@@ -3088,7 +3088,7 @@
           "displayName": "Playing Card 3"
         },
         {
-          "id": "playing_card_4",
+          "id": "playing-card-4",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/5/5c/Decor_Red_Playing_Card_4.png/100px-Decor_Red_Playing_Card_4.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/5/5c/Decor_Red_Playing_Card_4.png/100px-Decor_Red_Playing_Card_4.png",
@@ -3102,7 +3102,7 @@
           "displayName": "Playing Card 4"
         },
         {
-          "id": "playing_card_1",
+          "id": "playing-card-1",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/4/45/Decor_Red_Playing_Card_1.png/100px-Decor_Red_Playing_Card_1.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/4/45/Decor_Red_Playing_Card_1.png/100px-Decor_Red_Playing_Card_1.png",
@@ -3117,7 +3117,7 @@
           "displayName": "Playing Card 1"
         },
         {
-          "id": "playing_card_2",
+          "id": "playing-card-2",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/e/e3/Decor_Red_Playing_Card_2.png/100px-Decor_Red_Playing_Card_2.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/e/e3/Decor_Red_Playing_Card_2.png/100px-Decor_Red_Playing_Card_2.png",
@@ -3131,7 +3131,7 @@
           "displayName": "Playing Card 2"
         },
         {
-          "id": "playing_card_5",
+          "id": "playing-card-5",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/e/e3/Decor_Red_Playing_Card_2.png/100px-Decor_Red_Playing_Card_2.png",
           "imageUrls": {
             "purple": "https://pikmin.wiki.gallery/images/thumb/b/bc/Decor_Purple_Playing_Card_2.png/100px-Decor_Purple_Playing_Card_2.png"
@@ -3290,7 +3290,7 @@
       },
       "variants": [
         {
-          "id": "3rd_anniversary_cupcake",
+          "id": "3rd-anniversary-cupcake",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/2/2b/Decor_Red_3rd_Anniversary_Cupcake.png/150px-Decor_Red_3rd_Anniversary_Cupcake.png",
             "yellow": "https://pikmin.wiki.gallery/images/thumb/1/1b/Decor_Yellow_3rd_Anniversary_Cupcake.png/146px-Decor_Yellow_3rd_Anniversary_Cupcake.png",
@@ -3324,7 +3324,7 @@
       },
       "variants": [
         {
-          "id": "ball_ornament",
+          "id": "ball-ornament",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/0/0d/Decor_Red_Ball_Ornament.png/150px-Decor_Red_Ball_Ornament.png",
             "yellow": "https://pikmin.wiki.gallery/images/thumb/d/d6/Decor_Yellow_Ball_Ornament.png/142px-Decor_Yellow_Ball_Ornament.png",
@@ -3358,7 +3358,7 @@
       },
       "variants": [
         {
-          "id": "party_popper",
+          "id": "party-popper",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/2/20/Decor_Red_Party_Popper_2025.png/96px-Decor_Red_Party_Popper_2025.png",
             "yellow": "https://pikmin.wiki.gallery/images/thumb/b/b9/Decor_Yellow_Party_Popper_2025.png/98px-Decor_Yellow_Party_Popper_2025.png",
@@ -3426,7 +3426,7 @@
       },
       "variants": [
         {
-          "id": "rio_carnival",
+          "id": "rio-carnival",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/0/07/Decor_Red_Rio_Carnival.png/100px-Decor_Red_Rio_Carnival.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/0/07/Decor_Red_Rio_Carnival.png/100px-Decor_Red_Rio_Carnival.png",
@@ -3461,7 +3461,7 @@
       },
       "variants": [
         {
-          "id": "afternoon_tea",
+          "id": "afternoon-tea",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/d/d6/Decor_Red_Afternoon_Tea.png/63px-Decor_Red_Afternoon_Tea.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/d/d6/Decor_Red_Afternoon_Tea.png/63px-Decor_Red_Afternoon_Tea.png",
@@ -3496,7 +3496,7 @@
       },
       "variants": [
         {
-          "id": "nintendo_consoles_1",
+          "id": "nintendo-consoles-1",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/b/b9/Decor_Red_Nintendo_Consoles_1.png/100px-Decor_Red_Nintendo_Consoles_1.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/b/b9/Decor_Red_Nintendo_Consoles_1.png/100px-Decor_Red_Nintendo_Consoles_1.png",
@@ -3531,7 +3531,7 @@
       },
       "variants": [
         {
-          "id": "tiny_instrument",
+          "id": "tiny-instrument",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/1/19/Decor_Red_Tiny_Instrument.png/100px-Decor_Red_Tiny_Instrument.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/1/19/Decor_Red_Tiny_Instrument.png/100px-Decor_Red_Tiny_Instrument.png",
@@ -3566,7 +3566,7 @@
       },
       "variants": [
         {
-          "id": "surfboard_keychain",
+          "id": "surfboard-keychain",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/2/22/Decor_Red_Surfboard_Keychain.png/100px-Decor_Red_Surfboard_Keychain.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/2/22/Decor_Red_Surfboard_Keychain.png/100px-Decor_Red_Surfboard_Keychain.png",
@@ -3601,7 +3601,7 @@
       },
       "variants": [
         {
-          "id": "shaved_ice",
+          "id": "shaved-ice",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/7/7f/Decor_Red_Shaved_Ice.png/100px-Decor_Red_Shaved_Ice.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/7/7f/Decor_Red_Shaved_Ice.png/100px-Decor_Red_Shaved_Ice.png",
@@ -3671,7 +3671,7 @@
       },
       "variants": [
         {
-          "id": "photo_button_badge",
+          "id": "photo-button-badge",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/1/1f/Decor_Red_Photo_Button_Badge.png/100px-Decor_Red_Photo_Button_Badge.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/1/1f/Decor_Red_Photo_Button_Badge.png/100px-Decor_Red_Photo_Button_Badge.png"
@@ -3729,7 +3729,7 @@
       },
       "variants": [
         {
-          "id": "4th_anniversary_flower_box",
+          "id": "4th-anniversary-flower-box",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/e/ee/Decor_Red_4th_Anniversary_Flower_Box.png/150px-Decor_Red_4th_Anniversary_Flower_Box.png",
             "yellow": "https://pikmin.wiki.gallery/images/thumb/6/66/Decor_Yellow_4th_Anniversary_Flower_Box.png/150px-Decor_Yellow_4th_Anniversary_Flower_Box.png",
@@ -3765,7 +3765,7 @@
       },
       "variants": [
         {
-          "id": "4th_anniversary_snack",
+          "id": "4th-anniversary-snack",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/7/71/Decor_Red_4th_Anniversary_Snack.png/150px-Decor_Red_4th_Anniversary_Snack.png",
             "yellow": "https://pikmin.wiki.gallery/images/thumb/8/88/Decor_Yellow_4th_Anniversary_Snack.png/150px-Decor_Yellow_4th_Anniversary_Snack.png",
@@ -3799,7 +3799,7 @@
       },
       "variants": [
         {
-          "id": "golden_toy_airplane",
+          "id": "golden-toy-airplane",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/5/5b/Decor_Yellow_Golden_Toy_Airplane.png/100px-Decor_Yellow_Golden_Toy_Airplane.png",
           "imageUrls": {
             "yellow": "https://pikmin.wiki.gallery/images/thumb/5/5b/Decor_Yellow_Golden_Toy_Airplane.png/100px-Decor_Yellow_Golden_Toy_Airplane.png"
@@ -3822,7 +3822,7 @@
       },
       "variants": [
         {
-          "id": "2025_ornament",
+          "id": "2025-ornament",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/7/73/Decor_Red_2025_Ornament.png/150px-Decor_Red_2025_Ornament.png",
             "yellow": "https://pikmin.wiki.gallery/images/thumb/3/30/Decor_Yellow_2025_Ornament.png/150px-Decor_Yellow_2025_Ornament.png",
@@ -3918,7 +3918,7 @@
       },
       "variants": [
         {
-          "id": "2026_chocolate",
+          "id": "2026-chocolate",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/c/ca/Decor_Red_2026_Chocolate.png/124px-Decor_Red_2026_Chocolate.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/c/ca/Decor_Red_2026_Chocolate.png/124px-Decor_Red_2026_Chocolate.png",
@@ -3955,7 +3955,7 @@
       },
       "variants": [
         {
-          "id": "colored_powder",
+          "id": "colored-powder",
           "imageUrl": "/decor_localimg/powder-red.png",
           "imageUrls": {
             "red": "/decor_localimg/powder-red.png",
