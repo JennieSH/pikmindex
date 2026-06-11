@@ -1891,11 +1891,11 @@
     },
     {
       "category": {
-        "id": "mario",
+        "id": "super-mario-keychain",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "瑪利歐",
-        "displayName": "Mario"
+        "displayName": "Super Mario Keychain - Special Events"
       },
       "variants": [
         {
@@ -1970,11 +1970,11 @@
     },
     {
       "category": {
-        "id": "chess",
+        "id": "chess-piece",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "西洋棋",
-        "displayName": "Chess"
+        "displayName": "Chess Piece"
       },
       "variants": [
         {
@@ -2055,11 +2055,11 @@
     },
     {
       "category": {
-        "id": "hanafuda",
+        "id": "flower-card",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "花札",
-        "displayName": "Hanafuda"
+        "displayName": "Flower Card"
       },
       "variants": [
         {
@@ -2323,7 +2323,7 @@
     },
     {
       "category": {
-        "id": "koppaite",
+        "id": "koppaite-space-suit",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "Koppaite 太空衣",
@@ -2520,11 +2520,11 @@
     },
     {
       "category": {
-        "id": "Present-Sticker (Gold)",
+        "id": "present-sticker-gold",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "禮物貼紙(金色)",
-        "displayName": "Present Sticker (Gold)"
+        "displayName": "Present Sticker (Gold) - Special Events"
       },
       "variants": [
         {
@@ -2654,7 +2654,7 @@
     },
     {
       "category": {
-        "id": "pikmin4",
+        "id": "pikmin-4",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "Pikmin 4",
@@ -2706,11 +2706,11 @@
     },
     {
       "category": {
-        "id": "mahjong",
+        "id": "mahjong-tile",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "麻將",
-        "displayName": "Mahjong"
+        "displayName": "Mahjong Tile"
       },
       "variants": [
         {
@@ -2797,7 +2797,7 @@
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "冰淇淋",
-        "displayName": "Ice Cream: Classic"
+        "displayName": "Ice Cream"
       },
       "variants": [
         {
@@ -2853,7 +2853,7 @@
       },
       "variants": [
         {
-          "id": "puzzle-2021 Fall Memories",
+          "id": "puzzle-2021-fall-memories",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/c/c1/Decor_Red_Puzzle_1.png/100px-Decor_Red_Puzzle_1.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/c/c1/Decor_Red_Puzzle_1.png/100px-Decor_Red_Puzzle_1.png",
@@ -2865,10 +2865,10 @@
             "winged": "https://pikmin.wiki.gallery/images/thumb/8/8d/Decor_Winged_Puzzle_1.png/100px-Decor_Winged_Puzzle_1.png"
           },
           "mandarinDisplayName": "拼圖2021冬季回憶",
-          "displayName": "Puzzle 2021 Fall Memories"
+          "displayName": "Puzzle: 2021 Fall Memories"
         },
         {
-          "id": "puzzle-2022 Summer Memories",
+          "id": "puzzle-2022-summer-memories",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/c/c4/Decor_Red_Puzzle_2.png/100px-Decor_Red_Puzzle_2.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/c/c4/Decor_Red_Puzzle_2.png/100px-Decor_Red_Puzzle_2.png",
@@ -2879,11 +2879,11 @@
             "rock": "https://pikmin.wiki.gallery/images/thumb/0/04/Decor_Rock_Puzzle_2.png/100px-Decor_Rock_Puzzle_2.png",
             "winged": "https://pikmin.wiki.gallery/images/thumb/6/61/Decor_Winged_Puzzle_2.png/100px-Decor_Winged_Puzzle_2.png"
           },
-          "mandarinDisplayName": "拼圖2022夏季回憶",
-          "displayName": "Puzzle 2022 Summer Memories"
+          "mandarinDisplayName": "拼圖 2022 夏季回憶",
+          "displayName": "Puzzle: 2022 Summer Memories"
         },
         {
-          "id": "puzzle-2023 Summer Memories",
+          "id": "puzzle-2023-summer-memories",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/0/05/Decor_Red_Puzzle_4.png/100px-Decor_Red_Puzzle_4.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/0/05/Decor_Red_Puzzle_4.png/100px-Decor_Red_Puzzle_4.png",
@@ -2894,11 +2894,11 @@
             "rock": "https://pikmin.wiki.gallery/images/thumb/9/90/Decor_Rock_Puzzle_4.png/100px-Decor_Rock_Puzzle_4.png",
             "winged": "https://pikmin.wiki.gallery/images/thumb/d/d9/Decor_Winged_Puzzle_4.png/100px-Decor_Winged_Puzzle_4.png"
           },
-          "mandarinDisplayName": "拼圖2023夏季回憶",
-          "displayName": "Puzzle 2023 Summer Memories"
+          "mandarinDisplayName": "拼圖 2023 夏季回憶",
+          "displayName": "Puzzle: 2023 Summer Memories"
         },
         {
-          "id": "puzzle-2024 Fall Memories",
+          "id": "puzzle-2024-fall-memories",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/0/06/Decor_Red_Puzzle_3.png/100px-Decor_Red_Puzzle_3.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/0/06/Decor_Red_Puzzle_3.png/100px-Decor_Red_Puzzle_3.png",
@@ -2909,8 +2909,8 @@
             "rock": "https://pikmin.wiki.gallery/images/thumb/6/65/Decor_Rock_Puzzle_3.png/100px-Decor_Rock_Puzzle_3.png",
             "winged": "https://pikmin.wiki.gallery/images/thumb/9/9a/Decor_Winged_Puzzle_3.png/100px-Decor_Winged_Puzzle_3.png"
           },
-          "mandarinDisplayName": "拼圖2024秋季回憶",
-          "displayName": "Puzzle 2024 Fall Memories"
+          "mandarinDisplayName": "拼圖 2024 秋季回憶",
+          "displayName": "Puzzle: 2024 Fall Memories"
         }
       ],
       "availablePikminColors": [
@@ -2925,7 +2925,7 @@
     },
     {
       "category": {
-        "id": "spring",
+        "id": "spring-sticker",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "春季貼紙",
@@ -2960,7 +2960,7 @@
     },
     {
       "category": {
-        "id": "summer",
+        "id": "summer-sticker",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "夏季貼紙",
@@ -2995,7 +2995,7 @@
     },
     {
       "category": {
-        "id": "fall",
+        "id": "fall-sticker",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "秋季貼紙",
@@ -3030,7 +3030,7 @@
     },
     {
       "category": {
-        "id": "winter",
+        "id": "winter-sticker",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "冬季貼紙",
@@ -3069,11 +3069,11 @@
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "撲克牌",
-        "displayName": "Playing Card"
+        "displayName": "Playing Card - Games of the world"
       },
       "variants": [
         {
-          "id": "playing-card-3",
+          "id": "club-suit-1",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/c/cf/Decor_Red_Playing_Card_3.png/100px-Decor_Red_Playing_Card_3.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/c/cf/Decor_Red_Playing_Card_3.png/100px-Decor_Red_Playing_Card_3.png",
@@ -3084,11 +3084,11 @@
             "rock": "https://pikmin.wiki.gallery/images/thumb/9/94/Decor_Rock_Playing_Card_3.png/100px-Decor_Rock_Playing_Card_3.png",
             "winged": "https://pikmin.wiki.gallery/images/thumb/9/92/Decor_Winged_Playing_Card_3.png/100px-Decor_Winged_Playing_Card_3.png"
           },
-          "mandarinDisplayName": "撲克牌-梅花1",
-          "displayName": "Playing Card 3"
+          "mandarinDisplayName": "撲克牌 - 梅花",
+          "displayName": "Club Suit"
         },
         {
-          "id": "playing-card-4",
+          "id": "club-suit-2",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/5/5c/Decor_Red_Playing_Card_4.png/100px-Decor_Red_Playing_Card_4.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/5/5c/Decor_Red_Playing_Card_4.png/100px-Decor_Red_Playing_Card_4.png",
@@ -3098,11 +3098,11 @@
             "rock": "https://pikmin.wiki.gallery/images/thumb/3/38/Decor_Rock_Playing_Card_4.png/100px-Decor_Rock_Playing_Card_4.png",
             "winged": "https://pikmin.wiki.gallery/images/thumb/2/2c/Decor_Winged_Playing_Card_4.png/100px-Decor_Winged_Playing_Card_4.png"
           },
-          "mandarinDisplayName": "撲克牌-梅花2",
-          "displayName": "Playing Card 4"
+          "mandarinDisplayName": "撲克牌 - 梅花",
+          "displayName": "Club Suit"
         },
         {
-          "id": "playing-card-1",
+          "id": "diamond-suit-1",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/4/45/Decor_Red_Playing_Card_1.png/100px-Decor_Red_Playing_Card_1.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/4/45/Decor_Red_Playing_Card_1.png/100px-Decor_Red_Playing_Card_1.png",
@@ -3113,11 +3113,11 @@
             "rock": "https://pikmin.wiki.gallery/images/thumb/4/48/Decor_Rock_Playing_Card_1.png/100px-Decor_Rock_Playing_Card_1.png",
             "winged": "https://pikmin.wiki.gallery/images/thumb/c/ce/Decor_Winged_Playing_Card_1.png/100px-Decor_Winged_Playing_Card_1.png"
           },
-          "mandarinDisplayName": "撲克牌-菱形1",
-          "displayName": "Playing Card 1"
+          "mandarinDisplayName": "撲克牌 - 菱形",
+          "displayName": "Diamond Suit"
         },
         {
-          "id": "playing-card-2",
+          "id": "diamond-suit-2",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/e/e3/Decor_Red_Playing_Card_2.png/100px-Decor_Red_Playing_Card_2.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/e/e3/Decor_Red_Playing_Card_2.png/100px-Decor_Red_Playing_Card_2.png",
@@ -3127,17 +3127,17 @@
             "rock": "https://pikmin.wiki.gallery/images/thumb/6/6d/Decor_Rock_Playing_Card_2.png/100px-Decor_Rock_Playing_Card_2.png",
             "winged": "https://pikmin.wiki.gallery/images/thumb/b/bf/Decor_Winged_Playing_Card_2.png/100px-Decor_Winged_Playing_Card_2.png"
           },
-          "mandarinDisplayName": "撲克牌-菱形2",
-          "displayName": "Playing Card 2"
+          "mandarinDisplayName": "撲克牌 - 菱形",
+          "displayName": "Diamond Suit"
         },
         {
-          "id": "playing-card-5",
+          "id": "joker",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/e/e3/Decor_Red_Playing_Card_2.png/100px-Decor_Red_Playing_Card_2.png",
           "imageUrls": {
             "purple": "https://pikmin.wiki.gallery/images/thumb/b/bc/Decor_Purple_Playing_Card_2.png/100px-Decor_Purple_Playing_Card_2.png"
           },
-          "mandarinDisplayName": "撲克牌-JOKER",
-          "displayName": "Playing Card 5"
+          "mandarinDisplayName": "撲克牌 - JOKER",
+          "displayName": "Joker"
         }
       ],
       "availablePikminColors": [
@@ -3187,11 +3187,11 @@
     },
     {
       "category": {
-        "id": "aquarium",
+        "id": "coral",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
-        "mandarinDisplayName": "水族館",
-        "displayName": "Aquarium"
+        "mandarinDisplayName": "珊瑚",
+        "displayName": "Coral"
       },
       "variants": [
         {
@@ -3222,11 +3222,11 @@
     },
     {
       "category": {
-        "id": "art-studio",
+        "id": "paint",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
-        "mandarinDisplayName": "藝術工作室",
-        "displayName": "Art Studio"
+        "mandarinDisplayName": "顏料",
+        "displayName": "Paint"
       },
       "variants": [
         {
@@ -3350,7 +3350,7 @@
     },
     {
       "category": {
-        "id": "party-popper",
+        "id": "party-popper-2025",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "派對禮炮 2025",
@@ -3457,7 +3457,7 @@
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "下午茶店",
-        "displayName": "Afternoon Tea"
+        "displayName": "Afternoon Tea - Cuisines of the World"
       },
       "variants": [
         {
@@ -3492,7 +3492,7 @@
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "任天堂主機",
-        "displayName": "Nintendo Consoles '80-'95"
+        "displayName": "Nintendo Consoles '80-'95 - Games of the world"
       },
       "variants": [
         {
@@ -3523,7 +3523,7 @@
     },
     {
       "category": {
-        "id": "music-venue",
+        "id": "tiny-instrument",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "小型樂器",
@@ -3558,11 +3558,11 @@
     },
     {
       "category": {
-        "id": "surf-shop",
+        "id": "surfboard-keychain",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
-        "mandarinDisplayName": "衝浪店",
-        "displayName": "Surf Shop"
+        "mandarinDisplayName": "衝浪鑰匙圈",
+        "displayName": "Surf Keychain"
       },
       "variants": [
         {
@@ -3663,11 +3663,11 @@
     },
     {
       "category": {
-        "id": "photo-studio",
+        "id": "photo-button-badge",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
-        "mandarinDisplayName": "照相館",
-        "displayName": "Photo Studio"
+        "mandarinDisplayName": "照片徽章",
+        "displayName": "Photo Button Badge"
       },
       "variants": [
         {
@@ -3686,11 +3686,11 @@
     },
     {
       "category": {
-        "id": "day-of-dead",
+        "id": "calavera",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "亡靈節",
-        "displayName": "Day of the Dead"
+        "displayName": "Calavera"
       },
       "variants": [
         {
@@ -3791,7 +3791,7 @@
     },
     {
       "category": {
-        "id": "golden-airplane",
+        "id": "golden-toy-airplane",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "金色飛機玩具",
@@ -3817,7 +3817,7 @@
         "id": "2025-ornament",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
-        "mandarinDisplayName": "2025年裝飾品",
+        "mandarinDisplayName": "2025 裝飾品",
         "displayName": "2025 Ornament"
       },
       "variants": [
@@ -3833,7 +3833,7 @@
             "winged": "https://pikmin.wiki.gallery/images/thumb/4/44/Decor_Winged_2025_Ornament.png/120px-Decor_Winged_2025_Ornament.png",
             "ice": "https://pikmin.wiki.gallery/images/thumb/8/85/Decor_Ice_2025_Ornament.png/150px-Decor_Ice_2025_Ornament.png"
           },
-          "mandarinDisplayName": "2025年裝飾品",
+          "mandarinDisplayName": "2025 裝飾品",
           "displayName": "2025 Ornament"
         }
       ],
@@ -3850,11 +3850,11 @@
     },
     {
       "category": {
-        "id": "baby",
+        "id": "pacifier",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
-        "mandarinDisplayName": "嬰兒用品店",
-        "displayName": "Baby Store"
+        "mandarinDisplayName": "奶嘴",
+        "displayName": "Pacifier"
       },
       "variants": [
         {
@@ -3910,10 +3910,10 @@
     },
     {
       "category": {
-        "id": "2026 Chocolate",
+        "id": "2026-chocolate",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
-        "mandarinDisplayName": "2026巧克力",
+        "mandarinDisplayName": "202 巧克力",
         "displayName": "2026 Chocolate"
       },
       "variants": [
@@ -3947,11 +3947,11 @@
     },
     {
       "category": {
-        "id": "彩色粉末-世界節慶",
+        "id": "color-powder",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "彩色粉末-世界節慶",
-        "displayName": "Colored Powder - World Celebration"
+        "displayName": "Colored Powder - Festivals of the World"
       },
       "variants": [
         {
@@ -3968,7 +3968,7 @@
             "ice": "https://pikmin.wiki.gallery/images/thumb/3/30/Decor_Ice_Color_Powder.png/185px-Decor_Ice_Color_Powder.png"
           },
           "mandarinDisplayName": "彩色粉末-世界節慶",
-          "displayName": "Colored Powder - World Celebration"
+          "displayName": "Colored Powder - Festivals of the World"
         }
       ],
       "availablePikminColors": [
@@ -3984,7 +3984,7 @@
     },
     {
       "category": {
-        "id": "荷蘭小木鞋",
+        "id": "klompen-keychain",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "荷蘭小木鞋",
@@ -4021,11 +4021,11 @@
     },
     {
       "category": {
-        "id": "任天堂遊戲卡匣",
+        "id": "game-pak",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "任天堂遊戲卡匣",
-        "displayName": "Game Pak"
+        "displayName": "Game Pak - Games of the world"
       },
       "variants": [
         {
@@ -4058,7 +4058,7 @@
     },
     {
       "category": {
-        "id": "花冠",
+        "id": "flower-crown",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "花冠",
