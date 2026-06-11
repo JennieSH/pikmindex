@@ -25,3 +25,15 @@ export type DecorData = {
   source: string;
   definitions: Definition[];
 };
+
+export type PikminCollectionKey = string; // format: "{categoryId}__{variantId}__{color}"
+
+export type PikminStatus = {
+  collected: boolean;
+  isElite: boolean;
+};
+
+export type CollectionState = {
+  version: number;
+  data: Record<PikminCollectionKey, PikminStatus>;
+};

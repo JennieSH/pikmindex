@@ -1,10 +1,15 @@
-import { useState, useEffect, useMemo } from "react";
-import type { DecorData, Definition } from "@/types";
-import { CategorySection } from "@/components/Pikmin/CategorySection";
-import { CategoryNav } from "@/components/FloatingButton/CategoryNav";
-import { ScrollToTop } from "@/components/FloatingButton/ScrollToTop";
 import "./App.css";
 
+import { CategoryNav } from "@/components/FloatingButton/CategoryNav";
+import { ScrollToTop } from "@/components/FloatingButton/ScrollToTop";
+import { CategorySection } from "@/components/Pikmin/CategorySection";
+import {
+  initCollectionFromDefinitions,
+  saveCollection,
+} from "@/utils/collection";
+import { useEffect, useMemo, useState } from "react";
+
+import type { DecorData, Definition } from "@/types";
 function filterDefinitions(
   definitions: Definition[],
   query: string,
@@ -36,7 +41,11 @@ function App() {
   useEffect(() => {
     fetch("/data/decor.json")
       .then((r) => r.json())
-      .then(setData);
+      .then((json: DecorData) => {
+        setData(json);
+        const state = initCollectionFromDefinitions(json.definitions);
+        saveCollection(state);
+      });
   }, []);
 
   const filtered = useMemo(
