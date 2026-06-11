@@ -56,7 +56,7 @@ export function CategoryNav({ definitions, collection }: Props) {
         <button
           onClick={() => setOpen((v) => !v)}
           className="w-10 h-10 bg-green-700 text-white rounded-full shadow-md flex items-center justify-center hover:bg-green-500 transition-colors"
-          aria-label="分類導覽"
+          aria-label="類型導覽"
         >
           <Icon icon="mdi:view-grid" className="w-5 h-5" />
         </button>

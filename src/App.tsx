@@ -119,6 +119,25 @@ function App() {
     });
   }
 
+  const totalProgress = useMemo(() => {
+    if (!data) return { total: 0, collected: 0, elite: 0 };
+    let total = 0,
+      collected = 0,
+      elite = 0;
+    for (const def of data.definitions) {
+      for (const variant of def.variants) {
+        for (const color of def.availablePikminColors) {
+          if (!(color in variant.imageUrls)) continue;
+          total++;
+          const s = getStatus(collection, def.category.id, variant.id, color);
+          if (s.collected) collected++;
+          if (s.isElite) elite++;
+        }
+      }
+    }
+    return { total, collected, elite };
+  }, [data, collection]);
+
   const filtered = useMemo(
     () =>
       data ? filterDefinitions(data.definitions, query, selectedColors) : [],
@@ -127,11 +146,25 @@ function App() {
 
   return (
     <div className="min-h-screen bg-cream-50 text-text-primary">
-      <header className="bg-green-700 px-6 py-5">
-        <h1 className="text-xl font-semibold text-green-50 tracking-wide">
-          Pikmin Decor Index
-        </h1>
-        <p className="text-green-400 text-sm mt-0.5">裝飾皮克敏圖鑑</p>
+      <header className="bg-green-700 px-6 py-5 flex items-center justify-between gap-4">
+        <div>
+          <h1 className="text-xl font-semibold text-green-50 tracking-wide">
+            Pikmin Decor Dex
+          </h1>
+          <p className="text-green-400 text-sm mt-0.5">飾品皮克敏收藏</p>
+        </div>
+        {data && (
+          <div className="text-right shrink-0">
+            <p className="text-green-50 text-sm font-medium tabular-nums">
+              {totalProgress.collected} / {totalProgress.total}
+            </p>
+            {totalProgress.elite > 0 && (
+              <p className="text-yellow-300 text-xs tabular-nums mt-0.5">
+                ★ {totalProgress.elite}
+              </p>
+            )}
+          </div>
+        )}
       </header>
 
       <div className="sticky top-0 z-10 bg-cream-50/90 backdrop-blur border-b border-green-200 px-6 py-3 space-y-2">
@@ -151,7 +184,7 @@ function App() {
           </svg>
           <input
             type="text"
-            placeholder="搜尋地點或裝飾…"
+            placeholder="搜尋地點或飾品…"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             className="w-full pl-10 pr-4 py-2 rounded-lg border border-green-200 bg-white text-text-primary placeholder:text-text-muted text-sm focus:outline-none focus:border-green-500 transition-colors"
@@ -188,7 +221,7 @@ function App() {
         )}
         {data && filtered.length === 0 && (
           <p className="text-text-muted text-center py-20 text-sm">
-            找不到「{query}」相關的裝飾
+            找不到「{query}」相關的飾品
           </p>
         )}
         {filtered.map((def) => (
