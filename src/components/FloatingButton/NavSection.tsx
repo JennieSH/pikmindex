@@ -43,6 +43,7 @@ export function NavSection({
         {definitions.map((definition) => {
           const { category } = definition;
           const complete = isFullyCollected(definition, collection);
+
           return (
             <button
               key={category.id}
@@ -54,9 +55,11 @@ export function NavSection({
               }`}
             >
               <div className="relative">
-                <Icon
-                  icon={category.icon || "mdi:tag-outline"}
-                  className="w-6 h-6"
+                <img
+                  src={category.icon}
+                  alt={category.displayName}
+                  className="w-6 h-6 object-contain"
+                  style={{ opacity: 0.6 }}
                 />
                 {complete && (
                   <span className="absolute -bottom-0.5 -right-0.5 w-3 h-3 bg-green-500 rounded-full flex items-center justify-center">

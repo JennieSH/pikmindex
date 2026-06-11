@@ -6,7 +6,7 @@
       "category": {
         "id": "restaurant",
         "type": "regular",
-        "icon": "noto:man-cook",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/1/13/Restaurant_icon.png/32px-Restaurant_icon.png",
         "mandarinDisplayName": "餐廳",
         "displayName": "Restaurant"
       },
@@ -59,7 +59,7 @@
       "category": {
         "id": "cafe",
         "type": "regular",
-        "icon": "noto:hot-beverage",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/5/59/Caf%C3%A9_icon.png/32px-Caf%C3%A9_icon.png",
         "mandarinDisplayName": "咖啡廳",
         "displayName": "Café"
       },
@@ -109,7 +109,7 @@
       "category": {
         "id": "sweetshop",
         "type": "regular",
-        "icon": "noto:doughnut",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/3/37/Sweetshop_icon.png/32px-Sweetshop_icon.png",
         "mandarinDisplayName": "甜點店",
         "displayName": "Sweetshop"
       },
@@ -159,7 +159,7 @@
       "category": {
         "id": "movie-theater",
         "type": "regular",
-        "icon": "noto:popcorn",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/9/9d/Movie_Theater_icon.png/32px-Movie_Theater_icon.png",
         "mandarinDisplayName": "電影院",
         "displayName": "Movie Theater"
       },
@@ -194,7 +194,7 @@
       "category": {
         "id": "pharmacy",
         "type": "regular",
-        "icon": "noto:toothbrush",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/7/79/Pharmacy_icon.png/32px-Pharmacy_icon.png",
         "mandarinDisplayName": "藥局",
         "displayName": "Pharmacy"
       },
@@ -229,7 +229,7 @@
       "category": {
         "id": "zoo",
         "type": "regular",
-        "icon": "noto:blossom",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/5/5e/Zoo_icon.png/32px-Zoo_icon.png",
         "mandarinDisplayName": "動物園",
         "displayName": "Zoo"
       },
@@ -264,7 +264,7 @@
       "category": {
         "id": "forest",
         "type": "regular",
-        "icon": "noto:deciduous-tree",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/2/20/Forest_icon.png/32px-Forest_icon.png",
         "mandarinDisplayName": "森林",
         "displayName": "Forest"
       },
@@ -317,7 +317,7 @@
       "category": {
         "id": "waterside",
         "type": "regular",
-        "icon": "noto:fishing-pole",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/3/3e/Waterside_icon.png/32px-Waterside_icon.png",
         "mandarinDisplayName": "水邊",
         "displayName": "Waterside"
       },
@@ -367,7 +367,7 @@
       "category": {
         "id": "post-office",
         "type": "regular",
-        "icon": "noto:postbox",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/7/7e/Post_Office_icon.png/32px-Post_Office_icon.png",
         "mandarinDisplayName": "郵局",
         "displayName": "Post Office"
       },
@@ -402,7 +402,7 @@
       "category": {
         "id": "art-gallery",
         "type": "regular",
-        "icon": "noto:framed-picture",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/d/de/Art_Gallery_icon.png/32px-Art_Gallery_icon.png",
         "mandarinDisplayName": "美術館",
         "displayName": "Art Gallery"
       },
@@ -437,7 +437,7 @@
       "category": {
         "id": "airport",
         "type": "regular",
-        "icon": "noto:airplane",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/8/81/Airport_icon.png/32px-Airport_icon.png",
         "mandarinDisplayName": "機場",
         "displayName": "Airport"
       },
@@ -472,7 +472,7 @@
       "category": {
         "id": "station",
         "type": "regular",
-        "icon": "noto:locomotive",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/9/9a/Station_icon.png/32px-Station_icon.png",
         "mandarinDisplayName": "車站",
         "displayName": "Station"
       },
@@ -531,7 +531,7 @@
       "category": {
         "id": "beach",
         "type": "regular",
-        "icon": "noto:spiral-shell",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/5/55/Beach_icon.png/32px-Beach_icon.png",
         "mandarinDisplayName": "海邊",
         "displayName": "Beach"
       },
@@ -566,7 +566,7 @@
       "category": {
         "id": "burger-place",
         "type": "regular",
-        "icon": "noto:hamburger",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/8/83/Burger_Place_icon.png/32px-Burger_Place_icon.png",
         "mandarinDisplayName": "漢堡店",
         "displayName": "Burger Place"
       },
@@ -601,7 +601,7 @@
       "category": {
         "id": "corner-store",
         "type": "regular",
-        "icon": "noto:beverage-box",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/1/15/Mini-mart_icon.png/32px-Mini-mart_icon.png",
         "mandarinDisplayName": "便利商店",
         "displayName": "Corner Store"
       },
@@ -651,7 +651,7 @@
       "category": {
         "id": "supermarket",
         "type": "regular",
-        "icon": "noto:banana",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/6/61/Supermarket_icon.png/32px-Supermarket_icon.png",
         "mandarinDisplayName": "超市",
         "displayName": "Supermarket"
       },
@@ -716,7 +716,7 @@
       "category": {
         "id": "bakery",
         "type": "regular",
-        "icon": "noto:baguette-bread",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/a/ac/Bakery_icon.png/32px-Bakery_icon.png",
         "mandarinDisplayName": "麵包店",
         "displayName": "Bakery"
       },
@@ -766,7 +766,7 @@
       "category": {
         "id": "hair-salon",
         "type": "regular",
-        "icon": "noto:scissors",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/b/b7/Hair_Salon_icon.png/32px-Hair_Salon_icon.png",
         "mandarinDisplayName": "美髮院",
         "displayName": "Hair Salon"
       },
@@ -816,7 +816,7 @@
       "category": {
         "id": "clothes-store",
         "type": "regular",
-        "icon": "noto:ribbon",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/2/2e/Clothes_Store_icon.png/32px-Clothes_Store_icon.png",
         "mandarinDisplayName": "服飾店",
         "displayName": "Clothes Store"
       },
@@ -851,7 +851,7 @@
       "category": {
         "id": "park",
         "type": "regular",
-        "icon": "noto:four-leaf-clover",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/0d/Park_icon.png/32px-Park_icon.png",
         "mandarinDisplayName": "公園",
         "displayName": "Park"
       },
@@ -936,7 +936,7 @@
       "category": {
         "id": "library-and-bookstore",
         "type": "regular",
-        "icon": "noto:books",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/1/1f/Library_icon.png/32px-Library_icon.png",
         "mandarinDisplayName": "圖書館／書店",
         "displayName": "Library & Bookstore"
       },
@@ -971,7 +971,7 @@
       "category": {
         "id": "roadside",
         "type": "regular",
-        "icon": "noto:coin",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/2/25/Roadside_icon.png/32px-Roadside_icon.png",
         "mandarinDisplayName": "路邊",
         "displayName": "Roadside"
       },
@@ -1072,7 +1072,7 @@
       "category": {
         "id": "sushi",
         "type": "regular",
-        "icon": "noto:sushi",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/7/77/Sushi_Restaurant_icon.png/32px-Sushi_Restaurant_icon.png",
         "mandarinDisplayName": "壽司店",
         "displayName": "Sushi Restaurant"
       },
@@ -1107,7 +1107,7 @@
       "category": {
         "id": "mountain",
         "type": "regular",
-        "icon": "noto:snow-capped-mountain",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/1/19/Mountain_icon.png/32px-Mountain_icon.png",
         "mandarinDisplayName": "山丘",
         "displayName": "Mountain"
       },
@@ -1142,7 +1142,7 @@
       "category": {
         "id": "stadium",
         "type": "regular",
-        "icon": "noto:soccer-ball",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/c/cc/Stadium_icon.png/32px-Stadium_icon.png",
         "mandarinDisplayName": "體育館",
         "displayName": "Stadium"
       },
@@ -1177,7 +1177,7 @@
       "category": {
         "id": "weather-rain",
         "type": "regular",
-        "icon": "noto:umbrella",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/7/7f/Rainy_Day_icon.png/32px-Rainy_Day_icon.png",
         "mandarinDisplayName": "雨天",
         "displayName": "Rainy Weather"
       },
@@ -1218,7 +1218,7 @@
       "category": {
         "id": "weather-snow",
         "type": "regular",
-        "icon": "noto:snowflake",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/c/ca/Snowy_Day_icon.png/32px-Snowy_Day_icon.png",
         "mandarinDisplayName": "下雪",
         "displayName": "Snowy Weather"
       },
@@ -1245,7 +1245,7 @@
       "category": {
         "id": "theme-park",
         "type": "regular",
-        "icon": "noto:ferris-wheel",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/9/90/ThemePark_icon.png/32px-ThemePark_icon.png",
         "mandarinDisplayName": "主題樂園",
         "displayName": "Theme Park"
       },
@@ -1283,7 +1283,7 @@
       "category": {
         "id": "bus-stop",
         "type": "regular",
-        "icon": "noto:bus",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/8/8e/Bus_Stop_icon.png/32px-Bus_Stop_icon.png",
         "mandarinDisplayName": "公車站",
         "displayName": "Bus Stop"
       },
@@ -1318,7 +1318,7 @@
       "category": {
         "id": "italian",
         "type": "regular",
-        "icon": "noto:pizza",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/d/d5/Italian_Restaurant_icon.png/32px-Italian_Restaurant_icon.png",
         "mandarinDisplayName": "義式餐廳",
         "displayName": "Italian Restaurant"
       },
@@ -1368,7 +1368,7 @@
       "category": {
         "id": "ramen-restaurant",
         "type": "regular",
-        "icon": "noto:steaming-bowl",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/3/3d/Ramen_Restaurant_icon.png/32px-Ramen_Restaurant_icon.png",
         "mandarinDisplayName": "拉麵店",
         "displayName": "Ramen Restaurant"
       },
@@ -1403,7 +1403,7 @@
       "category": {
         "id": "bridge",
         "type": "regular",
-        "icon": "noto:bridge-at-night",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/4/4e/Bridge_icon.png/32px-Bridge_icon.png",
         "mandarinDisplayName": "橋樑",
         "displayName": "Bridge"
       },
@@ -1438,7 +1438,7 @@
       "category": {
         "id": "hotel",
         "type": "regular",
-        "icon": "noto:key",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/2/2d/Hotel_icon.png/32px-Hotel_icon.png",
         "mandarinDisplayName": "飯店",
         "displayName": "Hotel"
       },
@@ -1473,7 +1473,7 @@
       "category": {
         "id": "makeup-store",
         "type": "regular",
-        "icon": "noto:lipstick",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/5/50/Makeup_icon.png/32px-Makeup_icon.png",
         "mandarinDisplayName": "化妝品商店",
         "displayName": "Makeup Store"
       },
@@ -1508,7 +1508,7 @@
       "category": {
         "id": "shrines-and-temples",
         "type": "regular",
-        "icon": "noto:shinto-shrine",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/3/3d/Shrine_icon.png/32px-Shrine_icon.png",
         "mandarinDisplayName": "神社",
         "displayName": "Shrines and Temples"
       },
@@ -1603,7 +1603,7 @@
       "category": {
         "id": "electronics",
         "type": "regular",
-        "icon": "noto:battery",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/6/67/Appliances_Store_icon.png/18px-Appliances_Store_icon.png",
         "mandarinDisplayName": "電器行",
         "displayName": "Appliances Store"
       },
@@ -1689,7 +1689,7 @@
       "category": {
         "id": "curry",
         "type": "regular",
-        "icon": "noto:curry-rice",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/d/d3/Curry_Restaurant_icon.png/32px-Curry_Restaurant_icon.png",
         "mandarinDisplayName": "咖哩餐廳",
         "displayName": "Curry Restaurant"
       },
@@ -1724,7 +1724,7 @@
       "category": {
         "id": "diy-store",
         "type": "regular",
-        "icon": "noto:hammer",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/a/ac/DIY_Store_icon.png/32px-DIY_Store_icon.png",
         "mandarinDisplayName": "五金行",
         "displayName": "DIY Store"
       },
@@ -1759,7 +1759,7 @@
       "category": {
         "id": "university-and-college",
         "type": "regular",
-        "icon": "noto:graduation-cap",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/6/64/University_icon.png/32px-University_icon.png",
         "mandarinDisplayName": "大學&學院",
         "displayName": "University & College"
       },
@@ -1786,7 +1786,7 @@
       "category": {
         "id": "mexican-restaurant",
         "type": "regular",
-        "icon": "noto:taco",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/8/80/Mexican_Restaurant_icon.png/32px-Mexican_Restaurant_icon.png",
         "mandarinDisplayName": "墨西哥餐廳",
         "displayName": "Mexican Restaurant"
       },
@@ -1821,7 +1821,7 @@
       "category": {
         "id": "laundromats-and-dry-cleaners",
         "type": "regular",
-        "icon": "noto:t-shirt",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/3/35/Laundry_icon.png/32px-Laundry_icon.png",
         "mandarinDisplayName": "自主洗衣店&乾洗店",
         "displayName": "Laundromats & Dry Cleaners"
       },
@@ -1856,7 +1856,7 @@
       "category": {
         "id": "korean",
         "type": "regular",
-        "icon": "noto:pot-of-food",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/6/60/Korean_Restaurant_icon.png/32px-Korean_Restaurant_icon.png",
         "mandarinDisplayName": "韓式餐廳",
         "displayName": "Korean Restaurant"
       },
@@ -1893,7 +1893,7 @@
       "category": {
         "id": "mario",
         "type": "special",
-        "icon": "noto:mushroom",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "瑪利歐",
         "displayName": "Mario"
       },
@@ -1922,7 +1922,7 @@
       "category": {
         "id": "lunar-new-year",
         "type": "special",
-        "icon": "noto:tangerine",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "農曆新年",
         "displayName": "Lunar New Year"
       },
@@ -1972,7 +1972,7 @@
       "category": {
         "id": "chess",
         "type": "special",
-        "icon": "noto:chess-pawn",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "西洋棋",
         "displayName": "Chess"
       },
@@ -2022,7 +2022,7 @@
       "category": {
         "id": "fingerboard",
         "type": "special",
-        "icon": "noto:skateboard",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "手指滑板",
         "displayName": "Fingerboard"
       },
@@ -2057,7 +2057,7 @@
       "category": {
         "id": "hanafuda",
         "type": "special",
-        "icon": "noto:flower-playing-cards",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "花札",
         "displayName": "Hanafuda"
       },
@@ -2189,7 +2189,7 @@
       "category": {
         "id": "jack-o-lantern",
         "type": "special",
-        "icon": "noto:red-paper-lantern",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "南瓜燈",
         "displayName": "Jack-o'-Lantern"
       },
@@ -2223,7 +2223,7 @@
       "category": {
         "id": "halloween-treat",
         "type": "special",
-        "icon": "noto:jack-o-lantern",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "萬聖節糖果",
         "displayName": "Halloween Treat"
       },
@@ -2257,7 +2257,7 @@
       "category": {
         "id": "halloween-light",
         "type": "special",
-        "icon": "noto:jack-o-lantern",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "萬聖節燈籠",
         "displayName": "Halloween Light"
       },
@@ -2291,7 +2291,7 @@
       "category": {
         "id": "first-anniversary-snack",
         "type": "special",
-        "icon": "noto:birthday-cake",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "一週年紀念零食",
         "displayName": "First Anniversary Snack"
       },
@@ -2325,7 +2325,7 @@
       "category": {
         "id": "koppaite",
         "type": "special",
-        "icon": "noto:rocket",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "Koppaite 太空衣",
         "displayName": "Koppaite Space Suit"
       },
@@ -2352,7 +2352,7 @@
       "category": {
         "id": "mitten",
         "type": "special",
-        "icon": "noto:gloves",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "連指手套",
         "displayName": "Mitten"
       },
@@ -2386,7 +2386,7 @@
       "category": {
         "id": "2023-glasses",
         "type": "special",
-        "icon": "noto:glasses",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "2023年眼鏡",
         "displayName": "2023 Glasses"
       },
@@ -2420,7 +2420,7 @@
       "category": {
         "id": "2024-glasses",
         "type": "special",
-        "icon": "noto:glasses",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "2024年眼鏡",
         "displayName": "2024 Glasses"
       },
@@ -2454,7 +2454,7 @@
       "category": {
         "id": "valentine-sticker",
         "type": "special",
-        "icon": "noto:heart-with-arrow",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "情人節貼紙",
         "displayName": "Valentine's Day Sticker"
       },
@@ -2488,7 +2488,7 @@
       "category": {
         "id": "reverse-valentine-sticker",
         "type": "special",
-        "icon": "noto:revolving-hearts",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "反向情人節貼紙",
         "displayName": "Reverse Valentine's Day Sticker"
       },
@@ -2522,7 +2522,7 @@
       "category": {
         "id": "Present-Sticker (Gold)",
         "type": "special",
-        "icon": "noto:wrapped-gift",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "禮物貼紙(金色)",
         "displayName": "Present Sticker (Gold)"
       },
@@ -2554,7 +2554,7 @@
       "category": {
         "id": "easter-egg",
         "type": "special",
-        "icon": "noto:egg",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "復活節彩蛋",
         "displayName": "Easter Egg"
       },
@@ -2588,7 +2588,7 @@
       "category": {
         "id": "bunny-egg",
         "type": "special",
-        "icon": "noto:rabbit-face",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "兔子蛋",
         "displayName": "Bunny Egg"
       },
@@ -2622,7 +2622,7 @@
       "category": {
         "id": "sneaker-keychain",
         "type": "special",
-        "icon": "noto:running-shoe",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "運動鞋鑰匙圈",
         "displayName": "Sneaker Keychain"
       },
@@ -2656,7 +2656,7 @@
       "category": {
         "id": "pikmin4",
         "type": "special",
-        "icon": "noto:video-game",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "Pikmin 4",
         "displayName": "Pikmin 4"
       },
@@ -2708,7 +2708,7 @@
       "category": {
         "id": "mahjong",
         "type": "special",
-        "icon": "noto:mahjong-red-dragon",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "麻將",
         "displayName": "Mahjong"
       },
@@ -2795,7 +2795,7 @@
       "category": {
         "id": "ice-cream",
         "type": "special",
-        "icon": "noto:ice-cream",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "冰淇淋",
         "displayName": "Ice Cream: Classic"
       },
@@ -2847,7 +2847,7 @@
       "category": {
         "id": "puzzle",
         "type": "special",
-        "icon": "noto:sun",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "拼圖(2021、2022、2023、2024)",
         "displayName": "Puzzle"
       },
@@ -2927,7 +2927,7 @@
       "category": {
         "id": "spring",
         "type": "special",
-        "icon": "noto:cherry-blossom",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "春季貼紙",
         "displayName": "Spring Sticker"
       },
@@ -2962,7 +2962,7 @@
       "category": {
         "id": "summer",
         "type": "special",
-        "icon": "noto:sun",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "夏季貼紙",
         "displayName": "Summer Sticker"
       },
@@ -2997,7 +2997,7 @@
       "category": {
         "id": "fall",
         "type": "special",
-        "icon": "noto:fallen-leaf",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "秋季貼紙",
         "displayName": "Fall Sticker"
       },
@@ -3032,7 +3032,7 @@
       "category": {
         "id": "winter",
         "type": "special",
-        "icon": "noto:snowflake",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "冬季貼紙",
         "displayName": "Winter Sticker"
       },
@@ -3067,7 +3067,7 @@
       "category": {
         "id": "playing-card",
         "type": "special",
-        "icon": "noto:spade-suit",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "撲克牌",
         "displayName": "Playing Card"
       },
@@ -3154,7 +3154,7 @@
       "category": {
         "id": "cheese",
         "type": "special",
-        "icon": "noto:cheese-wedge",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "起司店",
         "displayName": "Cheese Shop"
       },
@@ -3189,7 +3189,7 @@
       "category": {
         "id": "aquarium",
         "type": "special",
-        "icon": "noto:tropical-fish",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "水族館",
         "displayName": "Aquarium"
       },
@@ -3224,7 +3224,7 @@
       "category": {
         "id": "art-studio",
         "type": "special",
-        "icon": "noto:artist-palette",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "藝術工作室",
         "displayName": "Art Studio"
       },
@@ -3259,7 +3259,7 @@
       "category": {
         "id": "rosette",
         "type": "special",
-        "icon": "noto:rosette",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "緞帶花飾",
         "displayName": "Rosette"
       },
@@ -3284,7 +3284,7 @@
       "category": {
         "id": "3rd-anniversary-cupcake",
         "type": "special",
-        "icon": "noto:cupcake",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "三週年紀念紙杯蛋糕",
         "displayName": "3rd Anniversary Cupcake"
       },
@@ -3318,7 +3318,7 @@
       "category": {
         "id": "ball-ornament",
         "type": "special",
-        "icon": "noto:christmas-tree",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "裝飾球",
         "displayName": "Ball Ornament"
       },
@@ -3352,7 +3352,7 @@
       "category": {
         "id": "party-popper",
         "type": "special",
-        "icon": "noto:party-popper",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "派對禮炮 2025",
         "displayName": "Party Popper 2025"
       },
@@ -3386,7 +3386,7 @@
       "category": {
         "id": "chocolate",
         "type": "special",
-        "icon": "noto:chocolate-bar",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "巧克力",
         "displayName": "Chocolate"
       },
@@ -3420,7 +3420,7 @@
       "category": {
         "id": "rio-carnival",
         "type": "special",
-        "icon": "noto:confetti-ball",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "里約嘉年華",
         "displayName": "Rio Carnival"
       },
@@ -3455,7 +3455,7 @@
       "category": {
         "id": "afternoon-tea",
         "type": "special",
-        "icon": "noto:teapot",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "下午茶店",
         "displayName": "Afternoon Tea"
       },
@@ -3490,7 +3490,7 @@
       "category": {
         "id": "nintendo-consoles",
         "type": "special",
-        "icon": "noto:video-game",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "任天堂主機",
         "displayName": "Nintendo Consoles '80-'95"
       },
@@ -3525,7 +3525,7 @@
       "category": {
         "id": "music-venue",
         "type": "special",
-        "icon": "noto:musical-note",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "小型樂器",
         "displayName": "Tiny Instrument"
       },
@@ -3560,7 +3560,7 @@
       "category": {
         "id": "surf-shop",
         "type": "special",
-        "icon": "noto:person-surfing",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "衝浪店",
         "displayName": "Surf Shop"
       },
@@ -3595,7 +3595,7 @@
       "category": {
         "id": "shaved-ice",
         "type": "special",
-        "icon": "noto:shaved-ice",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "刨冰店",
         "displayName": "Shaved Ice Shop"
       },
@@ -3630,7 +3630,7 @@
       "category": {
         "id": "mooncake",
         "type": "special",
-        "icon": "noto:moon-cake",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "月餅店",
         "displayName": "Mooncake Shop"
       },
@@ -3665,7 +3665,7 @@
       "category": {
         "id": "photo-studio",
         "type": "special",
-        "icon": "noto:camera-with-flash",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "照相館",
         "displayName": "Photo Studio"
       },
@@ -3688,7 +3688,7 @@
       "category": {
         "id": "day-of-dead",
         "type": "special",
-        "icon": "noto:skull",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "亡靈節",
         "displayName": "Day of the Dead"
       },
@@ -3723,7 +3723,7 @@
       "category": {
         "id": "4th-anniversary-flower-box",
         "type": "special",
-        "icon": "noto:bouquet",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "四週年紀念花盒",
         "displayName": "4th Anniversary Flower Box"
       },
@@ -3759,7 +3759,7 @@
       "category": {
         "id": "4th-anniversary-snack",
         "type": "special",
-        "icon": "noto:birthday-cake",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "四週年紀念零食",
         "displayName": "4th Anniversary Snack"
       },
@@ -3788,12 +3788,12 @@
         "rock",
         "winged"
       ]
-    }, 
+    },
     {
       "category": {
         "id": "golden-airplane",
         "type": "special",
-        "icon": "noto:airplane",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "金色飛機玩具",
         "displayName": "Golden Toy Airplane"
       },
@@ -3816,7 +3816,7 @@
       "category": {
         "id": "2025-ornament",
         "type": "special",
-        "icon": "noto:wrapped-gift",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "2025年裝飾品",
         "displayName": "2025 Ornament"
       },
@@ -3852,7 +3852,7 @@
       "category": {
         "id": "baby",
         "type": "special",
-        "icon": "noto:baby-bottle",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "嬰兒用品店",
         "displayName": "Baby Store"
       },
@@ -3875,7 +3875,7 @@
       "category": {
         "id": "osechi",
         "type": "special",
-        "icon": "noto:bento-box",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "日式年菜",
         "displayName": "Osechi"
       },
@@ -3912,7 +3912,7 @@
       "category": {
         "id": "2026 Chocolate",
         "type": "special",
-        "icon": "noto:chocolate-bar",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "2026巧克力",
         "displayName": "2026 Chocolate"
       },
@@ -3949,23 +3949,23 @@
       "category": {
         "id": "彩色粉末-世界節慶",
         "type": "special",
-        "icon": "noto-v1:paintbrush",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "彩色粉末-世界節慶",
         "displayName": "Colored Powder - World Celebration"
       },
       "variants": [
         {
           "id": "colored-powder",
-          "imageUrl": "/decor_localimg/powder-red.png",
+          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/0/09/Decor_Red_Color_Powder.png/200px-Decor_Red_Color_Powder.png",
           "imageUrls": {
-            "red": "/decor_localimg/powder-red.png",
-            "yellow": "/decor_localimg/powder-yellow.png",
-            "blue": "/decor_localimg/powder-blue.png",
-            "white": "/decor_localimg/powder-white.png",
-            "purple": "/decor_localimg/powder-purple.png",
-            "rock": "/decor_localimg/powder-rock.png",
-            "winged": "/decor_localimg/powder-pink.png",
-            "ice": "/decor_localimg/powder-ice.png"
+            "red": "https://pikmin.wiki.gallery/images/thumb/0/09/Decor_Red_Color_Powder.png/200px-Decor_Red_Color_Powder.png",
+            "yellow": "https://pikmin.wiki.gallery/images/thumb/3/36/Decor_Yellow_Color_Powder.png/200px-Decor_Yellow_Color_Powder.png",
+            "blue": "https://pikmin.wiki.gallery/images/thumb/a/a0/Decor_Blue_Color_Powder.png/200px-Decor_Blue_Color_Powder.png",
+            "white": "https://pikmin.wiki.gallery/images/thumb/e/e4/Decor_White_Color_Powder.png/200px-Decor_White_Color_Powder.png",
+            "purple": "https://pikmin.wiki.gallery/images/thumb/3/39/Decor_Purple_Color_Powder.png/154px-Decor_Purple_Color_Powder.png",
+            "rock": "https://pikmin.wiki.gallery/images/thumb/6/62/Decor_Rock_Color_Powder.png/200px-Decor_Rock_Color_Powder.png",
+            "winged": "https://pikmin.wiki.gallery/images/1/17/Decor_Winged_Color_Powder.png",
+            "ice": "https://pikmin.wiki.gallery/images/thumb/3/30/Decor_Ice_Color_Powder.png/185px-Decor_Ice_Color_Powder.png"
           },
           "mandarinDisplayName": "彩色粉末-世界節慶",
           "displayName": "Colored Powder - World Celebration"
@@ -3986,7 +3986,7 @@
       "category": {
         "id": "荷蘭小木鞋",
         "type": "special",
-        "icon": "noto:mans-shoe",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "荷蘭小木鞋",
         "displayName": "Klompen Keychain"
       },
@@ -4023,7 +4023,7 @@
       "category": {
         "id": "任天堂遊戲卡匣",
         "type": "special",
-        "icon": "noto:video-game",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "任天堂遊戲卡匣",
         "displayName": "Game Pak"
       },
@@ -4060,7 +4060,7 @@
       "category": {
         "id": "花冠",
         "type": "special",
-        "icon": "noto:wilted-flower",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
         "mandarinDisplayName": "花冠",
         "displayName": "Flower Crown"
       },

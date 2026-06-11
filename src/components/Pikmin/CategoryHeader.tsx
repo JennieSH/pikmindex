@@ -20,9 +20,11 @@ export function CategoryHeader({ category, progress, isOpen, onClick }: Props) {
       className="flex items-center gap-3 mb-4 pb-2 border-b border-green-200 cursor-pointer select-none"
       onClick={onClick}
     >
-      <Icon
-        icon={category.icon || "noto:parachute"}
-        className="w-8 h-8 shrink-0 text-text-secondary"
+      <img
+        src={category.icon}
+        alt={category.displayName}
+        className="w-8 h-8 shrink-0 object-contain"
+        style={{ opacity: 0.5 }}
       />
       <h2 className="text-base font-semibold text-text-primary">
         {category.mandarinDisplayName}
