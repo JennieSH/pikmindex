@@ -129,7 +129,7 @@ function App() {
         ))}
       </main>
       <ScrollToTop />
-      <CategoryNav definitions={data?.definitions ?? []} />
+      <CategoryNav definitions={data?.definitions ?? []} collection={collection} />
     </div>
   );
 }

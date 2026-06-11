@@ -1,15 +1,16 @@
 import { useState } from "react";
 import { Icon } from "@iconify/react";
-import type { Definition } from "@/types";
+import type { CollectionState, Definition } from "@/types";
 import { NavSection } from "@/components/FloatingButton/NavSection";
 
 type Tab = "regular" | "special";
 
 type Props = {
   definitions: Definition[];
+  collection: CollectionState;
 };
 
-export function CategoryNav({ definitions }: Props) {
+export function CategoryNav({ definitions, collection }: Props) {
   const [open, setOpen] = useState(false);
   const [activeTab, setActiveTab] = useState<Tab>("regular");
 
@@ -46,6 +47,7 @@ export function CategoryNav({ definitions }: Props) {
                 definitions={definitions.filter(
                   (d) => d.category.type === activeTab,
                 )}
+                collection={collection}
                 onSelect={scrollToCategory}
               />
             </div>

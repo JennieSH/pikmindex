@@ -1,13 +1,35 @@
 import { Icon } from "@iconify/react";
-import type { Definition } from "@/types";
+import type { CollectionState, Definition } from "@/types";
+import { getStatus } from "@/utils/collection";
+
+function isFullyCollected(
+  definition: Definition,
+  collection: CollectionState,
+): boolean {
+  const { category, variants, availablePikminColors } = definition;
+  return variants.every((variant) =>
+    availablePikminColors
+      .filter((color) => color in variant.imageUrls)
+      .every(
+        (color) =>
+          getStatus(collection, category.id, variant.id, color).collected,
+      ),
+  );
+}
 
 type Props = {
   label?: string;
   definitions: Definition[];
+  collection: CollectionState;
   onSelect: (id: string) => void;
 };
 
-export function NavSection({ label, definitions, onSelect }: Props) {
+export function NavSection({
+  label,
+  definitions,
+  collection,
+  onSelect,
+}: Props) {
   if (definitions.length === 0) return null;
 
   return (
@@ -18,21 +40,42 @@ export function NavSection({ label, definitions, onSelect }: Props) {
         </p>
       )}
       <div className="px-3 py-3 grid grid-cols-4 gap-1">
-        {definitions.map(({ category }) => (
-          <button
-            key={category.id}
-            onClick={() => onSelect(category.id)}
-            className="flex flex-col items-center gap-1 p-2 rounded-xl hover:bg-green-50 transition-colors"
-          >
-            <Icon
-              icon={category.icon || "mdi:tag-outline"}
-              className="w-6 h-6"
-            />
-            <span className="text-xs text-text-secondary text-center leading-tight line-clamp-2">
-              {category.mandarinDisplayName}
-            </span>
-          </button>
-        ))}
+        {definitions.map((definition) => {
+          const { category } = definition;
+          const complete = isFullyCollected(definition, collection);
+          return (
+            <button
+              key={category.id}
+              onClick={() => onSelect(category.id)}
+              className={`flex flex-col items-center gap-1 p-2 rounded-xl transition-colors ${
+                complete
+                  ? "bg-mist-300 hover:bg-green-100"
+                  : "hover:bg-green-100"
+              }`}
+            >
+              <div className="relative">
+                <Icon
+                  icon={category.icon || "mdi:tag-outline"}
+                  className="w-6 h-6"
+                />
+                {complete && (
+                  <span className="absolute -bottom-0.5 -right-0.5 w-3 h-3 bg-green-500 rounded-full flex items-center justify-center">
+                    <Icon icon="mdi:check" className="w-2 h-2 text-white" />
+                  </span>
+                )}
+              </div>
+              <span
+                className={`text-xs text-center leading-tight line-clamp-2 ${
+                  complete
+                    ? "text-green-700 font-medium"
+                    : "text-text-secondary"
+                }`}
+              >
+                {category.mandarinDisplayName}
+              </span>
+            </button>
+          );
+        })}
       </div>
     </div>
   );
