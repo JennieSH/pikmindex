@@ -1341,21 +1341,6 @@
       },
       "variants": [
         {
-          "id": "pasta",
-          "displayName": "Pasta",
-          "mandarinDisplayName": "義大利麵",
-          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/0/06/Decor_Red_Pasta.png/100px-Decor_Red_Pasta.png",
-          "imageUrls": {
-            "red": "https://pikmin.wiki.gallery/images/thumb/0/06/Decor_Red_Pasta.png/100px-Decor_Red_Pasta.png",
-            "yellow": "https://pikmin.wiki.gallery/images/thumb/d/d9/Decor_Yellow_Pasta.png/97px-Decor_Yellow_Pasta.png",
-            "blue": "https://pikmin.wiki.gallery/images/thumb/e/ed/Decor_Blue_Pasta.png/75px-Decor_Blue_Pasta.png",
-            "white": "https://pikmin.wiki.gallery/images/thumb/8/8d/Decor_White_Pasta.png/94px-Decor_White_Pasta.png",
-            "purple": "https://pikmin.wiki.gallery/images/thumb/b/b1/Decor_Purple_Pasta.png/66px-Decor_Purple_Pasta.png",
-            "rock": "https://pikmin.wiki.gallery/images/thumb/9/9f/Decor_Rock_Pasta.png/93px-Decor_Rock_Pasta.png",
-            "winged": "https://pikmin.wiki.gallery/images/thumb/0/04/Decor_Winged_Pasta.png/100px-Decor_Winged_Pasta.png"
-          }
-        },
-        {
           "id": "pizza",
           "displayName": "Pizza",
           "mandarinDisplayName": "披薩",
@@ -1368,6 +1353,21 @@
             "purple": "https://pikmin.wiki.gallery/images/thumb/6/60/Decor_Purple_Pizza.png/100px-Decor_Purple_Pizza.png",
             "rock": "https://pikmin.wiki.gallery/images/thumb/d/dd/Decor_Rock_Pizza.png/100px-Decor_Rock_Pizza.png",
             "winged": "https://pikmin.wiki.gallery/images/thumb/8/84/Decor_Winged_Pizza.png/87px-Decor_Winged_Pizza.png"
+          }
+        },
+        {
+          "id": "pasta",
+          "displayName": "Pasta",
+          "mandarinDisplayName": "義大利麵",
+          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/0/06/Decor_Red_Pasta.png/100px-Decor_Red_Pasta.png",
+          "imageUrls": {
+            "red": "https://pikmin.wiki.gallery/images/thumb/0/06/Decor_Red_Pasta.png/100px-Decor_Red_Pasta.png",
+            "yellow": "https://pikmin.wiki.gallery/images/thumb/d/d9/Decor_Yellow_Pasta.png/97px-Decor_Yellow_Pasta.png",
+            "blue": "https://pikmin.wiki.gallery/images/thumb/e/ed/Decor_Blue_Pasta.png/75px-Decor_Blue_Pasta.png",
+            "white": "https://pikmin.wiki.gallery/images/thumb/8/8d/Decor_White_Pasta.png/94px-Decor_White_Pasta.png",
+            "purple": "https://pikmin.wiki.gallery/images/thumb/b/b1/Decor_Purple_Pasta.png/66px-Decor_Purple_Pasta.png",
+            "rock": "https://pikmin.wiki.gallery/images/thumb/9/9f/Decor_Rock_Pasta.png/93px-Decor_Rock_Pasta.png",
+            "winged": "https://pikmin.wiki.gallery/images/thumb/0/04/Decor_Winged_Pasta.png/100px-Decor_Winged_Pasta.png"
           }
         }
       ],
@@ -3141,7 +3141,7 @@
         "id": "playing-card",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
-        "mandarinDisplayName": "撲克牌",
+        "mandarinDisplayName": "遊戲卡牌",
         "displayName": "Playing Card - Games of the world"
       },
       "variants": [
