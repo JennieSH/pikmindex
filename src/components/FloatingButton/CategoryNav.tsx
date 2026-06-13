@@ -49,6 +49,7 @@ export function CategoryNav({ definitions, collection }: Props) {
                 )}
                 collection={collection}
                 onSelect={scrollToCategory}
+                variant={activeTab === "special" ? "chips" : "icons"}
               />
             </div>
           </div>
