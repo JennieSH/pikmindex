@@ -213,6 +213,21 @@
           },
           "mandarinDisplayName": "牙刷",
           "displayName": "Toothbrush"
+        },
+        {
+          "id": "toothbrush-rare",
+          "displayName": "Toothbrush (Rare)",
+          "mandarinDisplayName": "牙刷 (稀有)",
+          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/3/32/Decor_Red_Toothbrush_%28Rare%29.png/100px-Decor_Red_Toothbrush_%28Rare%29.png",
+          "imageUrls": {
+            "red": "https://pikmin.wiki.gallery/images/thumb/3/32/Decor_Red_Toothbrush_%28Rare%29.png/100px-Decor_Red_Toothbrush_%28Rare%29.png",
+            "yellow": "https://pikmin.wiki.gallery/images/thumb/9/9b/Decor_Yellow_Toothbrush_%28Rare%29.png/100px-Decor_Yellow_Toothbrush_%28Rare%29.png",
+            "blue": "https://pikmin.wiki.gallery/images/thumb/9/96/Decor_Blue_Toothbrush_%28Rare%29.png/100px-Decor_Blue_Toothbrush_%28Rare%29.png",
+            "white": "https://pikmin.wiki.gallery/images/thumb/a/a4/Decor_White_Toothbrush_%28Rare%29.png/100px-Decor_White_Toothbrush_%28Rare%29.png",
+            "purple": "https://pikmin.wiki.gallery/images/thumb/a/af/Decor_Purple_Toothbrush_%28Rare%29.png/91px-Decor_Purple_Toothbrush_%28Rare%29.png",
+            "rock": "https://pikmin.wiki.gallery/images/thumb/2/21/Decor_Rock_Toothbrush_%28Rare%29.png/97px-Decor_Rock_Toothbrush_%28Rare%29.png",
+            "winged": "https://pikmin.wiki.gallery/images/thumb/7/77/Decor_Winged_Toothbrush_%28Rare%29.png/100px-Decor_Winged_Toothbrush_%28Rare%29.png"
+          }
         }
       ],
       "availablePikminColors": [
@@ -934,15 +949,17 @@
     },
     {
       "category": {
-        "id": "library-and-bookstore",
+        "id": "library-bookstore",
         "type": "regular",
-        "icon": "https://pikmin.wiki.gallery/images/thumb/1/1f/Library_icon.png/32px-Library_icon.png",
-        "mandarinDisplayName": "圖書館",
-        "displayName": "Library & Bookstore"
+        "icon": "https://pikmin.wiki.gallery/images/1/1f/Library_icon.png",
+        "displayName": "Library & Bookstore",
+        "mandarinDisplayName": "圖書館"
       },
       "variants": [
         {
           "id": "tiny-book",
+          "displayName": "Tiny Book",
+          "mandarinDisplayName": "迷你書",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/7/78/Decor_Red_Tiny_Book.png/100px-Decor_Red_Tiny_Book.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/7/78/Decor_Red_Tiny_Book.png/100px-Decor_Red_Tiny_Book.png",
@@ -952,9 +969,7 @@
             "purple": "https://pikmin.wiki.gallery/images/thumb/e/ed/Decor_Purple_Tiny_Book.png/93px-Decor_Purple_Tiny_Book.png",
             "rock": "https://pikmin.wiki.gallery/images/thumb/4/46/Decor_Rock_Tiny_Book.png/100px-Decor_Rock_Tiny_Book.png",
             "winged": "https://pikmin.wiki.gallery/images/thumb/d/d8/Decor_Winged_Tiny_Book.png/95px-Decor_Winged_Tiny_Book.png"
-          },
-          "mandarinDisplayName": "迷你書",
-          "displayName": "Tiny Book"
+          }
         }
       ],
       "availablePikminColors": [
@@ -1039,7 +1054,7 @@
           },
           "mandarinDisplayName": "金幣",
           "displayName": "Coin"
-        },     
+        },
         {
           "id": "coin-rare",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/d/d8/Decor_Red_Coin_%28Rare%29.png/94px-Decor_Red_Coin_%28Rare%29.png",
@@ -1068,17 +1083,19 @@
         "ice"
       ]
     },
-    {
+        {
       "category": {
-        "id": "sushi",
+        "id": "sushi-restaurant",
         "type": "regular",
-        "icon": "https://pikmin.wiki.gallery/images/thumb/7/77/Sushi_Restaurant_icon.png/32px-Sushi_Restaurant_icon.png",
-        "mandarinDisplayName": "壽司餐廳",
-        "displayName": "Sushi Restaurant"
+        "icon": "https://pikmin.wiki.gallery/images/7/77/Sushi_Restaurant_icon.png",
+        "displayName": "Sushi Restaurant",
+        "mandarinDisplayName": "壽司餐廳"
       },
       "variants": [
         {
           "id": "sushi",
+          "displayName": "Sushi",
+          "mandarinDisplayName": "壽司",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/7/7d/Decor_Red_Sushi.png/100px-Decor_Red_Sushi.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/7/7d/Decor_Red_Sushi.png/100px-Decor_Red_Sushi.png",
@@ -1088,9 +1105,7 @@
             "purple": "https://pikmin.wiki.gallery/images/thumb/e/ee/Decor_Purple_Sushi.png/98px-Decor_Purple_Sushi.png",
             "rock": "https://pikmin.wiki.gallery/images/thumb/4/4d/Decor_Rock_Sushi.png/100px-Decor_Rock_Sushi.png",
             "winged": "https://pikmin.wiki.gallery/images/thumb/4/42/Decor_Winged_Sushi.png/100px-Decor_Winged_Sushi.png"
-          },
-          "mandarinDisplayName": "壽司",
-          "displayName": "Sushi"
+          }
         }
       ],
       "availablePikminColors": [
@@ -1183,31 +1198,31 @@
       },
       "variants": [
         {
-          "id": "leaf-hat-a",
+          "id": "leaf-hat-1",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/0/0b/Decor_Blue_Leaf_Hat_1.png/95px-Decor_Blue_Leaf_Hat_1.png",
           "imageUrls": {
             "blue": "https://pikmin.wiki.gallery/images/thumb/0/0b/Decor_Blue_Leaf_Hat_1.png/95px-Decor_Blue_Leaf_Hat_1.png"
           },
-          "mandarinDisplayName": "葉子帽 A",
-          "displayName": "Leaf Hat"
+          "mandarinDisplayName": "葉子帽 1",
+          "displayName": "Leaf Hat 1"
         },
         {
-          "id": "leaf-hat-b",
+          "id": "leaf-hat-2",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/3/3e/Decor_Blue_Leaf_Hat_2.png/93px-Decor_Blue_Leaf_Hat_2.png",
           "imageUrls": {
             "blue": "https://pikmin.wiki.gallery/images/thumb/3/3e/Decor_Blue_Leaf_Hat_2.png/93px-Decor_Blue_Leaf_Hat_2.png"
           },
-          "mandarinDisplayName": "葉子帽 B",
-          "displayName": "Leaf Hat"
+          "mandarinDisplayName": "葉子帽 2",
+          "displayName": "Leaf Hat 2"
         },
         {
-          "id": "leaf-hat-c",
+          "id": "leaf-hat-3",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/b/bc/Decor_Blue_Leaf_Hat_3.png/100px-Decor_Blue_Leaf_Hat_3.png",
           "imageUrls": {
             "blue": "https://pikmin.wiki.gallery/images/thumb/b/bc/Decor_Blue_Leaf_Hat_3.png/100px-Decor_Blue_Leaf_Hat_3.png"
           },
-          "mandarinDisplayName": "葉子帽 C",
-          "displayName": "Leaf Hat"
+          "mandarinDisplayName": "葉子帽 3",
+          "displayName": "Leaf Hat 3"
         }
       ],
       "availablePikminColors": [
@@ -1251,26 +1266,26 @@
       },
       "variants": [
         {
-          "id": "theme-park-ticket-a",
+          "id": "theme-park-ticket-1",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/0/0e/Decor_Red_Theme_Park_Ticket_1.png/100px-Decor_Red_Theme_Park_Ticket_1.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/0/0e/Decor_Red_Theme_Park_Ticket_1.png/100px-Decor_Red_Theme_Park_Ticket_1.png",
             "yellow": "https://pikmin.wiki.gallery/images/thumb/e/e2/Decor_Yellow_Theme_Park_Ticket_1.png/100px-Decor_Yellow_Theme_Park_Ticket_1.png",
             "blue": "https://pikmin.wiki.gallery/images/thumb/4/40/Decor_Blue_Theme_Park_Ticket_1.png/100px-Decor_Blue_Theme_Park_Ticket_1.png"
           },
-          "mandarinDisplayName": "主題樂園門票 A",
-          "displayName": "Theme Park Ticket"
+          "mandarinDisplayName": "主題樂園門票 1",
+          "displayName": "Theme Park Ticket 1"
         },
         {
-          "id": "theme-park-ticket-b",
+          "id": "theme-park-ticket-2",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/8/88/Decor_Red_Theme_Park_Ticket_2.png/100px-Decor_Red_Theme_Park_Ticket_2.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/8/88/Decor_Red_Theme_Park_Ticket_2.png/100px-Decor_Red_Theme_Park_Ticket_2.png",
             "yellow": "https://pikmin.wiki.gallery/images/thumb/a/a6/Decor_Yellow_Theme_Park_Ticket_2.png/100px-Decor_Yellow_Theme_Park_Ticket_2.png",
             "blue": "https://pikmin.wiki.gallery/images/thumb/b/b3/Decor_Blue_Theme_Park_Ticket_2.png/100px-Decor_Blue_Theme_Park_Ticket_2.png"
           },
-          "mandarinDisplayName": "主題樂園門票 B",
-          "displayName": "Theme Park Ticket"
+          "mandarinDisplayName": "主題樂園門票 2",
+          "displayName": "Theme Park Ticket 2"
         }
       ],
       "availablePikminColors": [
@@ -1316,30 +1331,17 @@
     },
     {
       "category": {
-        "id": "italian",
+        "id": "italian-restaurant",
         "type": "regular",
-        "icon": "https://pikmin.wiki.gallery/images/thumb/d/d5/Italian_Restaurant_icon.png/32px-Italian_Restaurant_icon.png",
-        "mandarinDisplayName": "義式餐廳",
-        "displayName": "Italian Restaurant"
+        "icon": "https://pikmin.wiki.gallery/images/d/d5/Italian_Restaurant_icon.png",
+        "displayName": "Italian Restaurant",
+        "mandarinDisplayName": "義式餐廳"
       },
       "variants": [
         {
-          "id": "pizza",
-          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/7/76/Decor_Red_Pizza.png/100px-Decor_Red_Pizza.png",
-          "imageUrls": {
-            "red": "https://pikmin.wiki.gallery/images/thumb/7/76/Decor_Red_Pizza.png/100px-Decor_Red_Pizza.png",
-            "yellow": "https://pikmin.wiki.gallery/images/thumb/a/af/Decor_Yellow_Pizza.png/100px-Decor_Yellow_Pizza.png",
-            "blue": "https://pikmin.wiki.gallery/images/thumb/b/b7/Decor_Blue_Pizza.png/100px-Decor_Blue_Pizza.png",
-            "white": "https://pikmin.wiki.gallery/images/thumb/3/33/Decor_White_Pizza.png/100px-Decor_White_Pizza.png",
-            "purple": "https://pikmin.wiki.gallery/images/thumb/6/60/Decor_Purple_Pizza.png/100px-Decor_Purple_Pizza.png",
-            "rock": "https://pikmin.wiki.gallery/images/thumb/d/dd/Decor_Rock_Pizza.png/100px-Decor_Rock_Pizza.png",
-            "winged": "https://pikmin.wiki.gallery/images/thumb/8/84/Decor_Winged_Pizza.png/87px-Decor_Winged_Pizza.png"
-          },
-          "mandarinDisplayName": "披薩",
-          "displayName": "Pizza"
-        },
-        {
           "id": "pasta",
+          "displayName": "Pasta",
+          "mandarinDisplayName": "義大利麵",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/0/06/Decor_Red_Pasta.png/100px-Decor_Red_Pasta.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/0/06/Decor_Red_Pasta.png/100px-Decor_Red_Pasta.png",
@@ -1349,9 +1351,22 @@
             "purple": "https://pikmin.wiki.gallery/images/thumb/b/b1/Decor_Purple_Pasta.png/66px-Decor_Purple_Pasta.png",
             "rock": "https://pikmin.wiki.gallery/images/thumb/9/9f/Decor_Rock_Pasta.png/93px-Decor_Rock_Pasta.png",
             "winged": "https://pikmin.wiki.gallery/images/thumb/0/04/Decor_Winged_Pasta.png/100px-Decor_Winged_Pasta.png"
-          },
-          "mandarinDisplayName": "義大利麵",
-          "displayName": "Pasta"
+          }
+        },
+        {
+          "id": "pizza",
+          "displayName": "Pizza",
+          "mandarinDisplayName": "披薩",
+          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/7/76/Decor_Red_Pizza.png/100px-Decor_Red_Pizza.png",
+          "imageUrls": {
+            "red": "https://pikmin.wiki.gallery/images/thumb/7/76/Decor_Red_Pizza.png/100px-Decor_Red_Pizza.png",
+            "yellow": "https://pikmin.wiki.gallery/images/thumb/a/af/Decor_Yellow_Pizza.png/100px-Decor_Yellow_Pizza.png",
+            "blue": "https://pikmin.wiki.gallery/images/thumb/b/b7/Decor_Blue_Pizza.png/100px-Decor_Blue_Pizza.png",
+            "white": "https://pikmin.wiki.gallery/images/thumb/3/33/Decor_White_Pizza.png/100px-Decor_White_Pizza.png",
+            "purple": "https://pikmin.wiki.gallery/images/thumb/6/60/Decor_Purple_Pizza.png/100px-Decor_Purple_Pizza.png",
+            "rock": "https://pikmin.wiki.gallery/images/thumb/d/dd/Decor_Rock_Pizza.png/100px-Decor_Rock_Pizza.png",
+            "winged": "https://pikmin.wiki.gallery/images/thumb/8/84/Decor_Winged_Pizza.png/87px-Decor_Winged_Pizza.png"
+          }
         }
       ],
       "availablePikminColors": [
@@ -1609,76 +1624,76 @@
       },
       "variants": [
         {
-          "id": "battery-a",
+          "id": "battery-1",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/8/84/Decor_Yellow_Battery_1.png/100px-Decor_Yellow_Battery_1.png",
           "imageUrls": {
             "yellow": "https://pikmin.wiki.gallery/images/thumb/8/84/Decor_Yellow_Battery_1.png/100px-Decor_Yellow_Battery_1.png"
           },
-          "mandarinDisplayName": "電池 A",
-          "displayName": "Battery A"
+          "mandarinDisplayName": "電池 1",
+          "displayName": "Battery 1"
         },
         {
-          "id": "battery-b",
+          "id": "battery-2",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/6/61/Decor_Yellow_Battery_2.png/100px-Decor_Yellow_Battery_2.png",
           "imageUrls": {
             "yellow": "https://pikmin.wiki.gallery/images/thumb/6/61/Decor_Yellow_Battery_2.png/100px-Decor_Yellow_Battery_2.png"
           },
-          "mandarinDisplayName": "電池 B",
-          "displayName": "Battery B"
+          "mandarinDisplayName": "電池 2",
+          "displayName": "Battery 2"
         },
         {
-          "id": "battery-c",
+          "id": "battery-3",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/a/ae/Decor_Yellow_Battery_3.png/100px-Decor_Yellow_Battery_3.png",
           "imageUrls": {
             "yellow": "https://pikmin.wiki.gallery/images/thumb/a/ae/Decor_Yellow_Battery_3.png/100px-Decor_Yellow_Battery_3.png"
           },
-          "mandarinDisplayName": "電池 C",
-          "displayName": "Battery C"
+          "mandarinDisplayName": "電池 3",
+          "displayName": "Battery 3"
         },
         {
-          "id": "battery-d",
+          "id": "battery-4",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/c/cb/Decor_Yellow_Battery_4.png/100px-Decor_Yellow_Battery_4.png",
           "imageUrls": {
             "yellow": "https://pikmin.wiki.gallery/images/thumb/c/cb/Decor_Yellow_Battery_4.png/100px-Decor_Yellow_Battery_4.png"
           },
-          "mandarinDisplayName": "電池 D",
-          "displayName": "Battery D"
+          "mandarinDisplayName": "電池 4",
+          "displayName": "Battery 4"
         },
         {
-          "id": "battery-e",
+          "id": "battery-5",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/a/a8/Decor_Yellow_Battery_5.png/100px-Decor_Yellow_Battery_5.png",
           "imageUrls": {
             "yellow": "https://pikmin.wiki.gallery/images/thumb/a/a8/Decor_Yellow_Battery_5.png/100px-Decor_Yellow_Battery_5.png"
           },
-          "mandarinDisplayName": "電池 E",
-          "displayName": "Battery E"
+          "mandarinDisplayName": "電池 5",
+          "displayName": "Battery 5"
         },
         {
-          "id": "battery-f",
+          "id": "battery-6",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/5/50/Decor_Yellow_Battery_6.png/100px-Decor_Yellow_Battery_6.png",
           "imageUrls": {
             "yellow": "https://pikmin.wiki.gallery/images/thumb/5/50/Decor_Yellow_Battery_6.png/100px-Decor_Yellow_Battery_6.png"
           },
-          "mandarinDisplayName": "電池 F",
-          "displayName": "Battery F"
+          "mandarinDisplayName": "電池 6",
+          "displayName": "Battery 6"
         },
         {
-          "id": "fairy-lights-a",
+          "id": "fairy-lights-1",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/4/4c/Decor_Yellow_Fairy_Lights_1.png/150px-Decor_Yellow_Fairy_Lights_1.png",
           "imageUrls": {
             "yellow": "https://pikmin.wiki.gallery/images/thumb/4/4c/Decor_Yellow_Fairy_Lights_1.png/150px-Decor_Yellow_Fairy_Lights_1.png"
           },
-          "mandarinDisplayName": "仙女燈 A",
-          "displayName": "Fairy Lights A"
+          "mandarinDisplayName": "仙女燈 1",
+          "displayName": "Fairy Lights 1"
         },
         {
-          "id": "fairy-lights-b",
+          "id": "fairy-lights-2",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/0/04/Decor_Yellow_Fairy_Lights_2.png/150px-Decor_Yellow_Fairy_Lights_2.png",
           "imageUrls": {
             "yellow": "https://pikmin.wiki.gallery/images/thumb/0/04/Decor_Yellow_Fairy_Lights_2.png/150px-Decor_Yellow_Fairy_Lights_2.png"
           },
-          "mandarinDisplayName": "仙女燈 B",
-          "displayName": "Fairy Lights B"
+          "mandarinDisplayName": "仙女燈 2",
+          "displayName": "Fairy Lights 2"
         }
       ],
       "availablePikminColors": [
@@ -1687,15 +1702,17 @@
     },
     {
       "category": {
-        "id": "curry",
+        "id": "curry-restaurant",
         "type": "regular",
         "icon": "https://pikmin.wiki.gallery/images/thumb/d/d3/Curry_Restaurant_icon.png/32px-Curry_Restaurant_icon.png",
-        "mandarinDisplayName": "咖哩餐廳",
-        "displayName": "Curry Restaurant"
+        "displayName": "Curry Restaurant",
+        "mandarinDisplayName": "咖哩餐廳"
       },
       "variants": [
         {
           "id": "curry-bowl",
+          "displayName": "Curry Bowl",
+          "mandarinDisplayName": "一碗咖哩",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/9/99/Decor_Red_Curry_Bowl.png/92px-Decor_Red_Curry_Bowl.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/9/99/Decor_Red_Curry_Bowl.png/92px-Decor_Red_Curry_Bowl.png",
@@ -1705,9 +1722,7 @@
             "purple": "https://pikmin.wiki.gallery/images/thumb/9/96/Decor_Purple_Curry_Bowl.png/100px-Decor_Purple_Curry_Bowl.png",
             "rock": "https://pikmin.wiki.gallery/images/thumb/6/63/Decor_Rock_Curry_Bowl.png/98px-Decor_Rock_Curry_Bowl.png",
             "winged": "https://pikmin.wiki.gallery/images/thumb/e/e1/Decor_Winged_Curry_Bowl.png/82px-Decor_Winged_Curry_Bowl.png"
-          },
-          "mandarinDisplayName": "一碗咖哩",
-          "displayName": "Curry Bowl"
+          }
         }
       ],
       "availablePikminColors": [
@@ -1755,25 +1770,25 @@
         "winged"
       ]
     },
-    {
+        {
       "category": {
-        "id": "university-and-college",
+        "id": "university-college",
         "type": "regular",
-        "icon": "https://pikmin.wiki.gallery/images/thumb/6/64/University_icon.png/32px-University_icon.png",
-        "mandarinDisplayName": "大學 & 學院",
-        "displayName": "University & College"
+        "icon": "https://pikmin.wiki.gallery/images/6/64/University_icon.png",
+        "displayName": "University & College",
+        "mandarinDisplayName": "大學 & 學院"
       },
       "variants": [
         {
           "id": "college-crest-patch",
+          "displayName": "College Crest Patch",
+          "mandarinDisplayName": "校徽胸針",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/e/ee/Decor_Red_College_Crest_Patch.png/98px-Decor_Red_College_Crest_Patch.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/e/ee/Decor_Red_College_Crest_Patch.png/98px-Decor_Red_College_Crest_Patch.png",
             "yellow": "https://pikmin.wiki.gallery/images/thumb/5/55/Decor_Yellow_College_Crest_Patch.png/97px-Decor_Yellow_College_Crest_Patch.png",
             "blue": "https://pikmin.wiki.gallery/images/thumb/c/cc/Decor_Blue_College_Crest_Patch.png/70px-Decor_Blue_College_Crest_Patch.png"
-          },
-          "mandarinDisplayName": "校徽胸針",
-          "displayName": "College Crest Patch"
+          }
         }
       ],
       "availablePikminColors": [
@@ -1819,15 +1834,17 @@
     },
     {
       "category": {
-        "id": "laundromats-and-dry-cleaners",
+        "id": "laundromats-dry-cleaners",
         "type": "regular",
-        "icon": "https://pikmin.wiki.gallery/images/thumb/3/35/Laundry_icon.png/32px-Laundry_icon.png",
-        "mandarinDisplayName": "自助洗衣店 & 乾洗店",
-        "displayName": "Laundromats & Dry Cleaners"
+        "icon": "https://pikmin.wiki.gallery/images/3/35/Laundry_icon.png",
+        "displayName": "Laundromats & Dry Cleaners",
+        "mandarinDisplayName": "自助洗衣店 & 乾洗店"
       },
       "variants": [
         {
           "id": "laundry-item",
+          "displayName": "Laundry Item",
+          "mandarinDisplayName": "洗衣用品",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/1/12/Decor_Red_Laundry_Item.png/100px-Decor_Red_Laundry_Item.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/1/12/Decor_Red_Laundry_Item.png/100px-Decor_Red_Laundry_Item.png",
@@ -1837,9 +1854,7 @@
             "purple": "https://pikmin.wiki.gallery/images/thumb/3/30/Decor_Purple_Laundry_Item.png/100px-Decor_Purple_Laundry_Item.png",
             "rock": "https://pikmin.wiki.gallery/images/thumb/7/71/Decor_Rock_Laundry_Item.png/97px-Decor_Rock_Laundry_Item.png",
             "winged": "https://pikmin.wiki.gallery/images/thumb/b/b9/Decor_Winged_Laundry_Item.png/100px-Decor_Winged_Laundry_Item.png"
-          },
-          "mandarinDisplayName": "洗衣用品",
-          "displayName": "Laundry Item"
+          }
         }
       ],
       "availablePikminColors": [
@@ -1899,16 +1914,16 @@
       },
       "variants": [
         {
-          "id": "mario-hat",
-          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/7/7d/Decor_Blue_Mario_Hat.png/100px-Decor_Blue_Mario_Hat.png",
+          "id": "super-mario-keychain",
+          "displayName": "Super Mario Keychain",
+          "mandarinDisplayName": "瑪利歐鑰匙圈",
+          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/9/92/Decor_Red_Super_Mario_Keychain.png/42px-Decor_Red_Super_Mario_Keychain.png",
           "imageUrls": {
-            "blue": "https://pikmin.wiki.gallery/images/9/96/Decor_Blue_Super_Mario_Keychain.png",
-            "red": "https://pikmin.wiki.gallery/images/thumb/9/92/Decor_Red_Super_Mario_Keychain.png/64px-Decor_Red_Super_Mario_Keychain.png",
-            "purple": "https://pikmin.wiki.gallery/images/thumb/4/42/Decor_Purple_Super_Mario_Keychain.png/188px-Decor_Purple_Super_Mario_Keychain.png",
-            "yellow": "https://pikmin.wiki.gallery/images/b/b0/Decor_Yellow_Super_Mario_Keychain.png"
-          },
-          "mandarinDisplayName": "瑪利歐帽",
-          "displayName": "Mario Hat"
+            "red": "https://pikmin.wiki.gallery/images/thumb/9/92/Decor_Red_Super_Mario_Keychain.png/42px-Decor_Red_Super_Mario_Keychain.png",
+            "yellow": "https://pikmin.wiki.gallery/images/thumb/b/b0/Decor_Yellow_Super_Mario_Keychain.png/73px-Decor_Yellow_Super_Mario_Keychain.png",
+            "blue": "https://pikmin.wiki.gallery/images/thumb/9/96/Decor_Blue_Super_Mario_Keychain.png/100px-Decor_Blue_Super_Mario_Keychain.png",
+            "purple": "https://pikmin.wiki.gallery/images/thumb/4/42/Decor_Purple_Super_Mario_Keychain.png/94px-Decor_Purple_Super_Mario_Keychain.png"
+          }
         }
       ],
       "availablePikminColors": [
@@ -1978,7 +1993,7 @@
       },
       "variants": [
         {
-          "id": "chess-piece-white",
+          "id": "white",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/b/b6/Decor_Red_Chess_Piece_1.png/36px-Decor_Red_Chess_Piece_1.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/b/b6/Decor_Red_Chess_Piece_1.png/36px-Decor_Red_Chess_Piece_1.png",
@@ -1990,10 +2005,10 @@
             "winged": "https://pikmin.wiki.gallery/images/thumb/2/21/Decor_Winged_Chess_Piece_1.png/54px-Decor_Winged_Chess_Piece_1.png"
           },
           "mandarinDisplayName": "西洋棋: 白",
-          "displayName": "Chess Piece White"
+          "displayName": "White"
         },
         {
-          "id": "chess-piece-black",
+          "id": "black",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/2/2d/Decor_Red_Chess_Piece_2.png/36px-Decor_Red_Chess_Piece_2.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/2/2d/Decor_Red_Chess_Piece_2.png/36px-Decor_Red_Chess_Piece_2.png",
@@ -2005,7 +2020,7 @@
             "winged": "https://pikmin.wiki.gallery/images/thumb/9/95/Decor_Winged_Chess_Piece_2.png/54px-Decor_Winged_Chess_Piece_2.png"
           },
           "mandarinDisplayName": "西洋棋: 黑",
-          "displayName": "Chess Piece Black"
+          "displayName": "Black"
         }
       ],
       "availablePikminColors": [
@@ -2484,28 +2499,29 @@
         "winged"
       ]
     },
-    {
+        {
       "category": {
-        "id": "reverse-valentine-sticker",
+        "id": "reverse-valentine-s-day-sticker",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
-        "mandarinDisplayName": "逆轉情人節貼紙",
-        "displayName": "Reverse Valentine's Day Sticker"
+        "displayName": "Reverse Valentine's Day Sticker",
+        "mandarinDisplayName": "逆轉情人節貼紙"
       },
       "variants": [
         {
-          "id": "reverse-valentine-sticker",
-          "imageUrls": {
-            "red": "https://pikmin.wiki.gallery/images/thumb/a/a8/Decor_Red_Reverse_Valentine%27s_Day_Sticker.png/141px-Decor_Red_Reverse_Valentine%27s_Day_Sticker.png",
-            "yellow": "https://pikmin.wiki.gallery/images/thumb/0/0b/Decor_Yellow_Reverse_Valentine%27s_Day_Sticker.png/150px-Decor_Yellow_Reverse_Valentine%27s_Day_Sticker.png",
-            "blue": "https://pikmin.wiki.gallery/images/thumb/3/38/Decor_Blue_Reverse_Valentine%27s_Day_Sticker.png/150px-Decor_Blue_Reverse_Valentine%27s_Day_Sticker.png",
-            "white": "https://pikmin.wiki.gallery/images/thumb/9/9e/Decor_White_Reverse_Valentine%27s_Day_Sticker.png/150px-Decor_White_Reverse_Valentine%27s_Day_Sticker.png",
-            "purple": "https://pikmin.wiki.gallery/images/thumb/2/24/Decor_Purple_Reverse_Valentine%27s_Day_Sticker.png/150px-Decor_Purple_Reverse_Valentine%27s_Day_Sticker.png",
-            "rock": "https://pikmin.wiki.gallery/images/thumb/b/b8/Decor_Rock_Reverse_Valentine%27s_Day_Sticker.png/150px-Decor_Rock_Reverse_Valentine%27s_Day_Sticker.png",
-            "winged": "https://pikmin.wiki.gallery/images/thumb/4/4a/Decor_Winged_Reverse_Valentine%27s_Day_Sticker.png/150px-Decor_Winged_Reverse_Valentine%27s_Day_Sticker.png"
-          },
+          "id": "reverse-valentine-s-day-sticker",
+          "displayName": "Reverse Valentine's Day Sticker",
           "mandarinDisplayName": "逆轉情人節貼紙",
-          "displayName": "Reverse Valentine's Day Sticker"
+          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/a/a8/Decor_Red_Reverse_Valentine%27s_Day_Sticker.png/94px-Decor_Red_Reverse_Valentine%27s_Day_Sticker.png",
+          "imageUrls": {
+            "red": "https://pikmin.wiki.gallery/images/thumb/a/a8/Decor_Red_Reverse_Valentine%27s_Day_Sticker.png/94px-Decor_Red_Reverse_Valentine%27s_Day_Sticker.png",
+            "yellow": "https://pikmin.wiki.gallery/images/thumb/0/0b/Decor_Yellow_Reverse_Valentine%27s_Day_Sticker.png/100px-Decor_Yellow_Reverse_Valentine%27s_Day_Sticker.png",
+            "blue": "https://pikmin.wiki.gallery/images/thumb/3/38/Decor_Blue_Reverse_Valentine%27s_Day_Sticker.png/100px-Decor_Blue_Reverse_Valentine%27s_Day_Sticker.png",
+            "white": "https://pikmin.wiki.gallery/images/thumb/9/9e/Decor_White_Reverse_Valentine%27s_Day_Sticker.png/100px-Decor_White_Reverse_Valentine%27s_Day_Sticker.png",
+            "purple": "https://pikmin.wiki.gallery/images/thumb/2/24/Decor_Purple_Reverse_Valentine%27s_Day_Sticker.png/100px-Decor_Purple_Reverse_Valentine%27s_Day_Sticker.png",
+            "rock": "https://pikmin.wiki.gallery/images/thumb/b/b8/Decor_Rock_Reverse_Valentine%27s_Day_Sticker.png/100px-Decor_Rock_Reverse_Valentine%27s_Day_Sticker.png",
+            "winged": "https://pikmin.wiki.gallery/images/thumb/4/4a/Decor_Winged_Reverse_Valentine%27s_Day_Sticker.png/100px-Decor_Winged_Reverse_Valentine%27s_Day_Sticker.png"
+          }
         }
       ],
       "availablePikminColors": [
@@ -2654,15 +2670,17 @@
     },
     {
       "category": {
-        "id": "pikmin-4",
+        "id": "pikmin-4-spaceship",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
-        "mandarinDisplayName": "Pikmin 4",
-        "displayName": "Pikmin 4"
+        "displayName": "Pikmin 4 Spaceship",
+        "mandarinDisplayName": "Pikmin 4 太空船"
       },
       "variants": [
         {
           "id": "pikmin-4-spaceship",
+          "displayName": "Pikmin 4 Spaceship",
+          "mandarinDisplayName": "Pikmin 4 太空船",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/e/e1/Decor_Red_Pikmin_4_Spaceship.png/100px-Decor_Red_Pikmin_4_Spaceship.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/e/e1/Decor_Red_Pikmin_4_Spaceship.png/100px-Decor_Red_Pikmin_4_Spaceship.png",
@@ -2672,12 +2690,32 @@
             "purple": "https://pikmin.wiki.gallery/images/thumb/a/a8/Decor_Purple_Pikmin_4_Spaceship.png/100px-Decor_Purple_Pikmin_4_Spaceship.png",
             "rock": "https://pikmin.wiki.gallery/images/thumb/c/c9/Decor_Rock_Pikmin_4_Spaceship.png/100px-Decor_Rock_Pikmin_4_Spaceship.png",
             "winged": "https://pikmin.wiki.gallery/images/thumb/2/29/Decor_Winged_Pikmin_4_Spaceship.png/100px-Decor_Winged_Pikmin_4_Spaceship.png"
-          },
-          "mandarinDisplayName": "Pikmin 4 太空船",
-          "displayName": "Pikmin 4 Spaceship"
-        },
+          }
+        }
+      ],
+      "availablePikminColors": [
+        "red",
+        "yellow",
+        "blue",
+        "white",
+        "purple",
+        "rock",
+        "winged"
+      ]
+    },
+    {
+      "category": {
+        "id": "pikmin-4-toy",
+        "type": "special",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
+        "displayName": "Pikmin 4 Toy",
+        "mandarinDisplayName": "Pikmin 4 玩具"
+      },
+      "variants": [
         {
           "id": "pikmin-4-toy",
+          "displayName": "Pikmin 4 Toy",
+          "mandarinDisplayName": "Pikmin 4 玩具",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/2/2d/Decor_Red_Pikmin_4_Toy.png/100px-Decor_Red_Pikmin_4_Toy.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/2/2d/Decor_Red_Pikmin_4_Toy.png/100px-Decor_Red_Pikmin_4_Toy.png",
@@ -2688,9 +2726,7 @@
             "rock": "https://pikmin.wiki.gallery/images/thumb/8/83/Decor_Rock_Pikmin_4_Toy.png/90px-Decor_Rock_Pikmin_4_Toy.png",
             "winged": "https://pikmin.wiki.gallery/images/thumb/f/f6/Decor_Winged_Pikmin_4_Toy.png/100px-Decor_Winged_Pikmin_4_Toy.png",
             "ice": "https://pikmin.wiki.gallery/images/thumb/7/70/Decor_Ice_Pikmin_4_Toy.png/100px-Decor_Ice_Pikmin_4_Toy.png"
-          },
-          "mandarinDisplayName": "Pikmin 4 玩具",
-          "displayName": "Pikmin 4 Toy"
+          }
         }
       ],
       "availablePikminColors": [
@@ -2714,22 +2750,9 @@
       },
       "variants": [
         {
-          "id": "mahjong-tile-2",
-          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/d/de/Decor_Red_Mahjong_Tile_2.png/79px-Decor_Red_Mahjong_Tile_2.png",
-          "imageUrls": {
-            "red": "https://pikmin.wiki.gallery/images/thumb/d/de/Decor_Red_Mahjong_Tile_2.png/79px-Decor_Red_Mahjong_Tile_2.png",
-            "yellow": "https://pikmin.wiki.gallery/images/thumb/6/64/Decor_Yellow_Mahjong_Tile_2.png/86px-Decor_Yellow_Mahjong_Tile_2.png",
-            "blue": "https://pikmin.wiki.gallery/images/thumb/d/df/Decor_Blue_Mahjong_Tile_2.png/80px-Decor_Blue_Mahjong_Tile_2.png",
-            "white": "https://pikmin.wiki.gallery/images/thumb/d/d1/Decor_White_Mahjong_Tile_2.png/96px-Decor_White_Mahjong_Tile_2.png",
-            "purple": "https://pikmin.wiki.gallery/images/thumb/b/b7/Decor_Purple_Mahjong_Tile_2.png/90px-Decor_Purple_Mahjong_Tile_2.png",
-            "rock": "https://pikmin.wiki.gallery/images/thumb/d/dc/Decor_Rock_Mahjong_Tile_2.png/100px-Decor_Rock_Mahjong_Tile_2.png",
-            "winged": "https://pikmin.wiki.gallery/images/thumb/d/d2/Decor_Winged_Mahjong_Tile_2.png/100px-Decor_Winged_Mahjong_Tile_2.png"
-          },
-          "mandarinDisplayName": "麻將-圖集 2",
-          "displayName": "Mahjong Tile 2 (東、南、西、北、發、中、白板)"
-        },
-        {
-          "id": "mahjong-tile-1",
+          "id": "tile-set-1",
+          "displayName": "Tile Set 1",
+          "mandarinDisplayName": "麻將-圖集 1 (一萬、小鳥、一筒、五萬、九萬、九條、九筒)",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/b/bd/Decor_White_Mahjong_Tile_1.png/77px-Decor_White_Mahjong_Tile_1.png",
           "imageUrls": {
             "white": "https://pikmin.wiki.gallery/images/thumb/b/bd/Decor_White_Mahjong_Tile_1.png/77px-Decor_White_Mahjong_Tile_1.png",
@@ -2739,26 +2762,41 @@
             "purple": "https://pikmin.wiki.gallery/images/thumb/c/c2/Decor_Purple_Mahjong_Tile_1.png/90px-Decor_Purple_Mahjong_Tile_1.png",
             "rock": "https://pikmin.wiki.gallery/images/thumb/8/85/Decor_Rock_Mahjong_Tile_1.png/100px-Decor_Rock_Mahjong_Tile_1.png",
             "winged": "https://pikmin.wiki.gallery/images/thumb/a/a4/Decor_Winged_Mahjong_Tile_1.png/100px-Decor_Winged_Mahjong_Tile_1.png"
-          },
-          "mandarinDisplayName": "麻將-圖集 1",
-          "displayName": "Mahjong Tile 1 (一萬、小鳥、一筒、五萬、九萬、九條、九筒)"
+          }
         },
         {
-          "id": "mahjong-tile-3",
-          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/d/dc/Decor_Yellow_Mahjong_Tile_3.png/86px-Decor_Yellow_Mahjong_Tile_3.png",
+          "id": "tile-set-2",
+          "displayName": "Tile Set 2",
+          "mandarinDisplayName": "麻將-圖集 2 (東、南、西、北、發、中、白板)",
+          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/d/de/Decor_Red_Mahjong_Tile_2.png/99px-Decor_Red_Mahjong_Tile_2.png",
           "imageUrls": {
-            "yellow": "https://pikmin.wiki.gallery/images/thumb/d/dc/Decor_Yellow_Mahjong_Tile_3.png/86px-Decor_Yellow_Mahjong_Tile_3.png",
-            "blue": "https://pikmin.wiki.gallery/images/thumb/e/e2/Decor_Blue_Mahjong_Tile_3.png/80px-Decor_Blue_Mahjong_Tile_3.png",
-            "white": "https://pikmin.wiki.gallery/images/thumb/5/5b/Decor_White_Mahjong_Tile_3.png/77px-Decor_White_Mahjong_Tile_3.png",
-            "purple": "https://pikmin.wiki.gallery/images/thumb/e/ef/Decor_Purple_Mahjong_Tile_3.png/72px-Decor_Purple_Mahjong_Tile_3.png",
-            "rock": "https://pikmin.wiki.gallery/images/thumb/f/f5/Decor_Rock_Mahjong_Tile_3.png/95px-Decor_Rock_Mahjong_Tile_3.png",
-            "winged": "https://pikmin.wiki.gallery/images/thumb/1/18/Decor_Winged_Mahjong_Tile_3.png/82px-Decor_Winged_Mahjong_Tile_3.png"
-          },
-          "mandarinDisplayName": "麻將-圖集 3 (二萬、三萬、四萬、六萬、七萬、八萬)",
-          "displayName": "Mahjong Tile 3"
+            "red": "https://pikmin.wiki.gallery/images/thumb/d/de/Decor_Red_Mahjong_Tile_2.png/99px-Decor_Red_Mahjong_Tile_2.png",
+            "yellow": "https://pikmin.wiki.gallery/images/thumb/6/64/Decor_Yellow_Mahjong_Tile_2.png/100px-Decor_Yellow_Mahjong_Tile_2.png",
+            "blue": "https://pikmin.wiki.gallery/images/thumb/d/df/Decor_Blue_Mahjong_Tile_2.png/100px-Decor_Blue_Mahjong_Tile_2.png",
+            "white": "https://pikmin.wiki.gallery/images/thumb/d/d1/Decor_White_Mahjong_Tile_2.png/96px-Decor_White_Mahjong_Tile_2.png",
+            "purple": "https://pikmin.wiki.gallery/images/thumb/b/b7/Decor_Purple_Mahjong_Tile_2.png/90px-Decor_Purple_Mahjong_Tile_2.png",
+            "rock": "https://pikmin.wiki.gallery/images/thumb/d/dc/Decor_Rock_Mahjong_Tile_2.png/100px-Decor_Rock_Mahjong_Tile_2.png",
+            "winged": "https://pikmin.wiki.gallery/images/thumb/d/d2/Decor_Winged_Mahjong_Tile_2.png/100px-Decor_Winged_Mahjong_Tile_2.png"
+          }
         },
         {
-          "id": "mahjong-tile-4",
+          "id": "tile-set-3",
+          "displayName": "Tile Set 3",
+          "mandarinDisplayName": "麻將-圖集 3 (二萬、三萬、四萬、六萬、七萬、八萬)",
+          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/d/dc/Decor_Yellow_Mahjong_Tile_3.png/100px-Decor_Yellow_Mahjong_Tile_3.png",
+          "imageUrls": {
+            "yellow": "https://pikmin.wiki.gallery/images/thumb/d/dc/Decor_Yellow_Mahjong_Tile_3.png/100px-Decor_Yellow_Mahjong_Tile_3.png",
+            "blue": "https://pikmin.wiki.gallery/images/thumb/e/e2/Decor_Blue_Mahjong_Tile_3.png/100px-Decor_Blue_Mahjong_Tile_3.png",
+            "white": "https://pikmin.wiki.gallery/images/thumb/5/5b/Decor_White_Mahjong_Tile_3.png/96px-Decor_White_Mahjong_Tile_3.png",
+            "purple": "https://pikmin.wiki.gallery/images/thumb/e/ef/Decor_Purple_Mahjong_Tile_3.png/90px-Decor_Purple_Mahjong_Tile_3.png",
+            "rock": "https://pikmin.wiki.gallery/images/thumb/f/f5/Decor_Rock_Mahjong_Tile_3.png/100px-Decor_Rock_Mahjong_Tile_3.png",
+            "winged": "https://pikmin.wiki.gallery/images/thumb/1/18/Decor_Winged_Mahjong_Tile_3.png/100px-Decor_Winged_Mahjong_Tile_3.png"
+          }
+        },
+        {
+          "id": "tile-set-4",
+          "displayName": "Tile Set 4",
+          "mandarinDisplayName": "麻將-圖集 4(二條、三條、四條、五條、七條、八條)",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/7/74/Decor_Yellow_Mahjong_Tile_4.png/100px-Decor_Yellow_Mahjong_Tile_4.png",
           "imageUrls": {
             "yellow": "https://pikmin.wiki.gallery/images/thumb/7/74/Decor_Yellow_Mahjong_Tile_4.png/100px-Decor_Yellow_Mahjong_Tile_4.png",
@@ -2767,18 +2805,16 @@
             "purple": "https://pikmin.wiki.gallery/images/thumb/3/32/Decor_Purple_Mahjong_Tile_4.png/90px-Decor_Purple_Mahjong_Tile_4.png",
             "rock": "https://pikmin.wiki.gallery/images/thumb/d/d9/Decor_Rock_Mahjong_Tile_4.png/100px-Decor_Rock_Mahjong_Tile_4.png",
             "winged": "https://pikmin.wiki.gallery/images/thumb/b/b7/Decor_Winged_Mahjong_Tile_4.png/100px-Decor_Winged_Mahjong_Tile_4.png"
-          },
-          "mandarinDisplayName": "麻將-圖集 4(二條、三條、四條、五條、七條、八條)",
-          "displayName": "Mahjong Tile 4"
+          }
         },
         {
-          "id": "mahjong-tile-5",
+          "id": "tile-set-5",
+          "displayName": "Tile Set 5",
+          "mandarinDisplayName": "麻將-圖集 5 (六條)",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/6/60/Decor_White_Mahjong_Tile_5.png/96px-Decor_White_Mahjong_Tile_5.png",
           "imageUrls": {
             "white": "https://pikmin.wiki.gallery/images/thumb/6/60/Decor_White_Mahjong_Tile_5.png/96px-Decor_White_Mahjong_Tile_5.png"
-          },
-          "mandarinDisplayName": "麻將-圖集 5 (六條)",
-          "displayName": "Mahjong Tile 5"
+          }
         }
       ],
       "availablePikminColors": [
@@ -3490,15 +3526,17 @@
     },
     {
       "category": {
-        "id": "nintendo-consoles",
+        "id": "nintendo-consoles-80-95",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
-        "mandarinDisplayName": "Nintendo 遊戲機 1980-1995",
-        "displayName": "Nintendo Consoles '80-'95 - Games of the World"
+        "displayName": "Nintendo Consoles '80-'95",
+        "mandarinDisplayName": "Nintendo 遊戲機 1980-1995"
       },
       "variants": [
         {
-          "id": "nintendo-consoles",
+          "id": "nintendo-consoles-80-95",
+          "displayName": "Nintendo Consoles '80-'95",
+          "mandarinDisplayName": "Nintendo 遊戲機 1980-1995",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/b/b9/Decor_Red_Nintendo_Consoles_1.png/100px-Decor_Red_Nintendo_Consoles_1.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/b/b9/Decor_Red_Nintendo_Consoles_1.png/100px-Decor_Red_Nintendo_Consoles_1.png",
@@ -3508,9 +3546,7 @@
             "purple": "https://pikmin.wiki.gallery/images/thumb/3/3a/Decor_Purple_Nintendo_Consoles_1.png/100px-Decor_Purple_Nintendo_Consoles_1.png",
             "rock": "https://pikmin.wiki.gallery/images/thumb/e/e3/Decor_Rock_Nintendo_Consoles_1.png/100px-Decor_Rock_Nintendo_Consoles_1.png",
             "winged": "https://pikmin.wiki.gallery/images/thumb/7/71/Decor_Winged_Nintendo_Consoles_1.png/100px-Decor_Winged_Nintendo_Consoles_1.png"
-          },
-          "mandarinDisplayName": "Nintendo 遊戲機 1980-1995",
-          "displayName": "Nintendo Consoles '80-'95"
+          }
         }
       ],
       "availablePikminColors": [
@@ -3934,7 +3970,7 @@
       },
       "variants": [
         {
-          "id": "colored-powder",
+          "id": "color-powder",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/0/09/Decor_Red_Color_Powder.png/200px-Decor_Red_Color_Powder.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/0/09/Decor_Red_Color_Powder.png/200px-Decor_Red_Color_Powder.png",
@@ -3947,7 +3983,7 @@
             "ice": "https://pikmin.wiki.gallery/images/thumb/3/30/Decor_Ice_Color_Powder.png/185px-Decor_Ice_Color_Powder.png"
           },
           "mandarinDisplayName": "彩色粉末 - 世界節慶",
-          "displayName": "Colored Powder - Festivals of the World"
+          "displayName": "Color Powder"
         }
       ],
       "availablePikminColors": [
@@ -3971,7 +4007,7 @@
       },
       "variants": [
         {
-          "id": "Klompen Keychain",
+          "id": "klompen-keychain",
           "imageUrl": "https://pikmin.wiki.gallery/images/thumb/8/82/Decor_Red_Klompen_Keychain.png/109px-Decor_Red_Klompen_Keychain.png",
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/8/82/Decor_Red_Klompen_Keychain.png/109px-Decor_Red_Klompen_Keychain.png",
@@ -4093,6 +4129,41 @@
       ],
       "availablePikminColors": [
         "yellow"
+      ]
+    },
+    {
+      "category": {
+        "id": "stationery-store",
+        "type": "regular",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
+        "displayName": "Stationery Store",
+        "mandarinDisplayName": "文具店"
+      },
+      "variants": [
+        {
+          "id": "stationery",
+          "displayName": "Stationery",
+          "mandarinDisplayName": "文具",
+          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/b/b7/Decor_Red_Stationery.png/100px-Decor_Red_Stationery.png",
+          "imageUrls": {
+            "red": "https://pikmin.wiki.gallery/images/thumb/b/b7/Decor_Red_Stationery.png/100px-Decor_Red_Stationery.png",
+            "yellow": "https://pikmin.wiki.gallery/images/thumb/e/ea/Decor_Yellow_Stationery.png/95px-Decor_Yellow_Stationery.png",
+            "blue": "https://pikmin.wiki.gallery/images/thumb/9/95/Decor_Blue_Stationery.png/100px-Decor_Blue_Stationery.png",
+            "white": "https://pikmin.wiki.gallery/images/thumb/6/60/Decor_White_Stationery.png/100px-Decor_White_Stationery.png",
+            "purple": "https://pikmin.wiki.gallery/images/thumb/8/82/Decor_Purple_Stationery.png/100px-Decor_Purple_Stationery.png",
+            "rock": "https://pikmin.wiki.gallery/images/thumb/d/d7/Decor_Rock_Stationery.png/100px-Decor_Rock_Stationery.png",
+            "winged": "https://pikmin.wiki.gallery/images/thumb/7/73/Decor_Winged_Stationery.png/100px-Decor_Winged_Stationery.png"
+          }
+        }
+      ],
+      "availablePikminColors": [
+        "red",
+        "yellow",
+        "blue",
+        "white",
+        "purple",
+        "rock",
+        "winged"
       ]
     }
   ]

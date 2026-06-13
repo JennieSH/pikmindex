@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c ' *)",
+      "Bash(python3 scripts/scrape_wiki.py)",
+      "Bash(python3 scripts/scrape_wiki.py --apply)",
+      "Bash(curl -s \"https://www.pikminwiki.com/Special_Decor_Pikmin\")",
+      "Read(//tmp/**)",
+      "Bash(python3)"
+    ]
+  }
+}
