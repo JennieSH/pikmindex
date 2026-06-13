@@ -89,7 +89,8 @@
             "white": "https://pikmin.wiki.gallery/images/thumb/b/bf/Decor_White_Coffee_Cup.png/100px-Decor_White_Coffee_Cup.png",
             "purple": "https://pikmin.wiki.gallery/images/thumb/3/37/Decor_Purple_Coffee_Cup.png/99px-Decor_Purple_Coffee_Cup.png",
             "rock": "https://pikmin.wiki.gallery/images/thumb/1/1c/Decor_Rock_Coffee_Cup.png/97px-Decor_Rock_Coffee_Cup.png",
-            "winged": "https://pikmin.wiki.gallery/images/thumb/2/29/Decor_Winged_Coffee_Cup.png/100px-Decor_Winged_Coffee_Cup.png"
+            "winged": "https://pikmin.wiki.gallery/images/thumb/2/29/Decor_Winged_Coffee_Cup.png/100px-Decor_Winged_Coffee_Cup.png",
+            "ice": "https://pikmin.wiki.gallery/images/thumb/3/30/Decor_Ice_Coffee_Cup.png/100px-Decor_Ice_Coffee_Cup.png"
           },
           "mandarinDisplayName": "咖啡杯",
           "displayName": "Coffee Cup"
@@ -102,7 +103,8 @@
         "white",
         "purple",
         "rock",
-        "winged"
+        "winged",
+        "ice"
       ]
     },
     {
@@ -1083,7 +1085,7 @@
         "ice"
       ]
     },
-        {
+    {
       "category": {
         "id": "sushi-restaurant",
         "type": "regular",
@@ -1770,7 +1772,7 @@
         "winged"
       ]
     },
-        {
+    {
       "category": {
         "id": "university-college",
         "type": "regular",
@@ -1902,6 +1904,41 @@
         "rock",
         "winged",
         "ice"
+      ]
+    },
+    {
+      "category": {
+        "id": "stationery-store",
+        "type": "regular",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
+        "displayName": "Stationery Store",
+        "mandarinDisplayName": "文具店"
+      },
+      "variants": [
+        {
+          "id": "stationery",
+          "displayName": "Stationery",
+          "mandarinDisplayName": "文具",
+          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/b/b7/Decor_Red_Stationery.png/100px-Decor_Red_Stationery.png",
+          "imageUrls": {
+            "red": "https://pikmin.wiki.gallery/images/thumb/b/b7/Decor_Red_Stationery.png/100px-Decor_Red_Stationery.png",
+            "yellow": "https://pikmin.wiki.gallery/images/thumb/e/ea/Decor_Yellow_Stationery.png/95px-Decor_Yellow_Stationery.png",
+            "blue": "https://pikmin.wiki.gallery/images/thumb/9/95/Decor_Blue_Stationery.png/100px-Decor_Blue_Stationery.png",
+            "white": "https://pikmin.wiki.gallery/images/thumb/6/60/Decor_White_Stationery.png/100px-Decor_White_Stationery.png",
+            "purple": "https://pikmin.wiki.gallery/images/thumb/8/82/Decor_Purple_Stationery.png/100px-Decor_Purple_Stationery.png",
+            "rock": "https://pikmin.wiki.gallery/images/thumb/d/d7/Decor_Rock_Stationery.png/100px-Decor_Rock_Stationery.png",
+            "winged": "https://pikmin.wiki.gallery/images/thumb/7/73/Decor_Winged_Stationery.png/100px-Decor_Winged_Stationery.png"
+          }
+        }
+      ],
+      "availablePikminColors": [
+        "red",
+        "yellow",
+        "blue",
+        "white",
+        "purple",
+        "rock",
+        "winged"
       ]
     },
     {
@@ -2499,7 +2536,7 @@
         "winged"
       ]
     },
-        {
+    {
       "category": {
         "id": "reverse-valentine-s-day-sticker",
         "type": "special",
@@ -4129,41 +4166,6 @@
       ],
       "availablePikminColors": [
         "yellow"
-      ]
-    },
-    {
-      "category": {
-        "id": "stationery-store",
-        "type": "regular",
-        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
-        "displayName": "Stationery Store",
-        "mandarinDisplayName": "文具店"
-      },
-      "variants": [
-        {
-          "id": "stationery",
-          "displayName": "Stationery",
-          "mandarinDisplayName": "文具",
-          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/b/b7/Decor_Red_Stationery.png/100px-Decor_Red_Stationery.png",
-          "imageUrls": {
-            "red": "https://pikmin.wiki.gallery/images/thumb/b/b7/Decor_Red_Stationery.png/100px-Decor_Red_Stationery.png",
-            "yellow": "https://pikmin.wiki.gallery/images/thumb/e/ea/Decor_Yellow_Stationery.png/95px-Decor_Yellow_Stationery.png",
-            "blue": "https://pikmin.wiki.gallery/images/thumb/9/95/Decor_Blue_Stationery.png/100px-Decor_Blue_Stationery.png",
-            "white": "https://pikmin.wiki.gallery/images/thumb/6/60/Decor_White_Stationery.png/100px-Decor_White_Stationery.png",
-            "purple": "https://pikmin.wiki.gallery/images/thumb/8/82/Decor_Purple_Stationery.png/100px-Decor_Purple_Stationery.png",
-            "rock": "https://pikmin.wiki.gallery/images/thumb/d/d7/Decor_Rock_Stationery.png/100px-Decor_Rock_Stationery.png",
-            "winged": "https://pikmin.wiki.gallery/images/thumb/7/73/Decor_Winged_Stationery.png/100px-Decor_Winged_Stationery.png"
-          }
-        }
-      ],
-      "availablePikminColors": [
-        "red",
-        "yellow",
-        "blue",
-        "white",
-        "purple",
-        "rock",
-        "winged"
       ]
     }
   ]

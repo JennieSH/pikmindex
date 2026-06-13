@@ -443,7 +443,14 @@ def main():
     existing_by_id = {d["category"]["id"]: d for d in existing}
 
     for cat in new_cats:
-        existing.append(cat)
+        if cat["category"]["type"] == "regular":
+            last_regular = max(
+                (i for i, d in enumerate(existing) if d["category"]["type"] == "regular"),
+                default=-1,
+            )
+            existing.insert(last_regular + 1, cat)
+        else:
+            existing.append(cat)
         print(f"  + category: {cat['category']['displayName']}")
 
     for item in new_variants:
