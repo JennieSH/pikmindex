@@ -10,7 +10,7 @@ import {
   saveCollection,
   setStatus,
 } from "@/utils/collection";
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 import type { CollectionState, DecorData, Definition } from "@/types";
 
@@ -101,23 +101,31 @@ function App() {
       });
   }, []);
 
-  function handleToggle(
-    categoryId: string,
-    variantId: string,
-    color: string,
-    field: "collected" | "isElite",
-  ) {
-    setCollection((prev) => {
-      const current = getStatus(prev, categoryId, variantId, color);
-      const update: Partial<{ collected: boolean; isElite: boolean }> =
-        field === "collected" && current.collected
-          ? { collected: false, isElite: false }
-          : { [field]: !current[field] };
-      const next = setStatus(prev, categoryId, variantId, color, update);
-      saveCollection(next);
-      return next;
-    });
-  }
+  const saveTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
+  useEffect(() => {
+    clearTimeout(saveTimer.current);
+    saveTimer.current = setTimeout(() => saveCollection(collection), 500);
+    return () => clearTimeout(saveTimer.current);
+  }, [collection]);
+
+  const handleToggle = useCallback(
+    (
+      categoryId: string,
+      variantId: string,
+      color: string,
+      field: "collected" | "isElite",
+    ) => {
+      setCollection((prev) => {
+        const current = getStatus(prev, categoryId, variantId, color);
+        const update: Partial<{ collected: boolean; isElite: boolean }> =
+          field === "collected" && current.collected
+            ? { collected: false, isElite: false }
+            : { [field]: !current[field] };
+        return setStatus(prev, categoryId, variantId, color, update);
+      });
+    },
+    [],
+  );
 
   const totalProgress = useMemo(() => {
     if (!data) return { total: 0, collected: 0, elite: 0 };

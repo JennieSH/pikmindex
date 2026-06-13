@@ -1,5 +1,5 @@
-import type { CollectionState, Variant } from "@/types";
-import { getStatus } from "@/utils/collection";
+import { memo } from "react";
+import type { Variant } from "@/types";
 
 const COLOR_DOT: Record<string, string> = {
   red: "bg-red",
@@ -16,7 +16,8 @@ type Props = {
   variant: Variant;
   color: string;
   categoryId: string;
-  collection: CollectionState;
+  collected: boolean;
+  isElite: boolean;
   onToggle: (
     categoryId: string,
     variantId: string,
@@ -25,22 +26,16 @@ type Props = {
   ) => void;
 };
 
-export function VariantCard({
+export const VariantCard = memo(function VariantCard({
   variant,
   color,
   categoryId,
-  collection,
+  collected,
+  isElite,
   onToggle,
 }: Props) {
   const imageUrl = variant.imageUrls[color];
   if (!imageUrl) return null;
-
-  const { collected, isElite } = getStatus(
-    collection,
-    categoryId,
-    variant.id,
-    color,
-  );
 
   return (
     <div
@@ -98,4 +93,4 @@ export function VariantCard({
       </div>
     </div>
   );
-}
+});
