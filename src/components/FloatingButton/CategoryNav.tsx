@@ -1,8 +1,9 @@
-import { useState } from "react";
-import { Icon } from "@iconify/react";
-import type { CollectionState, Definition } from "@/types";
 import { NavSection } from "@/components/FloatingButton/NavSection";
+import { Icon } from "@iconify/react";
+import { useEffect, useRef, useState } from "react";
+import { useLocation, useNavigate } from "react-router-dom";
 
+import type { CollectionState, Definition } from "@/types";
 type Tab = "regular" | "special";
 
 type Props = {
@@ -13,8 +14,21 @@ type Props = {
 export function CategoryNav({ definitions, collection }: Props) {
   const [open, setOpen] = useState(false);
   const [activeTab, setActiveTab] = useState<Tab>("regular");
+  const navigate = useNavigate();
+  const { hash } = useLocation();
+  const initialHash = useRef(hash);
+  const hasScrolled = useRef(false);
+
+  useEffect(() => {
+    if (hasScrolled.current || definitions.length === 0) return;
+    const id = initialHash.current.slice(1);
+    if (!id) return;
+    hasScrolled.current = true;
+    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+  }, [definitions]);
 
   function scrollToCategory(id: string) {
+    navigate(`#${id}`);
     document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
     setOpen(false);
   }

@@ -54,7 +54,7 @@ export function CategorySection({ definition, collection, onToggle }: Props) {
   }, [collection, variants, availablePikminColors, category.id]);
 
   return (
-    <section id={category.id}>
+    <section id={category.id} className="scroll-mt-28">
       <CategoryHeader
         category={category}
         progress={progress}
