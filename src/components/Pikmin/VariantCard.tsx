@@ -80,6 +80,7 @@ export function VariantCard({
         <img
           src={imageUrl}
           alt={`${variant.mandarinDisplayName} (${color})`}
+          loading="lazy"
           className={`max-w-full max-h-full object-contain transition-all ${collected ? "" : "grayscale opacity-50"}`}
         />
       </div>

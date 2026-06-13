@@ -23,6 +23,7 @@ export function CategoryHeader({ category, progress, isOpen, onClick }: Props) {
       <img
         src={category.icon}
         alt={category.displayName}
+        loading="lazy"
         className="w-8 h-8 shrink-0 object-contain"
         style={{ opacity: 0.5 }}
       />

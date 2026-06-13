@@ -88,6 +88,7 @@ export function NavSection({
                   <img
                     src={category.icon}
                     alt={category.displayName}
+                    loading="lazy"
                     className="w-6 h-6 object-contain"
                     style={{ opacity: 0.6 }}
                   />
