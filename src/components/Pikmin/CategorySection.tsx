@@ -33,7 +33,7 @@ export function CategorySection({ definition, collection, onToggle }: Props) {
         if (getStatus(collection, category.id, variant.id, color).collected) collected++;
       }
     }
-    return total === 0 || collected < total;
+    return collected > 0 && collected < total;
   });
 
   const normalVariants = variants.filter((v) => !v.id.includes("rare"));
