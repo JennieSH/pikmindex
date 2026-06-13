@@ -154,7 +154,7 @@ function App() {
 
   return (
     <div className="min-h-screen bg-cream-50 text-text-primary">
-      <header className="bg-green-700 px-6 py-5 flex items-center justify-between gap-4">
+      <header className="bg-linear-to-br from-green-500 to-green-700 px-6 py-5 flex items-center justify-between gap-4">
         <div>
           <h1 className="text-xl font-semibold text-green-50 tracking-wide">
             Pikmin Decor Dex
@@ -175,7 +175,8 @@ function App() {
         )}
       </header>
 
-      <div className="sticky top-0 z-10 bg-cream-50/90 backdrop-blur border-b border-green-200 px-6 py-3 space-y-2">
+      <div className="sticky top-0 z-10">
+        <div className="bg-white/95 backdrop-blur border-b border-green-100 px-6 py-3 space-y-2">
         <div className="max-w-2xl mx-auto relative">
           <svg
             className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-text-muted pointer-events-none"
@@ -221,6 +222,8 @@ function App() {
             </button>
           )}
         </div>
+        </div>
+        <div className="h-6 bg-linear-to-b from-cream-50 to-transparent pointer-events-none" />
       </div>
 
       <main className="max-w-5xl mx-auto px-6 py-8 space-y-10">

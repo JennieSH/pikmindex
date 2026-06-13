@@ -2,19 +2,19 @@
 @import "./reset.css";
 
 @theme {
-  --color-green-50: #E8F5E1;
-  --color-green-200: #B8E8BA;
-  --color-green-400: #6CC96F;
-  --color-green-500: #3DAA43;
-  --color-green-700: #2A7A2E;
+  --color-green-50: #E4F4EC;
+  --color-green-200: #9EDAB4;
+  --color-green-400: #3BBB72;
+  --color-green-500: #229658;
+  --color-green-700: #156A3E;
 
-  --color-cream-50: #F6F9E8;
-  --color-cream-100: #EEF5D4;
-  --color-cream-200: #D4EDAA;
+  --color-cream-50: #EEF8F2;
+  --color-cream-100: #DFF0E7;
+  --color-cream-200: #BFE0CD;
 
-  --color-text-primary: #1B4D1E;
-  --color-text-secondary: #4A7B4E;
-  --color-text-muted: #737300;
+  --color-text-primary: #1B4535;
+  --color-text-secondary: #3A7055;
+  --color-text-muted: #6A8272;
 
   --color-red: #E53935;
   --color-blue: #1565C0;
