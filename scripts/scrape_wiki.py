@@ -34,7 +34,7 @@ COLOR_ORDER = ["red", "yellow", "blue", "white", "purple", "rock", "winged", "ic
 
 # "A Red Restaurant Decor Pikmin with Chef Hat (Rare) decor from Pikmin Bloom."
 ALT_DECOR = re.compile(
-    r"^A (\w+) (.+?) Decor Pikmin with (.+?) decor from Pikmin Bloom"
+    r"^An? (\w+) (.+?) Decor Pikmin with (.+?) decor from Pikmin Bloom"
 )
 # "Restaurant Decor Pikmin icon in Pikmin Bloom."
 ALT_ICON = re.compile(r"^(.+?) (?:Decor Pikmin )?icon (?:in|from) Pikmin Bloom")
@@ -111,6 +111,11 @@ def make_variant(name: str, color_urls: dict) -> dict:
         "imageUrl": first,
         "imageUrls": {c: color_urls[c] for c in COLOR_ORDER if c in color_urls},
     }
+
+
+def _refresh_available_colors(cat_entry: dict) -> None:
+    all_colors = {c for v in cat_entry["variants"] for c in v.get("imageUrls", {}).keys()}
+    cat_entry["availablePikminColors"] = [c for c in COLOR_ORDER if c in all_colors]
 
 
 def make_category(name: str, cat_type: str, icon: str, variants_data: dict) -> dict:
@@ -341,7 +346,7 @@ class SpecialParser(HTMLParser):
 
 def diff(wiki: list[dict], existing: list[dict]):
     existing_by_id = {d["category"]["id"]: d for d in existing}
-    new_cats, new_variants = [], []
+    new_cats, new_variants, updated_variants = [], [], []
 
     for entry in wiki:
         cat_id = entry["category"]["id"]
@@ -349,6 +354,7 @@ def diff(wiki: list[dict], existing: list[dict]):
             new_cats.append(entry)
         else:
             existing_variants = existing_by_id[cat_id]["variants"]
+            existing_by_variant_id = {v["id"]: v for v in existing_variants}
             known_ids = {v["id"] for v in existing_variants}
             known_names = {v["displayName"].lower().strip() for v in existing_variants}
             known_primary_images = {
@@ -361,22 +367,39 @@ def diff(wiki: list[dict], existing: list[dict]):
                 if url
             }
             cat_display = entry["category"]["displayName"].lower().strip()
-            fresh = [
-                v for v in entry["variants"]
-                if v["id"] not in known_ids
-                and v["displayName"].lower().strip() not in known_names
-                and v.get("imageUrl", "") not in known_primary_images
-                and not any(
-                    url in known_color_images
-                    for url in v.get("imageUrls", {}).values()
-                )
-                # Skip parser artifact: variant name = category name but category already
-                # has other variants (unlabeled-row fallback in SpecialParser)
-                and not (
-                    v["displayName"].lower().strip() == cat_display
-                    and len(existing_variants) > 0
-                )
-            ]
+            fresh = []
+            for v in entry["variants"]:
+                if v["id"] in known_ids:
+                    # Check if existing variant gained new colors
+                    existing_v = existing_by_variant_id[v["id"]]
+                    existing_colors = set(existing_v.get("imageUrls", {}).keys())
+                    new_colors = {
+                        c: url for c, url in v.get("imageUrls", {}).items()
+                        if c not in existing_colors
+                    }
+                    if new_colors:
+                        updated_variants.append({
+                            "cat_id": cat_id,
+                            "cat_name": entry["category"]["displayName"],
+                            "variant_id": v["id"],
+                            "variant_name": v["displayName"],
+                            "new_colors": new_colors,
+                        })
+                elif (
+                    v["displayName"].lower().strip() not in known_names
+                    and v.get("imageUrl", "") not in known_primary_images
+                    and not any(
+                        url in known_color_images
+                        for url in v.get("imageUrls", {}).values()
+                    )
+                    # Skip parser artifact: variant name = category name but category already
+                    # has other variants (unlabeled-row fallback in SpecialParser)
+                    and not (
+                        v["displayName"].lower().strip() == cat_display
+                        and len(existing_variants) > 0
+                    )
+                ):
+                    fresh.append(v)
             if fresh:
                 new_variants.append({
                     "cat_id": cat_id,
@@ -384,7 +407,7 @@ def diff(wiki: list[dict], existing: list[dict]):
                     "variants": fresh,
                 })
 
-    return new_cats, new_variants
+    return new_cats, new_variants, updated_variants
 
 
 # ── Main ──────────────────────────────────────────────────────────────────────
@@ -409,9 +432,9 @@ def main():
     special_entries = q.result()
     print(f"  → {len(special_entries)} special categories")
 
-    new_cats, new_variants = diff(regular_entries + special_entries, existing)
+    new_cats, new_variants, updated_variants = diff(regular_entries + special_entries, existing)
 
-    if not new_cats and not new_variants:
+    if not new_cats and not new_variants and not updated_variants:
         print("\n✓ No new entries — decor.json is up to date.")
         return
 
@@ -434,6 +457,15 @@ def main():
             for v in item["variants"]:
                 print(f"        + {v['displayName']}  [{', '.join(v['imageUrls'])}]")
 
+    if updated_variants:
+        print(f"\n{'═'*52}")
+        print(f"  NEW COLORS IN EXISTING VARIANTS ({len(updated_variants)})")
+        print(f"{'═'*52}")
+        for item in updated_variants:
+            colors = ", ".join(item["new_colors"].keys())
+            print(f"  {item['cat_name']} / {item['variant_name']}  (id: {item['variant_id']})")
+            print(f"        + colors: {colors}")
+
     if not apply_mode:
         print("\nRun with --apply to update decor.json.")
         print("NOTE: New entries will have empty mandarinDisplayName — fill in manually.")
@@ -454,9 +486,23 @@ def main():
         print(f"  + category: {cat['category']['displayName']}")
 
     for item in new_variants:
-        existing_by_id[item["cat_id"]]["variants"].extend(item["variants"])
+        cat_entry = existing_by_id[item["cat_id"]]
+        cat_entry["variants"].extend(item["variants"])
+        _refresh_available_colors(cat_entry)
         names = ", ".join(v["displayName"] for v in item["variants"])
         print(f"  + variants in {item['cat_name']}: {names}")
+
+    for item in updated_variants:
+        cat_entry = existing_by_id[item["cat_id"]]
+        for v in cat_entry["variants"]:
+            if v["id"] == item["variant_id"]:
+                v["imageUrls"].update(item["new_colors"])
+                # Re-order imageUrls by COLOR_ORDER
+                v["imageUrls"] = {c: v["imageUrls"][c] for c in COLOR_ORDER if c in v["imageUrls"]}
+                colors = ", ".join(item["new_colors"].keys())
+                print(f"  ~ updated colors in {item['cat_name']} / {item['variant_name']}: +{colors}")
+                break
+        _refresh_available_colors(cat_entry)
 
     with open(DECOR_JSON, "w", encoding="utf-8") as f:
         json.dump(current_data, f, ensure_ascii=False, indent=2)
