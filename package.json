@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "scrape": "python3 scripts/scrape_wiki.py",
+    "scrape:apply": "python3 scripts/scrape_wiki.py --apply"
   },
   "dependencies": {
     "@iconify/react": "^6.0.2",
