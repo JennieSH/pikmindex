@@ -2,6 +2,7 @@ import "./App.css";
 
 import { CategoryNav } from "@/components/FloatingButton/CategoryNav";
 import { ScrollToTop } from "@/components/FloatingButton/ScrollToTop";
+import { Footer } from "@/components/Footer";
 import { CategorySection } from "@/components/Pikmin/CategorySection";
 import {
   getStatus,
@@ -244,6 +245,7 @@ function App() {
           />
         ))}
       </main>
+      <Footer />
       <ScrollToTop />
       <CategoryNav
         definitions={data?.definitions ?? []}
