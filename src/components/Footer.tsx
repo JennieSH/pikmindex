@@ -1,6 +1,6 @@
 export function Footer() {
   return (
-    <footer className="max-w-5xl mx-auto px-6 pt-4 pb-28 text-xs leading-relaxed text-text-muted">
+    <footer className="max-w-5xl mx-auto px-6 pt-4 pb-28 text-center text-xs leading-relaxed text-text-muted">
       <p>
         非官方粉絲作品，與 Nintendo、Niantic、Scopely
         無關。遊戲圖片與名稱的權利屬於各權利人。
