@@ -91,7 +91,7 @@ function App() {
   }
 
   useEffect(() => {
-    fetch("/data/decor.json")
+    fetch(`${import.meta.env.BASE_URL}data/decor.json`)
       .then((r) => r.json())
       .then((json: DecorData) => {
         setData(json);
