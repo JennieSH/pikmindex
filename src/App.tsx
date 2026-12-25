@@ -2,6 +2,7 @@ import "./App.css";
 
 import { CategoryNav } from "@/components/FloatingButton/CategoryNav";
 import { ScrollToTop } from "@/components/FloatingButton/ScrollToTop";
+import { BackupControls } from "@/components/BackupControls";
 import { Footer } from "@/components/Footer";
 import { CategorySection } from "@/components/Pikmin/CategorySection";
 import {
@@ -163,7 +164,7 @@ function App() {
           <p className="text-green-400 text-sm mt-0.5">飾品皮克敏收藏</p>
         </div>
         {data && (
-          <div className="text-right shrink-0">
+          <div className="flex flex-col items-end shrink-0">
             <p className="text-green-50 text-sm font-medium tabular-nums">
               {totalProgress.collected} / {totalProgress.total}
             </p>
@@ -172,6 +173,9 @@ function App() {
                 ★ {totalProgress.elite}
               </p>
             )}
+            <div className="mt-2">
+              <BackupControls collection={collection} onImport={setCollection} />
+            </div>
           </div>
         )}
       </header>
