@@ -211,7 +211,8 @@
             "white": "https://pikmin.wiki.gallery/images/thumb/a/a4/Decor_White_Toothbrush.png/100px-Decor_White_Toothbrush.png",
             "purple": "https://pikmin.wiki.gallery/images/thumb/a/a5/Decor_Purple_Toothbrush.png/95px-Decor_Purple_Toothbrush.png",
             "rock": "https://pikmin.wiki.gallery/images/thumb/3/3d/Decor_Rock_Toothbrush.png/100px-Decor_Rock_Toothbrush.png",
-            "winged": "https://pikmin.wiki.gallery/images/thumb/9/93/Decor_Winged_Toothbrush.png/100px-Decor_Winged_Toothbrush.png"
+            "winged": "https://pikmin.wiki.gallery/images/thumb/9/93/Decor_Winged_Toothbrush.png/100px-Decor_Winged_Toothbrush.png",
+            "ice": "https://pikmin.wiki.gallery/images/thumb/a/ad/Decor_Ice_Toothbrush.png/100px-Decor_Ice_Toothbrush.png"
           },
           "mandarinDisplayName": "牙刷",
           "displayName": "Toothbrush"
@@ -228,7 +229,8 @@
             "white": "https://pikmin.wiki.gallery/images/thumb/a/a4/Decor_White_Toothbrush_%28Rare%29.png/100px-Decor_White_Toothbrush_%28Rare%29.png",
             "purple": "https://pikmin.wiki.gallery/images/thumb/a/af/Decor_Purple_Toothbrush_%28Rare%29.png/91px-Decor_Purple_Toothbrush_%28Rare%29.png",
             "rock": "https://pikmin.wiki.gallery/images/thumb/2/21/Decor_Rock_Toothbrush_%28Rare%29.png/97px-Decor_Rock_Toothbrush_%28Rare%29.png",
-            "winged": "https://pikmin.wiki.gallery/images/thumb/7/77/Decor_Winged_Toothbrush_%28Rare%29.png/100px-Decor_Winged_Toothbrush_%28Rare%29.png"
+            "winged": "https://pikmin.wiki.gallery/images/thumb/7/77/Decor_Winged_Toothbrush_%28Rare%29.png/100px-Decor_Winged_Toothbrush_%28Rare%29.png",
+            "ice": "https://pikmin.wiki.gallery/images/thumb/6/6b/Decor_Ice_Toothbrush_%28Rare%29.png/86px-Decor_Ice_Toothbrush_%28Rare%29.png"
           }
         }
       ],
@@ -239,7 +241,8 @@
         "white",
         "purple",
         "rock",
-        "winged"
+        "winged",
+        "ice"
       ]
     },
     {
@@ -317,6 +320,38 @@
           },
           "mandarinDisplayName": "橡栗",
           "displayName": "Acorn"
+        },
+        {
+          "id": "acorn-rare",
+          "displayName": "Acorn (Rare)",
+          "mandarinDisplayName": "橡栗 (稀有)",
+          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/c/ca/Decor_Red_Acorn_%28Rare%29.png/77px-Decor_Red_Acorn_%28Rare%29.png",
+          "imageUrls": {
+            "red": "https://pikmin.wiki.gallery/images/thumb/c/ca/Decor_Red_Acorn_%28Rare%29.png/77px-Decor_Red_Acorn_%28Rare%29.png",
+            "yellow": "https://pikmin.wiki.gallery/images/thumb/c/ce/Decor_Yellow_Acorn_%28Rare%29.png/83px-Decor_Yellow_Acorn_%28Rare%29.png",
+            "blue": "https://pikmin.wiki.gallery/images/thumb/1/12/Decor_Blue_Acorn_%28Rare%29.png/85px-Decor_Blue_Acorn_%28Rare%29.png",
+            "white": "https://pikmin.wiki.gallery/images/thumb/8/81/Decor_White_Acorn_%28Rare%29.png/80px-Decor_White_Acorn_%28Rare%29.png",
+            "purple": "https://pikmin.wiki.gallery/images/thumb/3/34/Decor_Purple_Acorn_%28Rare%29.png/95px-Decor_Purple_Acorn_%28Rare%29.png",
+            "rock": "https://pikmin.wiki.gallery/images/thumb/4/4b/Decor_Rock_Acorn_%28Rare%29.png/100px-Decor_Rock_Acorn_%28Rare%29.png",
+            "winged": "https://pikmin.wiki.gallery/images/thumb/5/54/Decor_Winged_Acorn_%28Rare%29.png/76px-Decor_Winged_Acorn_%28Rare%29.png",
+            "ice": "https://pikmin.wiki.gallery/images/thumb/6/6f/Decor_Ice_Acorn_%28Rare%29.png/81px-Decor_Ice_Acorn_%28Rare%29.png"
+          }
+        },
+        {
+          "id": "stag-beetle-rare",
+          "displayName": "Stag Beetle (Rare)",
+          "mandarinDisplayName": "鍬形蟲 (稀有)",
+          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/8/88/Decor_Red_Stag_Beetle_%28Rare%29.png/100px-Decor_Red_Stag_Beetle_%28Rare%29.png",
+          "imageUrls": {
+            "red": "https://pikmin.wiki.gallery/images/thumb/8/88/Decor_Red_Stag_Beetle_%28Rare%29.png/100px-Decor_Red_Stag_Beetle_%28Rare%29.png",
+            "yellow": "https://pikmin.wiki.gallery/images/thumb/9/99/Decor_Yellow_Stag_Beetle_%28Rare%29.png/100px-Decor_Yellow_Stag_Beetle_%28Rare%29.png",
+            "blue": "https://pikmin.wiki.gallery/images/thumb/f/f2/Decor_Blue_Stag_Beetle_%28Rare%29.png/100px-Decor_Blue_Stag_Beetle_%28Rare%29.png",
+            "white": "https://pikmin.wiki.gallery/images/thumb/6/62/Decor_White_Stag_Beetle_%28Rare%29.png/100px-Decor_White_Stag_Beetle_%28Rare%29.png",
+            "purple": "https://pikmin.wiki.gallery/images/thumb/b/b2/Decor_Purple_Stag_Beetle_%28Rare%29.png/96px-Decor_Purple_Stag_Beetle_%28Rare%29.png",
+            "rock": "https://pikmin.wiki.gallery/images/thumb/4/45/Decor_Rock_Stag_Beetle_%28Rare%29.png/85px-Decor_Rock_Stag_Beetle_%28Rare%29.png",
+            "winged": "https://pikmin.wiki.gallery/images/thumb/9/91/Decor_Winged_Stag_Beetle_%28Rare%29.png/100px-Decor_Winged_Stag_Beetle_%28Rare%29.png",
+            "ice": "https://pikmin.wiki.gallery/images/thumb/4/45/Decor_Ice_Stag_Beetle_%28Rare%29.png/79px-Decor_Ice_Stag_Beetle_%28Rare%29.png"
+          }
         }
       ],
       "availablePikminColors": [
@@ -471,8 +506,24 @@
             "rock": "https://pikmin.wiki.gallery/images/thumb/8/88/Decor_Rock_Toy_Airplane.png/100px-Decor_Rock_Toy_Airplane.png",
             "winged": "https://pikmin.wiki.gallery/images/thumb/f/fd/Decor_Winged_Toy_Airplane.png/100px-Decor_Winged_Toy_Airplane.png"
           },
-          "mandarinDisplayName": "玩具飛機",
+          "mandarinDisplayName": "飛機玩具",
           "displayName": "Toy Airplane"
+        },
+        {
+          "id": "luggage-tag",
+          "displayName": "Luggage Tag",
+          "mandarinDisplayName": "機場行李吊牌",
+          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/1/1e/Decor_Red_Luggage_Tag.png/77px-Decor_Red_Luggage_Tag.png",
+          "imageUrls": {
+            "red": "https://pikmin.wiki.gallery/images/thumb/1/1e/Decor_Red_Luggage_Tag.png/77px-Decor_Red_Luggage_Tag.png",
+            "yellow": "https://pikmin.wiki.gallery/images/thumb/6/66/Decor_Yellow_Luggage_Tag.png/95px-Decor_Yellow_Luggage_Tag.png",
+            "blue": "https://pikmin.wiki.gallery/images/thumb/5/53/Decor_Blue_Luggage_Tag.png/76px-Decor_Blue_Luggage_Tag.png",
+            "white": "https://pikmin.wiki.gallery/images/thumb/9/91/Decor_White_Luggage_Tag.png/97px-Decor_White_Luggage_Tag.png",
+            "purple": "https://pikmin.wiki.gallery/images/thumb/e/eb/Decor_Purple_Luggage_Tag.png/84px-Decor_Purple_Luggage_Tag.png",
+            "rock": "https://pikmin.wiki.gallery/images/thumb/e/ec/Decor_Rock_Luggage_Tag.png/100px-Decor_Rock_Luggage_Tag.png",
+            "winged": "https://pikmin.wiki.gallery/images/thumb/8/8f/Decor_Winged_Luggage_Tag.png/100px-Decor_Winged_Luggage_Tag.png",
+            "ice": "https://pikmin.wiki.gallery/images/thumb/5/5b/Decor_Ice_Luggage_Tag.png/96px-Decor_Ice_Luggage_Tag.png"
+          }
         }
       ],
       "availablePikminColors": [
@@ -482,7 +533,8 @@
         "white",
         "purple",
         "rock",
-        "winged"
+        "winged",
+        "ice"
       ]
     },
     {
@@ -519,7 +571,8 @@
             "white": "https://pikmin.wiki.gallery/images/thumb/b/be/Decor_White_Ticket.png/100px-Decor_White_Ticket.png",
             "purple": "https://pikmin.wiki.gallery/images/thumb/f/f9/Decor_Purple_Ticket.png/90px-Decor_Purple_Ticket.png",
             "rock": "https://pikmin.wiki.gallery/images/thumb/4/42/Decor_Rock_Ticket.png/100px-Decor_Rock_Ticket.png",
-            "winged": "https://pikmin.wiki.gallery/images/thumb/d/dc/Decor_Winged_Ticket.png/100px-Decor_Winged_Ticket.png"
+            "winged": "https://pikmin.wiki.gallery/images/thumb/d/dc/Decor_Winged_Ticket.png/100px-Decor_Winged_Ticket.png",
+            "ice": "https://pikmin.wiki.gallery/images/thumb/0/00/Decor_Ice_Ticket.png/100px-Decor_Ice_Ticket.png"
           },
           "mandarinDisplayName": "票券",
           "displayName": "Ticket"
@@ -545,7 +598,8 @@
             "white": "https://pikmin.wiki.gallery/images/thumb/3/33/Decor_White_Ticket_%28Rare%29.png/100px-Decor_White_Ticket_%28Rare%29.png",
             "purple": "https://pikmin.wiki.gallery/images/thumb/9/96/Decor_Purple_Ticket_%28Rare%29.png/90px-Decor_Purple_Ticket_%28Rare%29.png",
             "rock": "https://pikmin.wiki.gallery/images/thumb/d/d4/Decor_Rock_Ticket_%28Rare%29.png/100px-Decor_Rock_Ticket_%28Rare%29.png",
-            "winged": "https://pikmin.wiki.gallery/images/thumb/9/99/Decor_Winged_Ticket_%28Rare%29.png/100px-Decor_Winged_Ticket_%28Rare%29.png"
+            "winged": "https://pikmin.wiki.gallery/images/thumb/9/99/Decor_Winged_Ticket_%28Rare%29.png/100px-Decor_Winged_Ticket_%28Rare%29.png",
+            "ice": "https://pikmin.wiki.gallery/images/thumb/3/3d/Decor_Ice_Ticket_%28Rare%29.png/100px-Decor_Ice_Ticket_%28Rare%29.png"
           }
         }
       ],
@@ -556,7 +610,8 @@
         "white",
         "purple",
         "rock",
-        "winged"
+        "winged",
+        "ice"
       ]
     },
     {
@@ -783,6 +838,22 @@
           },
           "mandarinDisplayName": "法國麵包",
           "displayName": "Baguette"
+        },
+        {
+          "id": "pastry",
+          "displayName": "Pastry",
+          "mandarinDisplayName": "糕點",
+          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/e/eb/Decor_Red_Pastry.png/100px-Decor_Red_Pastry.png",
+          "imageUrls": {
+            "red": "https://pikmin.wiki.gallery/images/thumb/e/eb/Decor_Red_Pastry.png/100px-Decor_Red_Pastry.png",
+            "yellow": "https://pikmin.wiki.gallery/images/thumb/2/23/Decor_Yellow_Pastry.png/100px-Decor_Yellow_Pastry.png",
+            "blue": "https://pikmin.wiki.gallery/images/thumb/9/9a/Decor_Blue_Pastry.png/100px-Decor_Blue_Pastry.png",
+            "white": "https://pikmin.wiki.gallery/images/thumb/3/38/Decor_White_Pastry.png/100px-Decor_White_Pastry.png",
+            "purple": "https://pikmin.wiki.gallery/images/thumb/7/73/Decor_Purple_Pastry.png/95px-Decor_Purple_Pastry.png",
+            "rock": "https://pikmin.wiki.gallery/images/thumb/b/b4/Decor_Rock_Pastry.png/100px-Decor_Rock_Pastry.png",
+            "winged": "https://pikmin.wiki.gallery/images/thumb/8/80/Decor_Winged_Pastry.png/100px-Decor_Winged_Pastry.png",
+            "ice": "https://pikmin.wiki.gallery/images/thumb/5/52/Decor_Ice_Pastry.png/100px-Decor_Ice_Pastry.png"
+          }
         }
       ],
       "availablePikminColors": [
@@ -1191,7 +1262,8 @@
             "white": "https://pikmin.wiki.gallery/images/thumb/a/a8/Decor_White_Ball_Keychain.png/100px-Decor_White_Ball_Keychain.png",
             "purple": "https://pikmin.wiki.gallery/images/thumb/3/31/Decor_Purple_Ball_Keychain.png/100px-Decor_Purple_Ball_Keychain.png",
             "rock": "https://pikmin.wiki.gallery/images/thumb/6/6e/Decor_Rock_Ball_Keychain.png/93px-Decor_Rock_Ball_Keychain.png",
-            "winged": "https://pikmin.wiki.gallery/images/thumb/4/44/Decor_Winged_Ball_Keychain.png/100px-Decor_Winged_Ball_Keychain.png"
+            "winged": "https://pikmin.wiki.gallery/images/thumb/4/44/Decor_Winged_Ball_Keychain.png/100px-Decor_Winged_Ball_Keychain.png",
+            "ice": "https://pikmin.wiki.gallery/images/thumb/9/9c/Decor_Ice_Ball_Keychain.png/72px-Decor_Ice_Ball_Keychain.png"
           },
           "mandarinDisplayName": "體育館鑰匙圈",
           "displayName": "Ball Keychain"
@@ -1208,7 +1280,8 @@
             "white": "https://pikmin.wiki.gallery/images/thumb/6/61/Decor_White_Ball_Keychain_%28Rare%29.png/100px-Decor_White_Ball_Keychain_%28Rare%29.png",
             "purple": "https://pikmin.wiki.gallery/images/thumb/f/fa/Decor_Purple_Ball_Keychain_%28Rare%29.png/100px-Decor_Purple_Ball_Keychain_%28Rare%29.png",
             "rock": "https://pikmin.wiki.gallery/images/thumb/b/b1/Decor_Rock_Ball_Keychain_%28Rare%29.png/93px-Decor_Rock_Ball_Keychain_%28Rare%29.png",
-            "winged": "https://pikmin.wiki.gallery/images/thumb/f/f4/Decor_Winged_Ball_Keychain_%28Rare%29.png/100px-Decor_Winged_Ball_Keychain_%28Rare%29.png"
+            "winged": "https://pikmin.wiki.gallery/images/thumb/f/f4/Decor_Winged_Ball_Keychain_%28Rare%29.png/100px-Decor_Winged_Ball_Keychain_%28Rare%29.png",
+            "ice": "https://pikmin.wiki.gallery/images/thumb/e/ef/Decor_Ice_Ball_Keychain_%28Rare%29.png/72px-Decor_Ice_Ball_Keychain_%28Rare%29.png"
           }
         }
       ],
@@ -1219,7 +1292,8 @@
         "white",
         "purple",
         "rock",
-        "winged"
+        "winged",
+        "ice"
       ]
     },
     {
@@ -1999,9 +2073,9 @@
       ],
       "availablePikminColors": [
         "red",
+        "yellow",
         "blue",
-        "purple",
-        "yellow"
+        "purple"
       ]
     },
     {
@@ -2344,7 +2418,7 @@
         "id": "halloween-light",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
-        "mandarinDisplayName": "萬聖節燈籠",
+        "mandarinDisplayName": "萬聖節燈",
         "displayName": "Halloween Light"
       },
       "variants": [
@@ -2359,7 +2433,7 @@
             "rock": "https://pikmin.wiki.gallery/images/thumb/c/ca/Decor_Rock_Halloween_Light.png/150px-Decor_Rock_Halloween_Light.png",
             "winged": "https://pikmin.wiki.gallery/images/thumb/b/b7/Decor_Winged_Halloween_Light.png/127px-Decor_Winged_Halloween_Light.png"
           },
-          "mandarinDisplayName": "萬聖節燈籠",
+          "mandarinDisplayName": "萬聖節燈",
           "displayName": "Halloween Light"
         }
       ],
@@ -3379,6 +3453,7 @@
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/c/c3/Decor_Red_Rosette.png/100px-Decor_Red_Rosette.png",
             "yellow": "https://pikmin.wiki.gallery/images/thumb/f/f9/Decor_Yellow_Rosette.png/100px-Decor_Yellow_Rosette.png",
+            "blue": "https://pikmin.wiki.gallery/images/thumb/8/89/Decor_Blue_Rosette.png/100px-Decor_Blue_Rosette.png",
             "purple": "https://pikmin.wiki.gallery/images/thumb/c/c4/Decor_Purple_Rosette.png/100px-Decor_Purple_Rosette.png"
           },
           "mandarinDisplayName": "緞帶花飾",
@@ -3388,6 +3463,7 @@
       "availablePikminColors": [
         "red",
         "yellow",
+        "blue",
         "purple"
       ]
     },
@@ -3396,7 +3472,7 @@
         "id": "3rd-anniversary-cupcake",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
-        "mandarinDisplayName": "三週年紀念紙杯蛋糕",
+        "mandarinDisplayName": "三週年紀念杯子蛋糕",
         "displayName": "3rd Anniversary Cupcake"
       },
       "variants": [
@@ -3411,7 +3487,7 @@
             "rock": "https://pikmin.wiki.gallery/images/thumb/0/05/Decor_Rock_3rd_Anniversary_Cupcake.png/150px-Decor_Rock_3rd_Anniversary_Cupcake.png",
             "winged": "https://pikmin.wiki.gallery/images/thumb/f/f8/Decor_Winged_3rd_Anniversary_Cupcake.png/106px-Decor_Winged_3rd_Anniversary_Cupcake.png"
           },
-          "mandarinDisplayName": "三週年紀念紙杯蛋糕",
+          "mandarinDisplayName": "三週年紀念杯子蛋糕",
           "displayName": "3rd Anniversary Cupcake"
         }
       ],
@@ -3686,7 +3762,8 @@
             "white": "https://pikmin.wiki.gallery/images/thumb/a/aa/Decor_White_Shaved_Ice.png/69px-Decor_White_Shaved_Ice.png",
             "purple": "https://pikmin.wiki.gallery/images/thumb/8/8e/Decor_Purple_Shaved_Ice.png/100px-Decor_Purple_Shaved_Ice.png",
             "rock": "https://pikmin.wiki.gallery/images/thumb/0/01/Decor_Rock_Shaved_Ice.png/100px-Decor_Rock_Shaved_Ice.png",
-            "winged": "https://pikmin.wiki.gallery/images/thumb/1/1f/Decor_Winged_Shaved_Ice.png/91px-Decor_Winged_Shaved_Ice.png"
+            "winged": "https://pikmin.wiki.gallery/images/thumb/1/1f/Decor_Winged_Shaved_Ice.png/91px-Decor_Winged_Shaved_Ice.png",
+            "ice": "https://pikmin.wiki.gallery/images/thumb/5/55/Decor_Ice_Shaved_Ice.png/100px-Decor_Ice_Shaved_Ice.png"
           },
           "mandarinDisplayName": "刨冰",
           "displayName": "Shaved Ice"
@@ -3699,7 +3776,8 @@
         "white",
         "purple",
         "rock",
-        "winged"
+        "winged",
+        "ice"
       ]
     },
     {
@@ -3721,7 +3799,8 @@
             "white": "https://pikmin.wiki.gallery/images/thumb/7/78/Decor_White_Mooncake.png/64px-Decor_White_Mooncake.png",
             "purple": "https://pikmin.wiki.gallery/images/thumb/3/3f/Decor_Purple_Mooncake.png/100px-Decor_Purple_Mooncake.png",
             "rock": "https://pikmin.wiki.gallery/images/thumb/f/f7/Decor_Rock_Mooncake.png/72px-Decor_Rock_Mooncake.png",
-            "winged": "https://pikmin.wiki.gallery/images/thumb/1/19/Decor_Winged_Mooncake.png/100px-Decor_Winged_Mooncake.png"
+            "winged": "https://pikmin.wiki.gallery/images/thumb/1/19/Decor_Winged_Mooncake.png/100px-Decor_Winged_Mooncake.png",
+            "ice": "https://pikmin.wiki.gallery/images/thumb/f/f4/Decor_Ice_Mooncake.png/100px-Decor_Ice_Mooncake.png"
           },
           "mandarinDisplayName": "月餅",
           "displayName": "Mooncake"
@@ -3734,7 +3813,8 @@
         "white",
         "purple",
         "rock",
-        "winged"
+        "winged",
+        "ice"
       ]
     },
     {
@@ -3742,7 +3822,7 @@
         "id": "photo-button-badge",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
-        "mandarinDisplayName": "照片徽章",
+        "mandarinDisplayName": "照片鈕扣徽章",
         "displayName": "Photo Button Badge"
       },
       "variants": [
@@ -3752,7 +3832,7 @@
           "imageUrls": {
             "red": "https://pikmin.wiki.gallery/images/thumb/1/1f/Decor_Red_Photo_Button_Badge.png/100px-Decor_Red_Photo_Button_Badge.png"
           },
-          "mandarinDisplayName": "照片徽章",
+          "mandarinDisplayName": "照片鈕扣徽章",
           "displayName": "Photo Button Badge"
         }
       ],
@@ -3800,7 +3880,7 @@
         "id": "4th-anniversary-flower-box",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
-        "mandarinDisplayName": "四週年紀念花盒",
+        "mandarinDisplayName": "四週年紀念繁花禮盒",
         "displayName": "4th Anniversary Flower Box"
       },
       "variants": [
@@ -3816,7 +3896,7 @@
             "winged": "https://pikmin.wiki.gallery/images/thumb/2/24/Decor_Winged_4th_Anniversary_Flower_Box.png/150px-Decor_Winged_4th_Anniversary_Flower_Box.png",
             "ice": "https://pikmin.wiki.gallery/images/thumb/8/88/Decor_Ice_4th_Anniversary_Flower_Box.png/150px-Decor_Ice_4th_Anniversary_Flower_Box.png"
           },
-          "mandarinDisplayName": "四週年紀念花盒",
+          "mandarinDisplayName": "四週年紀念繁花禮盒",
           "displayName": "4th Anniversary Flower Box"
         }
       ],
@@ -3870,7 +3950,7 @@
         "id": "2025-ornament",
         "type": "special",
         "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
-        "mandarinDisplayName": "2025 裝飾品",
+        "mandarinDisplayName": "2025 裝飾",
         "displayName": "2025 Ornament"
       },
       "variants": [
@@ -3886,7 +3966,7 @@
             "winged": "https://pikmin.wiki.gallery/images/thumb/4/44/Decor_Winged_2025_Ornament.png/120px-Decor_Winged_2025_Ornament.png",
             "ice": "https://pikmin.wiki.gallery/images/thumb/8/85/Decor_Ice_2025_Ornament.png/150px-Decor_Ice_2025_Ornament.png"
           },
-          "mandarinDisplayName": "2025 裝飾品",
+          "mandarinDisplayName": "2025 裝飾",
           "displayName": "2025 Ornament"
         }
       ],
@@ -4161,7 +4241,7 @@
           "imageUrls": {
             "yellow": "https://pikmin.wiki.gallery/images/thumb/5/5b/Decor_Yellow_Golden_Toy_Airplane.png/100px-Decor_Yellow_Golden_Toy_Airplane.png"
           },
-          "mandarinDisplayName": "金色玩具飛機",
+          "mandarinDisplayName": "金色飛機玩具",
           "displayName": "Golden Toy Airplane"
         }
       ],
@@ -4227,6 +4307,226 @@
             "rock": "https://pikmin.wiki.gallery/images/thumb/2/20/Decor_Rock_Tiny_Instrument_Orchestra.png/100px-Decor_Rock_Tiny_Instrument_Orchestra.png",
             "winged": "https://pikmin.wiki.gallery/images/thumb/1/13/Decor_Winged_Tiny_Instrument_Orchestra.png/100px-Decor_Winged_Tiny_Instrument_Orchestra.png",
             "ice": "https://pikmin.wiki.gallery/images/thumb/c/cf/Decor_Ice_Tiny_Instrument_Orchestra.png/100px-Decor_Ice_Tiny_Instrument_Orchestra.png"
+          }
+        }
+      ],
+      "availablePikminColors": [
+        "red",
+        "yellow",
+        "blue",
+        "white",
+        "purple",
+        "rock",
+        "winged",
+        "ice"
+      ]
+    },
+    {
+      "category": {
+        "id": "balinese-carving",
+        "type": "special",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
+        "displayName": "Balinese Carving",
+        "mandarinDisplayName": "峇里島雕刻"
+      },
+      "variants": [
+        {
+          "id": "balinese-carving",
+          "displayName": "Balinese Carving",
+          "mandarinDisplayName": "峇里島雕刻",
+          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/b/b2/Decor_Red_Balinese_Carving.png/100px-Decor_Red_Balinese_Carving.png",
+          "imageUrls": {
+            "red": "https://pikmin.wiki.gallery/images/thumb/b/b2/Decor_Red_Balinese_Carving.png/100px-Decor_Red_Balinese_Carving.png",
+            "yellow": "https://pikmin.wiki.gallery/images/thumb/b/b8/Decor_Yellow_Balinese_Carving.png/100px-Decor_Yellow_Balinese_Carving.png",
+            "blue": "https://pikmin.wiki.gallery/images/thumb/5/55/Decor_Blue_Balinese_Carving.png/54px-Decor_Blue_Balinese_Carving.png",
+            "white": "https://pikmin.wiki.gallery/images/thumb/c/c3/Decor_White_Balinese_Carving.png/66px-Decor_White_Balinese_Carving.png",
+            "purple": "https://pikmin.wiki.gallery/images/thumb/f/f5/Decor_Purple_Balinese_Carving.png/100px-Decor_Purple_Balinese_Carving.png",
+            "rock": "https://pikmin.wiki.gallery/images/thumb/2/2e/Decor_Rock_Balinese_Carving.png/83px-Decor_Rock_Balinese_Carving.png",
+            "winged": "https://pikmin.wiki.gallery/images/thumb/1/18/Decor_Winged_Balinese_Carving.png/81px-Decor_Winged_Balinese_Carving.png",
+            "ice": "https://pikmin.wiki.gallery/images/thumb/f/fc/Decor_Ice_Balinese_Carving.png/100px-Decor_Ice_Balinese_Carving.png"
+          }
+        }
+      ],
+      "availablePikminColors": [
+        "red",
+        "yellow",
+        "blue",
+        "white",
+        "purple",
+        "rock",
+        "winged",
+        "ice"
+      ]
+    },
+    {
+      "category": {
+        "id": "halloween-stained-glass",
+        "type": "special",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
+        "displayName": "Halloween: Stained Glass",
+        "mandarinDisplayName": "萬聖節：彩繪玻璃"
+      },
+      "variants": [
+        {
+          "id": "halloween-stained-glass",
+          "displayName": "Halloween: Stained Glass",
+          "mandarinDisplayName": "萬聖節：彩繪玻璃",
+          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/e/e5/Decor_Red_Halloween_Stained_Glass.png/100px-Decor_Red_Halloween_Stained_Glass.png",
+          "imageUrls": {
+            "red": "https://pikmin.wiki.gallery/images/thumb/e/e5/Decor_Red_Halloween_Stained_Glass.png/100px-Decor_Red_Halloween_Stained_Glass.png",
+            "yellow": "https://pikmin.wiki.gallery/images/thumb/f/fe/Decor_Yellow_Halloween_Stained_Glass.png/100px-Decor_Yellow_Halloween_Stained_Glass.png",
+            "blue": "https://pikmin.wiki.gallery/images/thumb/d/d3/Decor_Blue_Halloween_Stained_Glass.png/100px-Decor_Blue_Halloween_Stained_Glass.png",
+            "white": "https://pikmin.wiki.gallery/images/thumb/7/7f/Decor_White_Halloween_Stained_Glass.png/100px-Decor_White_Halloween_Stained_Glass.png",
+            "purple": "https://pikmin.wiki.gallery/images/thumb/c/c2/Decor_Purple_Halloween_Stained_Glass.png/100px-Decor_Purple_Halloween_Stained_Glass.png",
+            "rock": "https://pikmin.wiki.gallery/images/thumb/2/2d/Decor_Rock_Halloween_Stained_Glass.png/84px-Decor_Rock_Halloween_Stained_Glass.png",
+            "winged": "https://pikmin.wiki.gallery/images/thumb/1/17/Decor_Winged_Halloween_Stained_Glass.png/87px-Decor_Winged_Halloween_Stained_Glass.png",
+            "ice": "https://pikmin.wiki.gallery/images/thumb/5/56/Decor_Ice_Halloween_Stained_Glass.png/100px-Decor_Ice_Halloween_Stained_Glass.png"
+          }
+        }
+      ],
+      "availablePikminColors": [
+        "red",
+        "yellow",
+        "blue",
+        "white",
+        "purple",
+        "rock",
+        "winged",
+        "ice"
+      ]
+    },
+    {
+      "category": {
+        "id": "wurst",
+        "type": "special",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
+        "displayName": "Wurst",
+        "mandarinDisplayName": "香腸"
+      },
+      "variants": [
+        {
+          "id": "wurst",
+          "displayName": "Wurst",
+          "mandarinDisplayName": "香腸",
+          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/7/70/Decor_Red_Wurst.png/100px-Decor_Red_Wurst.png",
+          "imageUrls": {
+            "red": "https://pikmin.wiki.gallery/images/thumb/7/70/Decor_Red_Wurst.png/100px-Decor_Red_Wurst.png",
+            "yellow": "https://pikmin.wiki.gallery/images/thumb/1/1a/Decor_Yellow_Wurst.png/100px-Decor_Yellow_Wurst.png",
+            "blue": "https://pikmin.wiki.gallery/images/thumb/1/13/Decor_Blue_Wurst.png/100px-Decor_Blue_Wurst.png",
+            "white": "https://pikmin.wiki.gallery/images/thumb/5/5d/Decor_White_Wurst.png/74px-Decor_White_Wurst.png",
+            "purple": "https://pikmin.wiki.gallery/images/thumb/7/7b/Decor_Purple_Wurst.png/100px-Decor_Purple_Wurst.png",
+            "rock": "https://pikmin.wiki.gallery/images/thumb/f/fc/Decor_Rock_Wurst.png/100px-Decor_Rock_Wurst.png",
+            "winged": "https://pikmin.wiki.gallery/images/thumb/9/98/Decor_Winged_Wurst.png/100px-Decor_Winged_Wurst.png",
+            "ice": "https://pikmin.wiki.gallery/images/thumb/b/b5/Decor_Ice_Wurst.png/100px-Decor_Ice_Wurst.png"
+          }
+        }
+      ],
+      "availablePikminColors": [
+        "red",
+        "yellow",
+        "blue",
+        "white",
+        "purple",
+        "rock",
+        "winged",
+        "ice"
+      ]
+    },
+    {
+      "category": {
+        "id": "5th-anniversary-toy-jewelry",
+        "type": "special",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
+        "displayName": "5th Anniversary Toy Jewelry",
+        "mandarinDisplayName": "五週年紀念玩具珠寶"
+      },
+      "variants": [
+        {
+          "id": "5th-anniversary-toy-jewelry",
+          "displayName": "5th Anniversary Toy Jewelry",
+          "mandarinDisplayName": "五週年紀念玩具珠寶",
+          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/0/02/Decor_Red_5th_Anniversary_Toy_Jewelry.png/100px-Decor_Red_5th_Anniversary_Toy_Jewelry.png",
+          "imageUrls": {
+            "red": "https://pikmin.wiki.gallery/images/thumb/0/02/Decor_Red_5th_Anniversary_Toy_Jewelry.png/100px-Decor_Red_5th_Anniversary_Toy_Jewelry.png",
+            "yellow": "https://pikmin.wiki.gallery/images/thumb/7/77/Decor_Yellow_5th_Anniversary_Toy_Jewelry.png/100px-Decor_Yellow_5th_Anniversary_Toy_Jewelry.png",
+            "blue": "https://pikmin.wiki.gallery/images/thumb/1/14/Decor_Blue_5th_Anniversary_Toy_Jewelry.png/100px-Decor_Blue_5th_Anniversary_Toy_Jewelry.png",
+            "white": "https://pikmin.wiki.gallery/images/thumb/1/1b/Decor_White_5th_Anniversary_Toy_Jewelry.png/100px-Decor_White_5th_Anniversary_Toy_Jewelry.png",
+            "purple": "https://pikmin.wiki.gallery/images/thumb/5/59/Decor_Purple_5th_Anniversary_Toy_Jewelry.png/100px-Decor_Purple_5th_Anniversary_Toy_Jewelry.png",
+            "rock": "https://pikmin.wiki.gallery/images/thumb/f/fd/Decor_Rock_5th_Anniversary_Toy_Jewelry.png/100px-Decor_Rock_5th_Anniversary_Toy_Jewelry.png",
+            "winged": "https://pikmin.wiki.gallery/images/thumb/0/06/Decor_Winged_5th_Anniversary_Toy_Jewelry.png/99px-Decor_Winged_5th_Anniversary_Toy_Jewelry.png",
+            "ice": "https://pikmin.wiki.gallery/images/thumb/5/50/Decor_Ice_5th_Anniversary_Toy_Jewelry.png/100px-Decor_Ice_5th_Anniversary_Toy_Jewelry.png"
+          }
+        }
+      ],
+      "availablePikminColors": [
+        "red",
+        "yellow",
+        "blue",
+        "white",
+        "purple",
+        "rock",
+        "winged",
+        "ice"
+      ]
+    },
+    {
+      "category": {
+        "id": "5th-anniversary-snack",
+        "type": "special",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
+        "displayName": "5th Anniversary Snack",
+        "mandarinDisplayName": "五週年紀念零食"
+      },
+      "variants": [
+        {
+          "id": "5th-anniversary-snack",
+          "displayName": "5th Anniversary Snack",
+          "mandarinDisplayName": "五週年紀念零食",
+          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/3/39/Decor_Red_5th_Anniversary_Snack.png/100px-Decor_Red_5th_Anniversary_Snack.png",
+          "imageUrls": {
+            "red": "https://pikmin.wiki.gallery/images/thumb/3/39/Decor_Red_5th_Anniversary_Snack.png/100px-Decor_Red_5th_Anniversary_Snack.png",
+            "yellow": "https://pikmin.wiki.gallery/images/thumb/9/9b/Decor_Yellow_5th_Anniversary_Snack.png/100px-Decor_Yellow_5th_Anniversary_Snack.png",
+            "blue": "https://pikmin.wiki.gallery/images/thumb/c/cd/Decor_Blue_5th_Anniversary_Snack.png/100px-Decor_Blue_5th_Anniversary_Snack.png",
+            "white": "https://pikmin.wiki.gallery/images/thumb/d/d9/Decor_White_5th_Anniversary_Snack.png/100px-Decor_White_5th_Anniversary_Snack.png",
+            "purple": "https://pikmin.wiki.gallery/images/thumb/4/4f/Decor_Purple_5th_Anniversary_Snack.png/100px-Decor_Purple_5th_Anniversary_Snack.png",
+            "rock": "https://pikmin.wiki.gallery/images/thumb/3/32/Decor_Rock_5th_Anniversary_Snack.png/100px-Decor_Rock_5th_Anniversary_Snack.png",
+            "winged": "https://pikmin.wiki.gallery/images/thumb/1/18/Decor_Winged_5th_Anniversary_Snack.png/100px-Decor_Winged_5th_Anniversary_Snack.png"
+          }
+        }
+      ],
+      "availablePikminColors": [
+        "red",
+        "yellow",
+        "blue",
+        "white",
+        "purple",
+        "rock",
+        "winged"
+      ]
+    },
+    {
+      "category": {
+        "id": "handbell",
+        "type": "special",
+        "icon": "https://pikmin.wiki.gallery/images/thumb/0/01/Special_icon.png/48px-Special_icon.png",
+        "displayName": "Handbell",
+        "mandarinDisplayName": "手搖鈴"
+      },
+      "variants": [
+        {
+          "id": "handbell",
+          "displayName": "Handbell",
+          "mandarinDisplayName": "手搖鈴",
+          "imageUrl": "https://pikmin.wiki.gallery/images/thumb/7/70/Decor_Red_Handbell.png/80px-Decor_Red_Handbell.png",
+          "imageUrls": {
+            "red": "https://pikmin.wiki.gallery/images/thumb/7/70/Decor_Red_Handbell.png/80px-Decor_Red_Handbell.png",
+            "yellow": "https://pikmin.wiki.gallery/images/thumb/e/e5/Decor_Yellow_Handbell.png/83px-Decor_Yellow_Handbell.png",
+            "blue": "https://pikmin.wiki.gallery/images/thumb/c/c3/Decor_Blue_Handbell.png/82px-Decor_Blue_Handbell.png",
+            "white": "https://pikmin.wiki.gallery/images/thumb/4/48/Decor_White_Handbell.png/87px-Decor_White_Handbell.png",
+            "purple": "https://pikmin.wiki.gallery/images/thumb/3/3c/Decor_Purple_Handbell.png/83px-Decor_Purple_Handbell.png",
+            "rock": "https://pikmin.wiki.gallery/images/thumb/3/39/Decor_Rock_Handbell.png/79px-Decor_Rock_Handbell.png",
+            "winged": "https://pikmin.wiki.gallery/images/thumb/a/ac/Decor_Winged_Handbell.png/82px-Decor_Winged_Handbell.png",
+            "ice": "https://pikmin.wiki.gallery/images/thumb/2/28/Decor_Ice_Handbell.png/95px-Decor_Ice_Handbell.png"
           }
         }
       ],

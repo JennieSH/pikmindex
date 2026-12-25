@@ -32,6 +32,12 @@ COLOR_MAP = {
 }
 COLOR_ORDER = ["red", "yellow", "blue", "white", "purple", "rock", "winged", "ice"]
 
+# Categories renamed on the wiki: slug of the current wiki name -> id in decor.json.
+# decor.json ids are keys of the user's saved collection, so they must not change.
+CATEGORY_ID_ALIASES = {
+    "shrine-temple": "shrines-and-temples",
+}
+
 # "A Red Restaurant Decor Pikmin with Chef Hat (Rare) decor from Pikmin Bloom."
 ALT_DECOR = re.compile(
     r"^An? (\w+) (.+?) Decor Pikmin with (.+?) decor from Pikmin Bloom"
@@ -118,13 +124,18 @@ def _refresh_available_colors(cat_entry: dict) -> None:
     cat_entry["availablePikminColors"] = [c for c in COLOR_ORDER if c in all_colors]
 
 
+def canonical_category_id(name: str) -> str:
+    slug = slugify(name)
+    return CATEGORY_ID_ALIASES.get(slug, slug)
+
+
 def make_category(name: str, cat_type: str, icon: str, variants_data: dict) -> dict:
     variants = [make_variant(n, u) for n, u in variants_data.items()]
     variants.sort(key=lambda v: (0 if "rare" in v["id"] else 1, v["displayName"]))
     all_colors = {c for v in variants for c in v["imageUrls"]}
     return {
         "category": {
-            "id": slugify(name),
+            "id": canonical_category_id(name),
             "type": cat_type,
             "icon": icon or SPECIAL_ICON,
             "displayName": name,
