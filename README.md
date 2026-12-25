@@ -2,8 +2,6 @@
 
 Pikmin Bloom 飾品皮克敏的收藏圖鑑。用中文或英文找飾品，記錄每種顏色是否已收集。
 
-**線上版**：https://jenniesh.github.io/pikmindex/
-
 ![收藏圖鑑畫面，已收集的飾品以彩色顯示](docs/screenshot.png)
 
 ## 功能
