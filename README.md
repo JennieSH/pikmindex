@@ -1,23 +1,23 @@
 # Pikmin Decor Dex
 
-Pikmin Bloom 飾品皮克敏的收藏圖鑑。用中文或英文找飾品，記錄每種顏色是否已收集。
+A collection tracker for Decor Pikmin in Pikmin Bloom. Look up decor in Chinese or English and record which colors you have collected. The interface is in Traditional Chinese.
 
-![收藏圖鑑畫面，已收集的飾品以彩色顯示](docs/screenshot.png)
+![The collection view, with collected decor shown in color](docs/screenshot.png)
 
-## 功能
+## Features
 
-- 依地點與特殊活動瀏覽飾品，稀有款分開顯示
-- 中英文搜尋、依皮克敏顏色篩選
-- 標記已收集與菁英（★），顯示各類別與總進度
-- 匯出、匯入收藏紀錄，方便備份或換裝置
+- Browse decor by location or special event, with rare variants listed separately
+- Search in Chinese or English, and filter by Pikmin color
+- Mark decor as collected or elite (★), with progress per category and overall
+- Export and import your collection to back it up or move it to another device
 
-收藏紀錄只存在瀏覽器的 localStorage，不會上傳。清除瀏覽器資料前請先匯出備份；匯入會取代目前的紀錄。
+Your collection is stored only in the browser's localStorage and is never uploaded. Export a backup before clearing your browser data. Importing a file replaces the current collection.
 
-## 技術
+## Tech stack
 
-React 19、TypeScript、Vite、Tailwind CSS 4，以 GitHub Actions 部署到 GitHub Pages。沒有後端，飾品資料是一份靜態 JSON。
+React 19, TypeScript, Vite, and Tailwind CSS 4, deployed to GitHub Pages with GitHub Actions. There is no backend: the decor data is a static JSON file.
 
-## 本機開發
+## Local development
 
 ```bash
 npm install
@@ -26,24 +26,24 @@ npm run build
 npm run preview  # http://localhost:4173/pikmindex/
 ```
 
-## 資料更新流程
+## Updating the data
 
-資料在 `public/data/decor.json`，由 Python 腳本從 Pikipedia 擷取，只使用標準函式庫。
+The data lives in `public/data/decor.json`. A Python script that uses only the standard library collects it from Pikipedia.
 
 ```bash
-npm run scrape        # 預覽 wiki 上的新類別、新款式與新顏色
-npm run scrape:apply  # 寫入 decor.json
+npm run scrape        # preview new categories, variants, and colors on the wiki
+npm run scrape:apply  # write them to decor.json
 python3 .claude/skills/update-decor/scripts/check_decor.py
 ```
 
-- **只增不改**：腳本只加入新項目，保留人工校對過的內容。中文名稱由人工填寫，並對照官方公告與遊戲內名稱。
-- **ID 固定**：類別與款式的 ID 是收藏紀錄的 key。wiki 改名時用別名對照到既有 ID，使用者的進度不會遺失。
-- **資料檢查**：檢查腳本會找出缺漏的中文名、重複類別、顏色不一致，以及被移除的 ID。
+- **Additive updates**: the script only adds new entries, so reviewed content stays intact. Chinese names are filled in separately and checked against official announcements and the game.
+- **Stable IDs**: category and variant IDs are the keys of each saved collection. When the wiki renames a category, an alias maps it to the existing ID so that no progress is lost.
+- **Data checks**: the check script finds missing Chinese names, duplicate categories, mismatched colors, and removed IDs.
 
-整個流程也寫成了 Claude Code skill：[`update-decor`](.claude/skills/update-decor/SKILL.md)。
+The whole workflow is also available as a Claude Code skill, [`update-decor`](.claude/skills/update-decor/SKILL.md) (written in Chinese).
 
-## 聲明
+## Disclaimer
 
-這是非官方、非商業的粉絲作品，與 Nintendo、Niantic、Scopely 無關。遊戲圖片與名稱的權利屬於各權利人。
+This is an unofficial, non-commercial fan project. It is not affiliated with Nintendo, Niantic, or Scopely. Game images and names belong to their respective owners.
 
-飾品資料與圖片來自 [Pikipedia](https://www.pikminwiki.com/Decor_Pikmin)，其文字內容採 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant) 授權，本專案經過整理與翻譯。
+Decor data and images come from [Pikipedia](https://www.pikminwiki.com/Decor_Pikmin). Its text is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) and has been adapted and translated for this project.
