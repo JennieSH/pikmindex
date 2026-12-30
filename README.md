@@ -4,6 +4,8 @@ English | [繁體中文](README.zh-TW.md)
 
 A collection tracker for Decor Pikmin in Pikmin Bloom. It is for players who want to see at a glance which decor and colors they have and which are still missing. The interface is in Traditional Chinese, with English names next to the Chinese ones.
 
+**[Open the app](https://jenniesh.github.io/pikmindex/)**
+
 ## Features
 
 - **See what is missing**: collected decor appears in color and the rest in gray, with progress per category and overall.
@@ -23,10 +25,11 @@ The screenshots use sample data.
 
 ## Getting started
 
-The app runs in a web browser and needs an internet connection to load the decor images. To run it on your own computer, follow the [development guide](docs/DEVELOPMENT.md#local-development).
+The app runs in a web browser, with nothing to install. It needs an internet connection to load the decor images.
 
-1. Tap a category heading to open it.
-2. Tap a decor card to mark it as collected. Your progress is saved automatically.
+1. Open [Pikmin Decor Dex](https://jenniesh.github.io/pikmindex/).
+2. Tap a category heading to open it.
+3. Tap a decor card to mark it as collected. Your progress is saved automatically.
 
 ## How to use it
 
