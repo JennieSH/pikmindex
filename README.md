@@ -1,80 +1,80 @@
 # Pikmin Decor Dex
 
-English | [繁體中文](README.zh-TW.md)
+繁體中文 | [English](README.en.md)
 
-A collection tracker for Decor Pikmin in Pikmin Bloom. It is for players who want to see at a glance which decor and colors they have and which are still missing. The interface is in Traditional Chinese, with English names next to the Chinese ones.
+Pikmin Bloom 飾品皮克敏的收藏圖鑑，寫給想一眼看出哪些飾品和顏色已經有了、哪些還缺的玩家。介面是繁體中文，中文名稱旁附英文名稱。
 
-**[Open the app](https://jenniesh.github.io/pikmindex/)**
+**[開啟 App](https://jenniesh.github.io/pikmindex/)**
 
-## Features
+## 特色
 
-- **See what is missing**: collected decor appears in color and the rest in gray, with progress per category and overall.
-- **Find decor quickly**: search in Chinese or English, filter by Pikmin color, or jump straight to a category.
-- **Track rare and elite decor**: rare variants are listed separately, and you can star the elite Pikmin you own.
-- **Keep your own records**: no account needed. Export your collection to back it up or move it to another device.
+- **一眼看出還缺什麼**：已收集的飾品是彩色，其餘是灰色，並顯示各類別與整體進度。
+- **快速找到飾品**：可用中文或英文搜尋、依皮克敏顏色篩選，或直接跳到某個類別。
+- **記錄稀有款和菁英**：稀有款分開列出，擁有的菁英皮克敏可以加上星號。
+- **紀錄由自己保管**：不需要帳號。匯出收藏就能備份，或搬到另一台裝置。
 
-## Screenshots
+## 畫面
 
-![Desktop view: collected decor in color, missing decor in gray](docs/screenshots/desktop.png)
+![桌面版畫面：已收集的飾品是彩色，還沒有的是灰色](docs/screenshots/desktop.png)
 
-| Collection | Search | Categories |
+| 收藏 | 搜尋 | 類別 |
 |---|---|---|
-| ![Collection on a phone-sized screen](docs/screenshots/mobile-collection.png) | ![Search results for sushi](docs/screenshots/mobile-search.png) | ![Category menu with completed categories checked](docs/screenshots/mobile-categories.png) |
+| ![手機尺寸的收藏畫面](docs/screenshots/mobile-collection.png) | ![搜尋「壽司」的結果](docs/screenshots/mobile-search.png) | ![類別選單，已收齊的類別有打勾](docs/screenshots/mobile-categories.png) |
 
-The screenshots use sample data.
+截圖使用示範資料。
 
-## Getting started
+## 開始使用
 
-The app runs in a web browser, with nothing to install. It needs an internet connection to load the decor images.
+這個 App 在瀏覽器中執行，不需要安裝，但要連上網路才能載入飾品圖片。
 
-1. Open [Pikmin Decor Dex](https://jenniesh.github.io/pikmindex/).
-2. Tap a category heading to open it.
-3. Tap a decor card to mark it as collected. Your progress is saved automatically.
+1. 開啟 [Pikmin Decor Dex](https://jenniesh.github.io/pikmindex/)。
+2. 點類別標題，展開該類別。
+3. 點飾品卡片，標記為已收集。進度會自動儲存。
 
-## How to use it
+## 怎麼用
 
-**Mark decor.** Tap a card to mark it as collected, and tap it again to undo. A collected card shows a ★ in the corner; tap it to mark that Pikmin as elite. Undoing a collected card also removes its star.
+**標記飾品**：點一下卡片標記為已收集，再點一下取消。已收集的卡片角落會出現 ★，點它就能標記為菁英。取消收集時，星號也會一併移除。
 
-**Search and filter.** Type a location or decor name in the search box. Tap one or more color dots to show only those colors, and tap a dot again to turn it off.
+**搜尋和篩選**：在搜尋框輸入地點或飾品名稱。點一個或多個顏色圓點，就只顯示那些顏色；再點一次圓點即可取消。
 
-**Jump to a category.** Tap the round button at the bottom right, then choose `地點` (Locations) or `特殊` (Special). Categories you have completed have a check mark.
+**跳到某個類別**：點右下角的圓形按鈕，再選「地點」或「特殊」。已收齊的類別會打勾。
 
-**Back up and restore.** Tap `匯出` (Export) to download a backup file. To restore it, tap `匯入` (Import) and choose the file. The app shows both collected counts and asks you to confirm before replacing anything.
+**備份和還原**：點「匯出」下載備份檔。要還原時點「匯入」並選擇檔案，App 會列出兩邊的已收集數量，等你確認後才取代。
 
-## Before you rely on it
+## 使用前請注意
 
-- Your collection is stored only in the browser you use and is never uploaded. It does not sync between browsers or devices.
-- Clearing your browser data deletes your collection. Export a backup first.
-- Importing a file replaces the current collection. It does not merge the two.
+- 收藏紀錄只存在你使用的瀏覽器裡，不會上傳，也不會在不同瀏覽器或裝置之間同步。
+- 清除瀏覽器資料會刪除收藏紀錄，請先匯出備份。
+- 匯入會取代目前的收藏紀錄，不會把兩份合併。
 
-## FAQ
+## 常見問題
 
-**How do I move my collection to another device?**
-Export it on the old device, send the file to the new one, and import it there.
+**怎麼把收藏搬到另一台裝置？**
+在舊裝置匯出，把檔案傳到新裝置，再從新裝置匯入。
 
-**Why is my collection empty?**
-You may be in a different browser or a private window, or the browser data may have been cleared. If you have a backup, import it.
+**為什麼我的收藏是空的？**
+可能是換了瀏覽器、開了無痕視窗，或瀏覽器資料被清除了。如果有備份檔，匯入就能還原。
 
-**Can I use it offline?**
-No. The page and the decor images are loaded from the internet.
+**可以離線使用嗎？**
+不行。網頁和飾品圖片都要從網路載入。
 
-**Which browsers does it work in?**
-It has been checked in Chrome on macOS, at desktop and phone screen sizes. Safari, Firefox, and physical phones have not been tested for this guide.
+**支援哪些瀏覽器？**
+已在 macOS 的 Chrome 以桌面和手機螢幕尺寸確認過。撰寫這份說明時，沒有測試 Safari、Firefox 和實體手機。
 
-## How it is built
+## 技術介紹
 
-- **React 19, TypeScript, Vite, and Tailwind CSS 4**: a single-page app with one layout that adapts to desktop and phone screens.
-- **No backend**: decor data is a static JSON file, and collections stay in the browser's localStorage. GitHub Actions deploys the site to GitHub Pages.
-- **Wiki sync that protects reviewed data**: a Python script using only the standard library finds new decor on Pikipedia. It only adds entries, so reviewed content stays intact.
-- **Stable IDs**: saved collections depend on category and variant IDs. When the wiki renames a category, an alias maps it to the existing ID so that no progress is lost.
-- **Checked backups**: an imported file is validated first, and an invalid file leaves the current collection unchanged.
+- **React 19、TypeScript、Vite、Tailwind CSS 4**：單頁 App，同一套版面會配合桌面和手機螢幕調整。
+- **沒有後端**：飾品資料是一份靜態 JSON，收藏紀錄留在瀏覽器的 localStorage。網站由 GitHub Actions 部署到 GitHub Pages。
+- **同步 wiki 時保護校對過的資料**：Python 腳本只用標準函式庫，從 Pikipedia 找出新飾品。它只增加項目，校對過的內容不受影響。
+- **ID 固定**：收藏紀錄靠類別和款式的 ID 對應。wiki 更改類別名稱時，用別名對照到既有 ID，進度不會遺失。
+- **匯入前先檢查**：App 會先驗證備份檔；檔案無效時，目前的收藏不會變動。
 
-## Development
+## 開發
 
-See the [development guide](docs/DEVELOPMENT.md) for local setup, project structure, deployment, and updating the decor data.
+本機執行、程式結構、部署和更新飾品資料的方式，請看[開發說明](docs/DEVELOPMENT.md)（英文）。
 
-## Disclaimer
+## 聲明
 
-This is an unofficial, non-commercial fan project. It is not affiliated with Nintendo, Niantic, or Scopely. Game images and names belong to their respective owners.
+這是非官方、非商業的粉絲作品，與 Nintendo、Niantic、Scopely 無關。遊戲圖片與名稱的權利屬於各權利人。
 
-Decor data and images come from [Pikipedia](https://www.pikminwiki.com/Decor_Pikmin). Its text is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) and has been adapted and translated for this project.
+飾品資料與圖片來自 [Pikipedia](https://www.pikminwiki.com/Decor_Pikmin)，其文字內容採 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant) 授權，本專案經過整理與翻譯。
